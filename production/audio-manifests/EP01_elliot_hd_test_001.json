@@ -12,10 +12,10 @@
   "file_size_bytes": 84096,
   "duration_ms": 14016,
   "audio_sha256": "fe3f49694894cdea94d69b96fc0f174d19c8de1c14adaab2222a85f0e3f7c14e",
-  "rights_source_url": "https://speechma.com/voice/elliot-hd-english",
-  "rights_checked_at": null,
-  "review_status": "HOLD",
-  "revision": 1,
+  "rights_source_url": "https://speechma.com/terms",
+  "rights_checked_at": "2026-12-05",
+  "review_status": "APPROVED",
+  "revision": 2,
   "created_at": "2026-12-05T08:35:00+09:00",
-  "notes": "User-uploaded sample inspected locally. MP3 integrity/metadata verified. Audio quality approval and provider redistribution/commercial-use terms are not yet confirmed. Original audio is intentionally not committed to this public repository."
+  "notes": "User explicitly approved the Elliot HD voice quality for EP01 on 2026-12-05. Speechma's official free web-tool terms and Elliot HD voice page state that generated outputs may be used commercially, including monetized video, subject to the terms and third-party rights. Speechma attribution is not required. This approval covers use of this generated audio in the project; it does not grant rights to redistribute the MP3 file itself publicly or guarantee exclusivity/copyright protection. Original audio remains outside this public repository."
 }
