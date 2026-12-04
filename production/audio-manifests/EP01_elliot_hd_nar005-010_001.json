@@ -14,8 +14,8 @@
   "audio_sha256": "e4a04bdc75ca9a776c828cb935bbf2c24297e1b1c81969236f2e3ae364af6005",
   "rights_source_url": "https://speechma.com/terms",
   "rights_checked_at": "2026-12-05",
-  "review_status": "HOLD",
-  "revision": 1,
+  "review_status": "APPROVED",
+  "revision": 2,
   "created_at": "2026-12-05T16:00:00+09:00",
-  "notes": "User-uploaded MP3. Container/stream metadata and SHA-256 verified locally: MP3, 24000 Hz, mono, 48000 bps, 21.816 seconds, 130896 bytes. Intended script is EP01 NAR-005 through NAR-010; the audio content has not been independently transcribed/verified against the script in this pass. Elliot HD voice quality was previously approved by the user, and Speechma free web-tool commercial-use terms were checked on 2026-12-05. Keep HOLD until spoken wording and take quality are confirmed. Original audio is not committed to this public repository."
+  "notes": "User confirmed on 2026-12-05 that the recording contains all six intended lines NAR-005 through NAR-010 without omissions or wording errors. Technical metadata and SHA-256 were independently verified locally. Voice quality was approved previously. Speechma free browser version commercial-use terms were checked on 2026-12-05. Original MP3 remains outside this public repository. Approval is for this narration asset; placement in the film timeline, subtitle synchronization, mix, and final film QA remain pending."
 }
