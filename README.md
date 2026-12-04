@@ -2,7 +2,7 @@
 
 An original cinematic science-fiction mystery series set in 2189.
 
-**Status:** Pre-production foundation in progress. Series premise and Chapter One outline are documented; full episode scripts, approved character references, audio assets, finished video, and device QA are not yet complete.
+**Status:** Pre-production and pilot remediation in progress. A 30-episode first-chapter outline exists; EP01 has a prior local animatic and a short technical narration/subtitle test. The screenplay in this repository is a new development draft, not a locked production script.
 
 ## Project
 A connected original mystery about The Silence: fragments of time disappear from the memories and records of seven megasettlements. Records navigator Aria Voss discovers footage of herself in a minute that supposedly never happened.
@@ -14,14 +14,23 @@ A connected original mystery about The Silence: fragments of time disappear from
 - Workflow: iPhone-first, free-first, no additional paid APIs, subscriptions, or credits
 
 ## Current production truth
-This repository currently contains planning documents and an initial local audio-manifest validator. It does **not** contain a finished screenplay, generated Elliot HD narration, completed episode, or verified iPhone export. The visual foundation is AI-generated stills with editorial camera motion and sound design; this must not be misrepresented as continuous AI-generated animation.
+A prior local EP01 animatic was recorded as approximately 18:02, and a later local version received provisional ambience level adjustment. A separate 22-second narration/subtitle technical sample also exists. These local files are not committed in this repository. The eSpeak narration in the short sample was rejected for its mechanical sound and must not be used in the final film. Elliot HD is the creator-selected voice candidate; no approved Elliot HD recording has been received or integrated.
+
+The existing animatic has unresolved QA findings: malformed generated timecode text, illegible location labels, two long low/silent spans whose intent is unknown, character continuity gaps, and incomplete subtitle/audio review. See [EP01 QA Remediation Register](docs/EP01_QA_REMEDIATION.md).
+
+The visual foundation is AI-generated stills with deliberate editorial camera motion and sound design; this must not be misrepresented as continuous AI-generated animation.
 
 ## Start here
 - [Series Bible](docs/SERIES_BIBLE.md)
 - [World Bible](docs/WORLD_BIBLE.md)
 - [Character Bible](docs/CHARACTER_BIBLE.md)
 - [Continuity Rules](docs/CONTINUITY_RULES.md)
-- [EP01 — The Missing Minute](docs/EPISODES/EP01_THE_MISSING_MINUTE.md)
+- [EP01 outline](docs/EPISODES/EP01_THE_MISSING_MINUTE.md)
+- [EP01 screenplay development draft](docs/EPISODES/EP01_SCREENPLAY_v0.2.md)
+- [EP01 QA remediation register](docs/EP01_QA_REMEDIATION.md)
+- [Elliot HD narration recording script](production/narration/EP01_Elliot_HD_recording_script_v0.2.md)
+- [Japanese subtitle translation draft](production/subtitles/EP01_ja_translation_v0.2.md)
+- [Production pipeline](docs/PRODUCTION_PIPELINE.md)
 - [Audio asset intake](production/audio-manifests/README.md)
 - [Audio validator](src/audio_asset.py)
 
