@@ -1,0 +1,21 @@
+{
+  "asset_id": "tlm-ep01-elliot-hd-nar005-010-001",
+  "project_id": "THE_LAST_MERIDIAN",
+  "speaker_id": "NARRATOR_ELLIOT_HD",
+  "provider": "Speechma",
+  "voice_variant": "Elliot HD",
+  "language": "en-US",
+  "script_id": "EP01_NAR005-010",
+  "script_text_sha256": "ef9f37ce433f80fa3bf75a6d408cb1b27662dfbb869c667a5e9d11e652f48617",
+  "audio_file": "speechma_audio_Elliot HD_at_8_53_34 AM_on_December_5th_2026.mp3",
+  "mime_type": "audio/mpeg",
+  "file_size_bytes": 130896,
+  "duration_ms": 21816,
+  "audio_sha256": "e4a04bdc75ca9a776c828cb935bbf2c24297e1b1c81969236f2e3ae364af6005",
+  "rights_source_url": "https://speechma.com/terms",
+  "rights_checked_at": "2026-12-05",
+  "review_status": "HOLD",
+  "revision": 1,
+  "created_at": "2026-12-05T16:00:00+09:00",
+  "notes": "User-uploaded MP3. Container/stream metadata and SHA-256 verified locally: MP3, 24000 Hz, mono, 48000 bps, 21.816 seconds, 130896 bytes. Intended script is EP01 NAR-005 through NAR-010; the audio content has not been independently transcribed/verified against the script in this pass. Elliot HD voice quality was previously approved by the user, and Speechma free web-tool commercial-use terms were checked on 2026-12-05. Keep HOLD until spoken wording and take quality are confirmed. Original audio is not committed to this public repository."
+}
