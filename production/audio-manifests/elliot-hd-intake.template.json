@@ -1,0 +1,21 @@
+{
+  "asset_id": "tlm-ep01-elliot-hd-001",
+  "project_id": "THE_LAST_MERIDIAN",
+  "speaker_id": "NARRATOR_ELLIOT_HD",
+  "provider": "Speechma",
+  "voice_variant": "Elliot HD",
+  "language": "en-US",
+  "script_id": "EP01_NARRATION",
+  "script_text_sha256": null,
+  "audio_file": null,
+  "mime_type": null,
+  "file_size_bytes": null,
+  "duration_ms": null,
+  "audio_sha256": null,
+  "rights_source_url": "https://speechma.com/terms",
+  "rights_checked_at": null,
+  "review_status": "HOLD",
+  "revision": 1,
+  "created_at": null,
+  "notes": "Template only. No Elliot HD audio has been received or verified."
+}
