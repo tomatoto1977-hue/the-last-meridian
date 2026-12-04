@@ -1,0 +1,14 @@
+shot_id,sequence_id,story_beat,visual_description,status,continuity_notes,sound_cue
+EP01-SQ01-SH001,EP01-SQ01,Cold open,Wide view of a settlement clock wall before the anomaly,DRAFT,Seven-settlement visual identity TBD,Low city ambience
+EP01-SQ01-SH002,EP01-SQ01,The missing interval,Clock hands and synchronized displays skip a minute,DRAFT,Exact visual mechanics TBD,Ambience drops to near-silence
+EP01-SQ02-SH001,EP01-SQ02,Introduce Aria,Aria at a records navigation workstation; approved design pending,DRAFT,Do not invent final appearance,Room tone
+EP01-SQ03-SH001,EP01-SQ03,Confirm discrepancy,Independent time records show incompatible timestamps,DRAFT,UI text must be legible and reviewed,Subtle data ticks
+EP01-SQ04-SH001,EP01-SQ04,Find surviving feed,Security camera timeline with a damaged interval,DRAFT,Camera model and location TBD,Playback hiss
+EP01-SQ05-SH001,EP01-SQ05,Impossible footage,Silhouette matching Aria crosses the frame during the missing minute,DRAFT,Double identity must be visually unambiguous,Low pulse
+EP01-SQ06-SH001,EP01-SQ06,Test evidence,Aria compares a physical record against the camera archive,DRAFT,Prop state must carry into next sequence,Paper/console handling
+EP01-SQ07-SH001,EP01-SQ07,Recurring trace,A repeated symbol appears in independent records,DRAFT,Symbol design not canon until approved,Single tonal motif
+EP01-SQ08-SH001,EP01-SQ08,Warning,An audio fragment arrives with no confirmed speaker,DRAFT,Do not label voice as Elian or Regent yet,Filtered audio fragment
+EP01-SQ09-SH001,EP01-SQ09,Gesture clue,Recorded Aria turns and looks directly into the camera,DRAFT,Exact gesture to be scripted,Sound narrows
+EP01-SQ10-SH001,EP01-SQ10,Location clue,An incomplete map or coordinate is revealed,DRAFT,Settlement and coordinates TBD,Map interface tone
+EP01-SQ11-SH001,EP01-SQ11,Choice,Aria privately preserves a copy of the evidence,DRAFT,Copy integrity and destination TBD,Storage confirmation
+EP01-SQ12-SH001,EP01-SQ12,Final reveal,A personal identity record displays an impossible future date,DRAFT,Exact date and causal meaning TBD,Music resolves into unresolved note
