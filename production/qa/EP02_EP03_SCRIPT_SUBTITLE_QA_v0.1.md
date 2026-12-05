@@ -45,7 +45,10 @@ These are candidates for manual line splitting in the final subtitle layout. Do 
 
 ## Visual prompt canon correction
 - The parent EP02/EP03 previs shotlist described Nova in EP02-SQ05 as a “child-sized silhouette”, which introduced an unapproved age/body-size cue. Replaced it with “distant human silhouette” and explicitly prohibited age/body-size cues. Updated shotlist blob SHA: `9fc3b5664587af8fa2dac455bb01b2fb101704cc`; readback verified.
-- No image was generated in this pass. Existing EP02-SQ03 still remains a generated candidate only; its corridor continuity, boundary subtlety, crop, creator approval, and applicable terms review remain open.
+- EP02 annex continuity audit (2026-12-05): found that the SQ03 candidate's industrial corridor details were not carried consistently into the SQ07–SQ11 supplement prompts. Updated the parent and supplement shotlists with a provisional shared corridor anchor: narrow industrial corridor, archive racks against metal framing, grooved hard floor, restrained warm practical lamps, cool slate shadows, and consistent practical-light direction. The anchor is a production proposal, not locked world canon.
+- The SQ03 r01 image remains an unapproved candidate. Its red sensor is optional/non-canonical, and its horizontal dust boundary may be too strong; later plates should keep the boundary subtle and should not invent additional doors, branches, or definitive floor-plan geometry.
+- Updated parent shotlist blob SHA: `75ac636a42475be3b564e3c0aadae24a2f84f64d`; updated supplement blob SHA: `cf4666e655628d4673999d513082826581fe916b`. Both files were fetched after write and the continuity additions were verified.
+- No image was generated in this pass. Candidate crop review, creator approval, and applicable terms review remain open.
 
 ## Canon / continuity guardrails retained
 - EP02: Nova's face, appearance, age, origin, and voice remain unapproved/unspecified. The Silence mechanism remains unexplained. The wrist gesture remains a clue, not a decoded instruction. The UNKNOWN VOICE remains unidentified.
