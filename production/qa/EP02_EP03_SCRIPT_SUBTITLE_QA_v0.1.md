@@ -5,8 +5,8 @@ Status: IDENTITY/COVERAGE CHECK PASSED; LANGUAGE REVIEW IN PROGRESS; NOT LOCKED
 ## Scope and source revisions
 - EP02 screenplay: `docs/EPISODES/EP02_SCREENPLAY_v0.1.md`, SHA-1 `ba6e3af2699c74e681f1b08376bf44b6e9920b75`.
 - EP03 screenplay: `docs/EPISODES/EP03_SCREENPLAY_v0.1.md`, SHA-1 `9fc180dcdfc847c7cf000e50cfce16ea364d0a3`.
-- EP02 Japanese translation draft: `production/subtitles/EP02_ja_translation_v0.1.md`, current blob SHA `b23bfe0271e3d5c03e824a1f7c18cdef3ba884f8`.
-- EP03 Japanese translation draft: `production/subtitles/EP03_ja_translation_v0.1.md`, current blob SHA `bb9cde30dcafafa13bfbe0c0d713227adb37aa6a` (2026-12-05 header count correction).
+- EP02 Japanese translation draft: `production/subtitles/EP02_ja_translation_v0.1.md`, current blob SHA `cc5d530b2d9de79213e797f662d27d8fe70aeb2c`.
+- EP03 Japanese translation draft: `production/subtitles/EP03_ja_translation_v0.1.md`, current blob SHA `e145f082f089806df2ebfde89ef5cce8351712bd` (2026-12-05 header count and translation corrections).
 
 ## Mechanical coverage audit
 | Check | EP02 | EP03 |
@@ -26,6 +26,13 @@ EP03:
 - NAR-EP03-013: changed 「ありふれた説明にも、意味はあった。」 to 「ありふれた説明も、役には立った。」 to preserve “were useful” rather than shifting it to “were meaningful”.
 - NAR-EP03-014: changed 「その一つ一つが、証拠の示していないものを明らかにした。」 to 「その一つ一つが、証拠が何ではないのかを示した。」 to preserve the original idea of ruling out what the evidence was not.
 The updated file was read back after the GitHub write.
+
+Additional line-level proofreading (2026-12-05):
+- EP02 NAR-EP02-010: 「二つの答え」→「二つの観測結果」, preserving the scene's two observations rather than implying two answers.
+- EP02 DLG-EP02-012: 「見られる場所じゃないところ」→「彼らに見られる場所じゃない」 for clearer, more natural dialogue while keeping the observers unidentified.
+- EP03 NAR-EP03-011: 「その印の何かを見覚えていた」→「その印に何か見覚えがあるようだった」 to correct unnatural Japanese without defining what Nova recognizes.
+- EP03 NAR-EP03-012: 「名前を与えようとはしなかった」→「名を与える準備ができていなかった」 to preserve “was not ready” rather than implying a deliberate refusal.
+- Both subtitle files were fetched again after update and the exact replacements were verified. These are draft translation corrections; full creator proofread and audio sync remain open.
 
 ## Subtitle layout preflight — not final line breaks
 Longest current Japanese text entries (count excludes ID/speaker labels):
