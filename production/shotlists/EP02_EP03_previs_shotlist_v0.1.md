@@ -15,11 +15,11 @@ Status: PROMPT DRAFTS / NO SHOTS GENERATED
 |---|---|---|---|---|---|
 | EP02-SQ01-SH001 | SQ01 | Establish sealed annex | Wide cinematic exterior of an unlisted late-22nd-century records annex at blue hour, functional concrete and weathered metal, no readable signage, wet pavement, one distant human silhouette approaching | 16:9 wide, slow push-in | No city name, logo, or definitive settlement identity |
 | EP02-SQ02-SH001 | SQ02 | Suggest recent presence | Close view of a sealed archive door with a thin line of fresh condensation disturbed by a recent touch; utilitarian materials, no legible interface text | Static close-up, shallow depth | Do not show a new symbol or hand identity |
-| EP02-SQ03-SH001 | SQ03 | Show Silence boundary | A corridor where fine dust is suspended in a clean horizontal boundary; beyond it a small mechanical indicator is frozen mid-cycle, realistic restrained science fiction | Locked-off symmetrical frame | The effect must be subtle and physically legible, not magical energy beams |
+| EP02-SQ03-SH001 | SQ03 | Show Silence boundary | The same narrow industrial annex corridor used throughout EP02: tall archive racks set against metal framing, a grooved hard floor, restrained warm practical lamps against cool slate shadows; fine dust forms a thin, subtle horizontal boundary, with a small mechanical indicator frozen mid-cycle beyond it. No glowing beam or new architecture | Locked-off symmetrical frame | Treat the architecture/materials as a provisional continuity anchor, not locked world canon; boundary must remain subtle and physically legible |
 | EP02-SQ04-SH001 | SQ04 | Aria's test | Anonymous gloved hand releases a small metal washer toward a floor seam; the washer is caught mid-fall at the boundary between moving and stopped air | Tight insert, no face | Hand/glove are temporary placeholders until Aria design is approved |
 | EP02-SQ05-SH001 | SQ05 | First reveal of Nova | Distant human silhouette inside the silent corridor, visible only as a backlit outline through suspended dust; no face, no age or body-size cues, no distinctive clothing | Wide shot, very slow optical push | Silhouette only; do not lock Nova's appearance or age |
 | EP02-SQ06-SH001 | SQ06 | Gesture echo | Two separate hands in matched composition near their own wrists, one in foreground and one as a soft reflection; exact gesture intentionally incomplete | Matched close insert | Do not decode or finalize the gesture; no face |
-| EP02-SQ12-SH001 | SQ12 | End hook | A wall clock in the annex resumes with one hand slightly out of alignment while the corridor remains still; no readable time digits | Close-up, restrained rack focus | Do not define the cause or duration of the event |
+| EP02-SQ12-SH001 | SQ12 | End hook | A wall clock mounted in the same established annex corridor resumes with one hand slightly out of alignment; preserve the corridor's metal framing, rack language and warm/cool lighting; no readable time digits | Close-up, restrained rack focus | Do not define the cause or duration of the event |
 
 ## EP03 — SEVEN CITIES
 
@@ -32,6 +32,12 @@ Status: PROMPT DRAFTS / NO SHOTS GENERATED
 | EP03-SQ08-SH001 | SQ08 | Compare orientation | Three evidence panels showing the same obscured placeholder rotated in different directions, arranged as a careful forensic comparison | Symmetrical locked frame | The rotation is a visual proposal, not a canon rule |
 | EP03-SQ09-SH001 | SQ09 | Seven-source convergence | Seven separate light pools on a dark archive table, each illuminating one anonymous record card; the cards share a barely visible blurred mark | Slow overhead pullback | Do not assign a unique city identity to each card |
 | EP03-SQ12-SH001 | SQ12 | Missing center hook | A paper comparison grid with seven occupied outer positions and a blank center space; restrained cold light, no labels | Slow push toward blank center | Do not claim the center is an eighth city or explain its meaning |
+
+## EP02 annex corridor — provisional continuity anchor
+- For shots that depict the same annex corridor (SQ03–SQ09 and SQ12), keep the same narrow industrial corridor, tall archive racks against metal framing, grooved hard floor, restrained warm practical lamps, and cool slate shadows. Maintain a consistent camera-axis and practical-light direction within a sequence unless the screenplay motivates a change.
+- The SQ03 r01 image is a generated candidate, not an approved location reference. Its red sensor and especially strong horizontal boundary are not mandatory canon elements; omit the red sensor unless a later approved reference requires it, and render the dust boundary more subtly than the candidate if needed.
+- Do not invent extra doors, branching corridors, floor-plan geometry, readable signage, or a definitive annex layout. Until the creator approves a location reference, this anchor is a production-continuity proposal only.
+- Keep the vestibule/entrance (SQ02) visually adjacent to the corridor but distinguishable; do not accidentally change the corridor into a different facility between shots.
 
 ## Continuity / generation notes
 - Keep palette and material language restrained: cool slate, aged paper, muted amber practical lights, low-saturation steel. This is a proposed visual direction, not locked canon.
