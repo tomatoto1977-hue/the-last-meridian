@@ -6,7 +6,7 @@ Status: IDENTITY/COVERAGE CHECK PASSED; LANGUAGE REVIEW IN PROGRESS; NOT LOCKED
 - EP02 screenplay: `docs/EPISODES/EP02_SCREENPLAY_v0.1.md`, SHA-1 `ba6e3af2699c74e681f1b08376bf44b6e9920b75`.
 - EP03 screenplay: `docs/EPISODES/EP03_SCREENPLAY_v0.1.md`, SHA-1 `9fc180dcdfc847c7cf000e50cfce16ea364d0a3`.
 - EP02 Japanese translation draft: `production/subtitles/EP02_ja_translation_v0.1.md`, current blob SHA `b23bfe0271e3d5c03e824a1f7c18cdef3ba884f8`.
-- EP03 Japanese translation draft: `production/subtitles/EP03_ja_translation_v0.1.md`, current blob SHA `ba5097437d124a0d8618cd8b3209c1a78b42dfc9`.
+- EP03 Japanese translation draft: `production/subtitles/EP03_ja_translation_v0.1.md`, current blob SHA `bb9cde30dcafafa13bfbe0c0d713227adb37aa6a` (2026-12-05 header count correction).
 
 ## Mechanical coverage audit
 | Check | EP02 | EP03 |
@@ -19,7 +19,7 @@ Status: IDENTITY/COVERAGE CHECK PASSED; LANGUAGE REVIEW IN PROGRESS; NOT LOCKED
 | Sequence count in screenplay | 12 | 12 |
 | Sequences covered by shotlist parent + supplement | 12/12 | 12/12 |
 
-The IDs and counts above were extracted from the current branch files. This verifies presence/count/order coverage, not the semantic accuracy of every translated sentence or exact audio timing.
+The IDs and counts above were extracted from the current branch files, including both narration cue sheets (24 each) and dialogue cue sheets (38 / 37). A follow-up audit found the EP03 subtitle header alone said 23 narration cues; it was corrected to 24 and read back. This verifies presence/count/order coverage, not the semantic accuracy of every translated sentence or exact audio timing.
 
 ## Language QA correction made
 EP03:
