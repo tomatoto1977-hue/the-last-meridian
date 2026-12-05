@@ -12,9 +12,12 @@ Status: RECORDING PREPARATION ONLY — NOT APPROVED AUDIO
 - No fabricated timestamps. Scene target windows below are guide windows, not measured cue timings.
 - Leave deliberate breathing room between cues; preserve Silence as an editorial event, not a noise defect.
 - Record a clean room-tone sample separately; no music printed into narration stems.
-- Naming: EP03_NAR-EPxx-###_take01.wav (actual format to follow approved studio export capability).
+- Naming: EP03_NAR-EP03-###_take01.wav (actual format to follow approved studio export capability).
 
 ## Cue list
+### NAR-EP03-001 — SQ01
+The mark had appeared in a damaged recording.
+
 ### NAR-EP03-002 — SQ01 — TWO RECORDS
 Now it had appeared in a place where no recording should have existed.
 
@@ -85,7 +88,7 @@ Seven records had survived.
 The thing they pointed toward had not.
 
 ## Count
-- Narration cues: 23
-- Exact cue IDs: NAR-EP03-002, NAR-EP03-003, NAR-EP03-004, NAR-EP03-005, NAR-EP03-006, NAR-EP03-007, NAR-EP03-008, NAR-EP03-009, NAR-EP03-010, NAR-EP03-011, NAR-EP03-012, NAR-EP03-013, NAR-EP03-014, NAR-EP03-015, NAR-EP03-016, NAR-EP03-017, NAR-EP03-018, NAR-EP03-019, NAR-EP03-020, NAR-EP03-021, NAR-EP03-022, NAR-EP03-023, NAR-EP03-024
+- Narration cues: 24
+- Exact cue IDs: NAR-EP03-001, NAR-EP03-002, NAR-EP03-003, NAR-EP03-004, NAR-EP03-005, NAR-EP03-006, NAR-EP03-007, NAR-EP03-008, NAR-EP03-009, NAR-EP03-010, NAR-EP03-011, NAR-EP03-012, NAR-EP03-013, NAR-EP03-014, NAR-EP03-015, NAR-EP03-016, NAR-EP03-017, NAR-EP03-018, NAR-EP03-019, NAR-EP03-020, NAR-EP03-021, NAR-EP03-022, NAR-EP03-023, NAR-EP03-024
 - Timings: NOT MEASURED
 - Voice recording: NOT DONE
