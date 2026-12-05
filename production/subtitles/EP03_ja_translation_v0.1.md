@@ -3,7 +3,7 @@
 状態：翻訳ドラフト／脚本未ロック／音声未収録／未同期
 原文：docs/EPISODES/EP03_SCREENPLAY_v0.1.md
 原文SHA-1：9fc180dcdfc847c7cf000e50cfce16ea364d0a3
-対応音声キュー：EP03 narration 23 cues / dialogue 37 cues
+対応音声キュー：EP03 narration 24 cues / dialogue 37 cues
 
 > 注意：これは英語開発脚本の仮訳です。七つの居住地の名称・外観、印の形状や意味、ノヴァの出自を確定するものではありません。JP Narrator Studio完成後、承認音声と脚本ロックを経て校正・同期します。タイムコードは付けていません。
 
