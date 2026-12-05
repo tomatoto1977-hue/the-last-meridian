@@ -12,9 +12,12 @@ Status: RECORDING PREPARATION ONLY — NOT APPROVED AUDIO
 - No fabricated timestamps. Scene target windows below are guide windows, not measured cue timings.
 - Leave deliberate breathing room between cues; preserve Silence as an editorial event, not a noise defect.
 - Record a clean room-tone sample separately; no music printed into narration stems.
-- Naming: EP02_NAR-EPxx-###_take01.wav (actual format to follow approved studio export capability).
+- Naming: EP02_NAR-EP02-###_take01.wav (actual format to follow approved studio export capability).
 
 ## Cue list
+### NAR-EP02-001 — SQ01
+The record had given Aria a place she had never visited.
+
 ### NAR-EP02-002 — SQ01 — THE UNLISTED ENTRANCE
 It had not told her what would be waiting there.
 
@@ -85,7 +88,7 @@ Aria had found the person the record did not contain.
 Now the record was preparing to lose her again.
 
 ## Count
-- Narration cues: 23
-- Exact cue IDs: NAR-EP02-002, NAR-EP02-003, NAR-EP02-004, NAR-EP02-005, NAR-EP02-006, NAR-EP02-007, NAR-EP02-008, NAR-EP02-009, NAR-EP02-010, NAR-EP02-011, NAR-EP02-012, NAR-EP02-013, NAR-EP02-014, NAR-EP02-015, NAR-EP02-016, NAR-EP02-017, NAR-EP02-018, NAR-EP02-019, NAR-EP02-020, NAR-EP02-021, NAR-EP02-022, NAR-EP02-023, NAR-EP02-024
+- Narration cues: 24
+- Exact cue IDs: NAR-EP02-001, NAR-EP02-002, NAR-EP02-003, NAR-EP02-004, NAR-EP02-005, NAR-EP02-006, NAR-EP02-007, NAR-EP02-008, NAR-EP02-009, NAR-EP02-010, NAR-EP02-011, NAR-EP02-012, NAR-EP02-013, NAR-EP02-014, NAR-EP02-015, NAR-EP02-016, NAR-EP02-017, NAR-EP02-018, NAR-EP02-019, NAR-EP02-020, NAR-EP02-021, NAR-EP02-022, NAR-EP02-023, NAR-EP02-024
 - Timings: NOT MEASURED
 - Voice recording: NOT DONE
