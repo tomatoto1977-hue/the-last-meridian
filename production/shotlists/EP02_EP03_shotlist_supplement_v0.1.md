@@ -8,31 +8,31 @@ This supplement fills sequence coverage gaps only. It does not replace the exist
 ## EP02 — THE GIRL OUTSIDE TIME
 
 ### EP02-SQ07-SH001 — The indicator advances
-A tight macro view of a small amber mechanical indicator inside a dark archive corridor. One suspended dust particle has just fallen while all surrounding dust remains fixed. Cool slate shadows, one warm practical light, realistic restrained science fiction, no readable labels, no people or faces.
+A tight macro view of a small mechanical indicator in the same EP02 annex corridor: metal framing and archive racks softly out of focus, grooved hard floor implied by the established location, cool slate shadows and restrained warm practical light. One suspended dust particle has just fallen while nearby dust remains fixed. No new architecture, readable labels, people, or faces.
 Camera: locked macro, shallow depth, slight rack focus from particle to indicator.
 Edit: 5–7 second hold; sound cue is one relay click, then room tone.
 Continuity: must match the previously established annex corridor and Silence boundary.
 
 ### EP02-SQ08-SH001 — The offer is refused
-Wide symmetrical corridor composition. Aria is represented only by a back-facing anonymous silhouette at the near edge; Nova remains a distant indistinct silhouette beyond the suspended-dust boundary. The open exit behind Aria has ordinary moving light, while the boundary continues subtly up the wall. No facial details, no costume canon.
+Wide symmetrical view down the same narrow annex corridor established in SQ03: same archive racks, metal framing, grooved hard floor, warm practical lamps and cool slate shadows. Aria is represented only by a back-facing anonymous silhouette at the near edge; Nova remains a distant indistinct silhouette beyond the subtle suspended-dust boundary. The open exit behind Aria has ordinary moving light; the boundary continues faintly up the wall. No new doors or layout changes, no facial details, no costume canon.
 Camera: static wide, strong depth lines, negative space between figures.
 Edit: slow 2–3% push-in; preserve the pause after Nova's refusal.
 Continuity: do not suggest Nova controls the zone.
 
 ### EP02-SQ09-SH001 — The boundary shifts
-A side-on view of the same corridor at the instant the suspended-dust boundary changes sides: a narrow line of particles falls on one side while the opposite side freezes. A single washer lies near the floor as a scale reference. No energy beam, no portal, no creature.
+A side-on view of the exact same EP02 annex corridor: preserve the rack spacing, metal framing, grooved hard floor, practical-light direction and cool/warm balance from SQ03. At the instant the suspended-dust boundary changes sides, a narrow line of particles falls on one side while the opposite side freezes. A single washer lies near the floor. No energy beam, portal, creature, or architectural change.
 Camera: locked-off profile view; the visual change must read without motion blur.
 Edit: use a subtle dissolve or mask transition between two still states only if both states are separately generated and reviewed.
 Continuity: same floor, door, light direction, and architecture as EP02-SQ03/SQ04.
 
 ### EP02-SQ10-SH001 — Offline decision
-Close over-shoulder view of an anonymous gloved hand turning a portable terminal face-down beside a paper evidence log. The terminal screen is dark or abstract, with no generated readable text. In the soft background, the corridor boundary remains visible.
+Close over-shoulder view of an anonymous gloved hand turning a portable terminal face-down beside a paper evidence log, positioned at the edge of the same annex corridor. Keep the established warm practical light, cool slate shadows and metal/rack material language; the same subtle corridor boundary remains softly visible in the background. No generated readable text or new room layout.
 Camera: 50mm-style close shot, focus on the hand and paper, background gently defocused.
 Edit: 4–6 second hold; no triumphal musical swell.
 Continuity: Aria's identity remains protected by framing until approved reference art exists.
 
 ### EP02-SQ11-SH001 — Seven clicks behind the wall
-A quiet close view of a blank section of annex wall with a barely visible seam and a small inspection lamp. A paper floor plan is held in the foreground, its far corridor line extending beyond the printed building outline. No symbols, no readable words, no new passage revealed.
+A quiet close view of a blank wall section within the same annex corridor, retaining its metal-framed industrial finish and established warm/cool lighting. A barely visible seam and small inspection lamp are present. A paper floor plan is held in the foreground, its far corridor line extending beyond the printed building outline. No new passage is shown or explained; no symbols or readable words.
 Camera: slow push toward the wall seam; keep the plan legible only as abstract geometry.
 Edit: 6-second hold with seven faint, uneven mechanical clicks in sound design.
 Continuity: do not explain what lies behind the wall.
