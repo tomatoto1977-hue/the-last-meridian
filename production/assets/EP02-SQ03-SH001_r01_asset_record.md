@@ -29,10 +29,15 @@ A long industrial archive corridor with tall storage racks, metal structure, war
 - [x] The location is an archive corridor, consistent with the EP02 annex setting.
 - [ ] Compare architecture, floor material, lamps, and shelf layout against all other approved annex shots.
 - [ ] Confirm whether the bright horizontal particle boundary is visually compatible with the script's subtle boundary (current result may be too visibly defined).
-- [ ] Review crop-safe areas for 16:9 1080p/720p edit.
+- [x] 16:9 framing preflight (2026-12-05): source is 1672 × 941 px (ratio 1.7779), effectively 16:9; no meaningful aspect-ratio crop is required. A 2–3% editorial push-in appears to retain the corridor's main visual anchors. The source is sufficient for a 720p downscale; a 1080p export would require modest upscaling and must be checked on the actual iPhone timeline.
 - [ ] Human creator approval.
 - [ ] Record the applicable OpenAI image-generation terms and commercial-use decision before monetized publication.
 - [ ] Copy binary into the project asset store/repository after review; this text manifest does not contain the PNG.
+
+## Visual preflight observation (2026-12-05)
+- The horizontal dust boundary is a strong, nearly frame-wide bright line and currently reads more emphatically than the screenplay's restrained observable boundary. Reduce its contrast/brightness in a later revision or select another candidate; do not treat the current line as approved canon.
+- The small red indicator is a prominent focal accent left of center. It is not required by the screenplay or world bible; retain only if it remains a minor mechanical detail in the final grade.
+- The composition is nearly exact 16:9, so the standard landscape frame needs essentially no crop. This does not establish approval for character/location continuity, final color grade, or monetized use.
 
 ## Editorial suggestion (not locked)
 Use as a 4–6 second still plate with a very slow 2–3% push-in. Keep the red sensor as a small point of focus; avoid adding UI text directly onto the image. Use sound design sparingly: ventilation bed, one restrained relay click, then reduce ambience at the boundary.
