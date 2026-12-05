@@ -43,6 +43,10 @@ Longest current Japanese text entries (count excludes ID/speaker labels):
 - EP03 DLG-EP03-035: 36 characters.
 These are candidates for manual line splitting in the final subtitle layout. Do not force line breaks or infer display duration until actual approved audio and edit timing exist.
 
+## Visual prompt canon correction
+- The parent EP02/EP03 previs shotlist described Nova in EP02-SQ05 as a “child-sized silhouette”, which introduced an unapproved age/body-size cue. Replaced it with “distant human silhouette” and explicitly prohibited age/body-size cues. Updated shotlist blob SHA: `9fc3b5664587af8fa2dac455bb01b2fb101704cc`; readback verified.
+- No image was generated in this pass. Existing EP02-SQ03 still remains a generated candidate only; its corridor continuity, boundary subtlety, crop, creator approval, and applicable terms review remain open.
+
 ## Canon / continuity guardrails retained
 - EP02: Nova's face, appearance, age, origin, and voice remain unapproved/unspecified. The Silence mechanism remains unexplained. The wrist gesture remains a clue, not a decoded instruction. The UNKNOWN VOICE remains unidentified.
 - EP03: seven settlements remain unnamed and visually undefined. The mark remains partially obscured; its exact geometry, orientation, and meaning are not finalized. The blank center is not evidence of an eighth settlement. The Archive remains an institutional system, not a named antagonist.
