@@ -21,3 +21,8 @@ Continuity: do not explain what lies behind the wall.
 ## Candidate still update — EP02-SQ12 (2026-12-10)
 - EP02-SQ12-SH001 r01 generated: PNG RGB 1672×941, 1,915,318 bytes, SHA-256 `7389c1a4b98b2a8363bb72a50d8b38e66d3581bb53888c3aa26932fb0a04329e`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 1,176,577 bytes, SHA-256 `f4f814b00891dffe9ba4ef12874af0efceeb4318975b410b6d2958ada503e597`. Candidate only; see `production/assets/EP02-SQ12-SH001_r01_asset_record.md`.
 - Static clock/corridor plate with subtle push-in only. It does not animate a backward second-hand jump or the dust fall. Character silhouette, continuity, rights/provenance and creator approval pending.
+
+
+## Candidate still update — EP02-SQ02 (2026-12-10)
+- SQ02-SH001 r01 generated: PNG RGB 1672×941, 1,851,672 bytes, SHA-256 `fa6f4a0ae89b71f2803360d18118454e4caadae1b06c207d232b55bf1a0af31`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 1,073,616 bytes, SHA-256 `353e4d19f3d9b67099e033b969173e838f705110a5fc3e653f8b75a9114bb665`. Candidate only; damp latch/evidence sleeve plate, no actual hand action. See `production/assets/EP02-SQ02-SH001_r01_asset_record.md`.
+- EP02 v0.3 ten-sequence coverage animatic adds SQ02 into chronological order. SQ05/SQ06 remain uncovered; 55.708333 sec silent still-plate preview, not episode-complete. See `production/animatics/EP02_ten_sequence_coverage_animatic_v0.3.md`.
