@@ -40,3 +40,8 @@ Continuity: do not explain what lies behind the wall.
 - SQ05 placeholder replaced by candidate still preview. SQ06 remains a clearly labelled six-second black VISUAL PENDING card. All twelve sequence positions remain in order.
 - Output `TLM_EP02_12sequence_structure_animatic_v0.5.mp4`: H.264 1920×1080, 24fps, 1,626 frames, 67.708333 sec, 13,999,718 bytes, SHA-256 `6b557a6cba35499167b3a3abaeb1d22413d325a41ce6cdc1b44f4659421916f0`. ffprobe readback confirmed.
 - Structural coverage only, not a 17-minute episode. No narration, dialogue, subtitles, BGM, SFX, or actual time/silence effects. SQ06 remains uncovered; candidate stills remain unapproved.
+
+
+## Candidate still update — EP02-SQ06 (2026-12-10)
+- SQ06-SH001 r01 close-up wrist gesture candidate: PNG 1672×941, 1,725,248 bytes, SHA-256 `b456b2c9272a45381f4cff4611e9df507dacab437a223360d42dd2b0c861768e`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 852,966 bytes, SHA-256 `2b3d7c66d7297c168c4715ce841e20fe7f553b86f28a9b7822515ee5a77067e6`. Candidate only; no face or definitive Nova design; gesture meaning remains unresolved. See `production/assets/EP02-SQ06-SH001_r01_asset_record.md`.
+- SQ06 placeholder replaced with candidate still preview in the v0.6 full-order structure animatic. Still-plate push-in only; no actual gesture animation, audio, or completed sequence. See `production/animatics/EP02_twelve_sequence_structure_animatic_v0.6.md`.
