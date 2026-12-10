@@ -33,3 +33,11 @@ Use as a 4–5 second establishing plate. Prefer a very restrained 100%→102% p
 - Creator approval: PENDING
 - Rights/provenance review: PENDING
 - Final-cut status: NOT APPROVED
+
+
+## Local animatic preview — 2026-12-10
+- Preview file: `TLM_EP02_SQ01_SH001_animatic_preview_v0.1.mp4` (local session artifact; not committed as binary).
+- SHA-256: `519376507434a5cb3f2e0e8f981d2bdee2998e087342bf98675ba630a20b7984`.
+- Technical check: H.264, 1920×1080, 24 fps, 108 frames, 4.500 seconds, 1,602,799 bytes; ffprobe readback passed.
+- Picture treatment: restrained centered 100%→102% push-in generated from the still; no audio stream, no narration, no subtitles, no additional scene content.
+- This is a single-shot animatic proof, not a completed episode segment, final edit, or release candidate. Creator approval and rights/provenance review remain pending.
