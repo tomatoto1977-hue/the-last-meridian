@@ -57,3 +57,8 @@ Continuity: do not explain what lies behind the wall.
 - EP03-SQ02-SH001 r01 seven-position comparison-board candidate: PNG RGB 1672×941, 2,415,124 bytes, SHA-256 `5fe3ab24326a96702bd4c58bc756229c5ab2adadd7eed7624a16843f08309f4a`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 2,517,595 bytes, SHA-256 `10115e5c0323e8f7b3831785fd8d9e7a9a4faf204435c1f1438d9b959fee58e3`. See `production/assets/EP03-SQ02-SH001_r01_asset_record.md`.
 - Seven outer positions around a blank center; three cards contain blurred/unreadable sample marks. No labels, city names, map geometry, coordinates, source identifiers, or canonical symbol details. Hands anonymous/out of focus.
 - Candidate only. Six-second still-plate push-in, not scene animation or proof of source provenance. Creator approval, continuity, provenance/usage terms and editorial fit pending.
+
+
+## EP03 opening animatic v0.1 — SQ01–SQ02 (2026-12-11)
+- Combined the two six-second candidate still-plate previews in screenplay order: SQ01 “TWO RECORDS” → SQ02 “THE COMPARISON”. Output `TLM_EP03_SQ01-SQ02_opening_animatic_v0.1.mp4`, H.264 1920×1080, 24fps, 288 frames, 12.000 sec, 3,572,768 bytes, SHA-256 `99ed95418a252852801b1b27d52dca6eb65aca7a77f65cb54be007f34549ba52`. FFprobe readback confirmed.
+- Silent direct cut only; no narration, dialogue, subtitles, music, SFX, transitions, or actual scene motion. Candidate stills remain unapproved; not an episode or release candidate. See `production/animatics/EP03_opening_SQ01-SQ02_animatic_v0.1.md`.
