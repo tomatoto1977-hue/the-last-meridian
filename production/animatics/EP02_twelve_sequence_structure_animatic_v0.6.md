@@ -5,8 +5,8 @@ Status: FULL SEQUENCE ORDER / CANDIDATE STILL COVERAGE / NOT A FINISHED EPISODE
 
 ## Output
 - File: `TLM_EP02_12sequence_structure_animatic_v0.6.mp4`
-- H.264, 1920×1080, 24fps, 1,626 frames, 67.708333 sec, 13,999,718 bytes.
-- SHA-256: `6b557a6cba35499167b3a3abaeb1d22413d325a41ce6cdc1b44f4659421916f0`
+- H.264, 1920×1080, 24fps, 1,626 frames, 67.708333 sec, 14,870,856 bytes.
+- SHA-256: `ef18ccf3d19fd495761882d92cae16c7aa48819d9634373e93604af5b6bb3c62`
 - FFprobe readback confirmed codec, dimensions, frame rate, frame count and duration.
 
 ## Sequence order
