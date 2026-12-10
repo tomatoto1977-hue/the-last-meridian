@@ -1,0 +1,66 @@
+# THE LAST MERIDIAN — Three-Episode Release Readiness
+Version: 0.1.0 | Date: 2026-12-10 JST
+Status: PRODUCTION PREPAREDNESS / NOT RELEASE-READY
+
+## Purpose
+This is the operational release gate for EP01–EP03. It consolidates the current repository evidence and identifies the shortest safe path to a reviewable three-episode package. It does not replace the series bible, screenplay, QA report, or creator approval.
+
+## Verified repository baseline
+- Repository: `tomatoto1977-hue/the-last-meridian`
+- Working branch: `feat/ep01-production-foundation`
+- Branch HEAD at review: `db712da79e58cbba614a83e6a848b10f5ccff0cf`
+- Main branch was not changed. No PR, merge, deployment, GitHub Actions run, paid asset purchase, or public posting was performed in this pass.
+
+## Episode status
+
+| Episode | Written package | Visual package | Audio / edit | Release state |
+|---|---|---|---|---|
+| EP01 — THE MISSING MINUTE | Screenplay v0.2 and Japanese translation v0.2; narration ID parity 30/30; SQ09 NAR-023 corrected to “trace / 手がかり” | Existing shotlist and remediation card; no current-session source MP4 available; visual defects Q-001–Q-010 remain open | Music/SFX cue sheet: 12 sequence cues + 14 SFX intentions; actual licensed music/SFX, voice, mix and export not complete | NOT LOCKED |
+| EP02 — THE GIRL OUTSIDE TIME | Screenplay v0.1 draft; Japanese translation v0.1 draft; narration 24/24, dialogue 38/38 coverage | 7 previs prompts; two still candidates exist for SQ03 and SQ04; both remain unapproved; binary candidate images are local, not committed | Narration/dialogue cue sheets exist; no approved voice, recorded dialogue, mix, or render | NOT LOCKED |
+| EP03 — SEVEN CITIES | Screenplay v0.1 draft; Japanese translation v0.1 draft; narration 24/24, dialogue 37/37 coverage | 7 previs prompts; no approved final-cut stills; mark and seven settlements remain undefined | Narration/dialogue cue sheets exist; no approved voice, recorded dialogue, mix, or render | NOT LOCKED |
+
+## Canon and editorial controls
+- Nova's age, face, appearance, origin and voice remain unspecified until creator-approved references exist. Use back views, silhouette, hands, or cropped framing only.
+- The UNKNOWN VOICE remains unidentified. The Silence mechanism remains unexplained.
+- The wrist gesture is a clue, not a decoded instruction.
+- EP03's mark remains obscured; do not finalize its geometry, orientation, or meaning.
+- The seven settlements remain unnamed and visually undefined. The blank center is a question, not proof of an eighth settlement.
+- The archive system is an institutional interface, not a named antagonist.
+- Do not introduce monsters, portals, factions, explanatory cosmology, settlement names, or invented geography.
+- Generated stills are candidates only. Every asset needs provenance/terms review and creator approval before final cut.
+
+## Critical path — minimum viable review package
+1. **Recover and identify source media.** Obtain the exact current EP01 source MP4 and confirm its filename, duration, frame rate, dimensions, audio streams and SHA-256 before editing. The historical scan timestamps in the EP01 remediation card are leads only; they have not been re-audited against the current file.
+2. **Complete JP Narrator Studio acceptance.** Confirm the approved profile/engine, real TTS output, persistent storage/recovery, licensing and iPhone Safari workflow. Do not substitute an unapproved voice. Do not expose service tokens in browser code or exported project files.
+3. **Generate approved narration and dialogue.** Use the locked screenplay revisions and cue sheets; record source/profile metadata and retain separate narration/dialogue stems.
+4. **Complete picture edit.** Resolve EP01 Q-001–Q-010 against the actual source. For EP02/EP03, generate only the minimum necessary plates from existing shotlists; use editor overlays for text rather than generated text. Preserve the established corridor continuity in EP02.
+5. **Music and sound.** Select only rights-cleared assets; record provenance and permitted uses. Build separate dialogue, narration, music and SFX stems. Respect the Silence as a deliberate sound-design event; do not fill it with explanatory effects.
+6. **Subtitle and runtime lock.** Proofread against the locked script and actual approved audio. Create timed SRT only after audio exists. Measure each final cut; 17:00 is a target, not a verified runtime.
+7. **Technical QA.** Export 16:9 master(s), verify audio peaks/clipping, subtitle legibility, black frames, missing media, continuity, and full-length playback on iPhone.
+8. **Human release gate.** Creator reviews all three complete episodes, approves assets/credits/metadata, and explicitly authorizes publication. Publishing remains manual.
+
+## Current blockers that require source material or human acceptance
+- EP01 source MP4 is not present in the current working session; no actual repair, re-listening, mix, or export can be claimed.
+- JP Narrator Studio RC46 and Safari implementation have automated test evidence, but real engine output, licensing, target-container operation, persistent-volume recovery, server-to-server integration and physical iPhone acceptance are not all proven.
+- No approved character reference sheets for Aria or Nova.
+- No final-cut approval for existing EP02 candidate stills.
+- No rights-cleared, selected music/SFX library for the final mixes.
+- No creator script lock, final audio approval, timed subtitles, full-length iPhone playback, or release approval.
+
+## Completion definition
+A reviewable release candidate exists only when each episode has:
+- locked screenplay and approved performance;
+- complete picture edit and approved/provenance-cleared assets;
+- final dialogue/narration/music/SFX mix;
+- synchronized Japanese subtitles;
+- measured runtime and verified 16:9 export;
+- full-length iPhone playback QA;
+- creator approval.
+
+The series is **not complete** until all three episodes meet these gates. Partial completion must be labeled by episode and by deliverable; a script, cue sheet, still candidate, automated test, or edit card is not a finished MP4.
+
+## Session evidence
+- Branch state read from GitHub API on 2026-12-10 JST.
+- Screenplays, subtitle drafts, previs shotlist and QA report were read from the feature branch.
+- EP01 audio cue sheet and edit remediation card were read from the feature branch.
+- No source MP4 was uploaded in this session. No voice was generated, no music/SFX licensed, no MP4 exported, no Actions/deploy/merge/publication performed.
