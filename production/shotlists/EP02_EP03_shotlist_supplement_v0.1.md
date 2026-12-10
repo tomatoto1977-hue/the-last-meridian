@@ -51,3 +51,9 @@ Continuity: do not explain what lies behind the wall.
 - EP03-SQ01-SH001 r01 two-records composition candidate: PNG RGB 1672×941, 2,230,759 bytes, SHA-256 `01eb1cc83066dce6f20742427cc3cd5e4532254b89f301591fd888f2c8492f0e`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 1,055,948 bytes, SHA-256 `22c5f36215ca14ebc89af4e5f3bee6410631c464968e20207b39b76e996577c7`. See `production/assets/EP03-SQ01-SH001_r01_asset_record.md`.
 - Alternative composition for two independent records. Mark areas remain blurred/unreadable; no dates, source identifiers, settlement names, or canonical symbol geometry are introduced. Observer is anonymous and out of focus.
 - Candidate only. Still-plate push-in, not scene animation. Creator approval, continuity, provenance/usage terms and editorial fit pending.
+
+
+## EP03 candidate still update — SQ02 (2026-12-11)
+- EP03-SQ02-SH001 r01 seven-position comparison-board candidate: PNG RGB 1672×941, 2,415,124 bytes, SHA-256 `5fe3ab24326a96702bd4c58bc756229c5ab2adadd7eed7624a16843f08309f4a`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 2,517,595 bytes, SHA-256 `10115e5c0323e8f7b3831785fd8d9e7a9a4faf204435c1f1438d9b959fee58e3`. See `production/assets/EP03-SQ02-SH001_r01_asset_record.md`.
+- Seven outer positions around a blank center; three cards contain blurred/unreadable sample marks. No labels, city names, map geometry, coordinates, source identifiers, or canonical symbol details. Hands anonymous/out of focus.
+- Candidate only. Six-second still-plate push-in, not scene animation or proof of source provenance. Creator approval, continuity, provenance/usage terms and editorial fit pending.
