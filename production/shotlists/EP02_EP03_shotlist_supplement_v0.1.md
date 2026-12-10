@@ -73,3 +73,13 @@ Continuity: do not explain what lies behind the wall.
 ## EP03 opening animatic v0.2 — SQ01–SQ03 (2026-12-11)
 - Extended the opening previs to three screenplay-order candidate plates: SQ01 “TWO RECORDS” → SQ02 “THE COMPARISON” → SQ03 “THE FIRST MATCH”. Output `TLM_EP03_SQ01-SQ03_opening_animatic_v0.2.mp4`, H.264 1920×1080, 24fps, 432 frames, 18.000 sec, 4,780,985 bytes, SHA-256 `847c32b8bfd80e40b82b4666a143f03671e13e70d0052671e0239504631ed242`. FFprobe readback confirmed.
 - Direct concatenation of three six-second still-plate previews. Silent; no narration, dialogue, subtitles, music, SFX, transitions, or actual scene movement. All source plates remain unapproved candidates. Not a completed scene or episode. See `production/animatics/EP03_opening_SQ01-SQ03_animatic_v0.2.md`.
+
+
+## EP03 candidate still update — SQ04 (2026-12-11)
+- EP03-SQ04-SH001 r01 “DIFFERENT CLOCKS” candidate: PNG RGB 1672×941, 2,411,440 bytes, SHA-256 `91eeab15a9a1391089b41cf47cbf7d343b716bef66c3352d9777b6f24878ea57`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 2,795,627 bytes, SHA-256 `507a290d1f4b241abb0e0c98dd3c7ba716b73458fa6833e3845de57295ecacf3`. See `production/assets/EP03-SQ04-SH001_r01_asset_record.md`.
+- Two independent timekeeping records with different layouts and varied clock faces; all text and values remain blurred/unreadable, and corner marks remain non-canonical. Anonymous hands only. No date, location, issuer, source ID, or exact time is asserted.
+- Candidate only; subtle still-plate push-in, not clock animation or a completed scene. Creator approval, provenance/usage terms, continuity and editorial fit pending.
+
+## EP03 opening animatic v0.3 — SQ01–SQ04 (2026-12-11)
+- Extended the opening previs with SQ04 in screenplay order. Output `TLM_EP03_SQ01-SQ04_opening_animatic_v0.3.mp4`, H.264 1920×1080, 24fps, 576 frames, 24.000 sec, 8,049,663 bytes, SHA-256 `988f0d85c8ac76ae77f7d5913511660a650facf2b6c81ac9000b7b15c796de13`. FFprobe readback confirmed.
+- Four six-second still-plate previews concatenated. Silent; no narration, dialogue, subtitles, music, SFX, transitions, or actual scene movement. All plates remain unapproved candidates. Not an episode cut. See `production/animatics/EP03_opening_SQ01-SQ04_animatic_v0.3.md`.
