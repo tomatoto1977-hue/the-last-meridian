@@ -45,3 +45,9 @@ Continuity: do not explain what lies behind the wall.
 ## Candidate still update — EP02-SQ06 (2026-12-10)
 - SQ06-SH001 r01 close-up wrist gesture candidate: PNG 1672×941, 1,725,248 bytes, SHA-256 `b456b2c9272a45381f4cff4611e9df507dacab437a223360d42dd2b0c861768e`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 852,966 bytes, SHA-256 `2b3d7c66d7297c168c4715ce841e20fe7f553b86f28a9b7822515ee5a77067e6`. Candidate only; no face or definitive Nova design; gesture meaning remains unresolved. See `production/assets/EP02-SQ06-SH001_r01_asset_record.md`.
 - SQ06 placeholder replaced with candidate still preview in the v0.6 full-order structure animatic. Still-plate push-in only; no actual gesture animation, audio, or completed sequence. See `production/animatics/EP02_twelve_sequence_structure_animatic_v0.6.md`.
+
+
+## EP03 candidate still update — SQ01 (2026-12-10)
+- EP03-SQ01-SH001 r01 two-records composition candidate: PNG RGB 1672×941, 2,230,759 bytes, SHA-256 `01eb1cc83066dce6f20742427cc3cd5e4532254b89f301591fd888f2c8492f0e`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 1,055,948 bytes, SHA-256 `22c5f36215ca14ebc89af4e5f3bee6410631c464968e20207b39b76e996577c7`. See `production/assets/EP03-SQ01-SH001_r01_asset_record.md`.
+- Alternative composition for two independent records. Mark areas remain blurred/unreadable; no dates, source identifiers, settlement names, or canonical symbol geometry are introduced. Observer is anonymous and out of focus.
+- Candidate only. Still-plate push-in, not scene animation. Creator approval, continuity, provenance/usage terms and editorial fit pending.
