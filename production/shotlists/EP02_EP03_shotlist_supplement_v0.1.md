@@ -83,3 +83,12 @@ Continuity: do not explain what lies behind the wall.
 ## EP03 opening animatic v0.3 — SQ01–SQ04 (2026-12-11)
 - Extended the opening previs with SQ04 in screenplay order. Output `TLM_EP03_SQ01-SQ04_opening_animatic_v0.3.mp4`, H.264 1920×1080, 24fps, 576 frames, 24.000 sec, 8,049,663 bytes, SHA-256 `988f0d85c8ac76ae77f7d5913511660a650facf2b6c81ac9000b7b15c796de13`. FFprobe readback confirmed.
 - Four six-second still-plate previews concatenated. Silent; no narration, dialogue, subtitles, music, SFX, transitions, or actual scene movement. All plates remain unapproved candidates. Not an episode cut. See `production/animatics/EP03_opening_SQ01-SQ04_animatic_v0.3.md`.
+
+
+## EP03 candidate still update — SQ05 (2026-12-11)
+- EP03-SQ05-SH001 r01 “THE CORRECTION” candidate: PNG RGB 1672×941, 1,765,726 bytes, SHA-256 `f60af7b6bc6867e81d06d38fd244316e26b0ff8b5a039c191abd67b3a419a2e1`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 1,144,599 bytes, SHA-256 `e609b5afa8560d833ba69849e5b75b920eb91960e68cbc68e6ca4250648ee065`. See `production/assets/EP03-SQ05-SH001_r01_asset_record.md`.
+- Read-only archive display with one blank row gap and separate local backup drive. Text/identifiers are unreadable; no named antagonist or causal explanation is added. Candidate only; still-plate push-in, not an actual UI animation. Rights, creator approval, continuity and editorial review pending.
+
+## EP03 opening animatic v0.4 — SQ01–SQ05 (2026-12-11)
+- Extended the opening previs with SQ05 in screenplay order. Output `TLM_EP03_SQ01-SQ05_opening_animatic_v0.4.mp4`, H.264 1920×1080, 24fps, 720 frames, 30.000 sec, 9,267,024 bytes, SHA-256 `babd31c5ff44d97ff28c9371378de672de1d84657613e1a15450fbbf19d01d40`. FFprobe readback confirmed.
+- Five six-second still-plate previews concatenated. Silent; no narration, dialogue, subtitles, music, SFX, transitions, or actual scene movement. All plates remain unapproved candidates. Not an episode cut. See `production/animatics/EP03_opening_SQ01-SQ05_animatic_v0.4.md`.
