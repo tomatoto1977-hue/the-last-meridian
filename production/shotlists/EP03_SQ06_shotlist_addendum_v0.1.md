@@ -16,3 +16,23 @@ Status: PROMPT / CANDIDATE STILL / NOT APPROVED
 - Six-second silent preview: H.264 1920×1080, 24fps, 144 frames, 1,307,332 bytes, SHA-256 `1ea37d0b65fa9cbd7aa3a2f0e0ce3a0ccf1dbfaecc7729bdc16bb2b15e5a0c80`.
 - Asset record: `production/assets/EP03-SQ06-SH001_r01_asset_record.md`.
 - Preview is still-plate push-in only; no animated drawing, acting, audio, or subtitle timing.
+
+
+# EP03 SQ07 Shotlist Addendum v0.1
+
+Date: 2026-12-11 JST
+Status: PROMPT / CANDIDATE STILL / NOT APPROVED
+
+## EP03-SQ07-SH001 — THE ORDINARY EXPLANATION
+- Framing: overhead/oblique research desk insert; generic manuals, inspection-stamp references, routing-code examples, power-grid seal references, anonymous physical industrial plate, unreadable monitor. One cropped hand may sort a card; no identifiable character traits.
+- Action intention: Aria tests ordinary explanations. Show distinct reference categories without implying that any one is the source or issuer.
+- Camera: six-second restrained push-in; no flashy montage, no reveal, no UI animation.
+- Sound intention: later add quiet paper handling and restrained room tone only; current preview remains silent.
+- Editorial: generic printed motifs must not resemble or reconstruct the canonical EP01 mark. No real company marks, readable issuer data, invented labels, dates, source IDs, or settlement names. If explanatory text is required, use editor overlays verified against the locked screenplay.
+- Continuity: hand/wardrobe identity and desk geography remain unapproved; candidate only.
+
+## Candidate evidence — 2026-12-11
+- Still: PNG RGB 1672×941, 2,142,049 bytes, SHA-256 `b2902aef5de9c22b801a84faa4c9a336df570f0b52c077485d3f891e6a947253`.
+- Six-second silent preview: H.264 1920×1080, 24fps, 144 frames, 1,012,772 bytes, SHA-256 `827bea1a7d28218c64a4b839767ca0b01729c5bc5ede4d0f33363b3534a071c4`.
+- Asset record: `production/assets/EP03-SQ07-SH001_r01_asset_record.md`.
+- Preview is still-plate push-in only; no acting, audio, or subtitle timing.
