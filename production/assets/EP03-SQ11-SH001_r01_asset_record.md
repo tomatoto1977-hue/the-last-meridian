@@ -8,7 +8,7 @@ Source: EP03 screenplay v0.1 and SQ10–SQ12 editorial handoff v0.1.
 A disconnected terminal shows only the exact scripted request text: “Comparison package required for correction.” A neutral disconnected-link glyph is visual shorthand; it does not explain how the offline terminal received the request.
 
 ## Candidate evidence
-- Still: PNG RGB 1920×1080, 1,147,471 bytes, SHA-256 ab daf9f268acc20b615a31e7520c820407132d89622a4726363ff164559bc0af (remove the space after “ab” when verifying).
+- Still: PNG RGB 1920×1080, 1,147,471 bytes, SHA-256 abdaf9f268acc20b615a31e7520c820407132d89622a4726363ff164559bc0af.
 - Six-second preview: H.264 1920×1080, 24fps, 144 frames, 6.000 sec, 5,494,488 bytes, SHA-256 bfc92ffecdd818977b7c3bea95f4d9509e14e516db91d7fe97336ef2819efc02.
 - Restrained still-plate push-in only. The repeated request and power-down action remain edit/performance beats.
 
