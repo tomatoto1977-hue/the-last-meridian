@@ -26,3 +26,7 @@ Continuity: do not explain what lies behind the wall.
 ## Candidate still update — EP02-SQ02 (2026-12-10)
 - SQ02-SH001 r01 generated: PNG RGB 1672×941, 1,851,672 bytes, SHA-256 `fa6f4a0ae89b71f2803360d18118454e4caadae1b06c207d232b55bf1a0af31`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 1,073,616 bytes, SHA-256 `353e4d19f3d9b67099e033b969173e838f705110a5fc3e653f8b75a9114bb665`. Candidate only; damp latch/evidence sleeve plate, no actual hand action. See `production/assets/EP02-SQ02-SH001_r01_asset_record.md`.
 - EP02 v0.3 ten-sequence coverage animatic adds SQ02 into chronological order. SQ05/SQ06 remain uncovered; 55.708333 sec silent still-plate preview, not episode-complete. See `production/animatics/EP02_ten_sequence_coverage_animatic_v0.3.md`.
+
+
+## EP02 full-order structure pass — 2026-12-10
+- Created a 12-sequence chronological structure animatic v0.4. SQ05 and SQ06 are represented by clearly labelled six-second black VISUAL PENDING cards; they are not coverage or approved assets. The file is 67.708333 seconds, silent, and not the 17-minute episode. See `production/animatics/EP02_twelve_sequence_structure_animatic_v0.4.md`.
