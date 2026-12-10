@@ -74,6 +74,7 @@ Continuity: no readable generated UI text; add any approved words as editor over
 - EP03 coverage: 12/12 sequences have at least one prompt when combined with the parent shotlist.
 - Total prompts across parent + supplement: 24 (12 per episode).
 - Prompts generated as images: 0 in this supplement.
+- Related parent-shot candidate: EP02-SQ04-SH001 r01 generated on 2026-12-10; candidate only, not approved. See `production/assets/EP02-SQ04-SH001_r01_asset_record.md` and `production/edit-cards/EP02-SQ04-SH001_iPhone_edit_card_v0.1.md`.
 - Video clips rendered: 0.
 - Character/location references approved: 0.
 - Rights/provenance audit: pending.
