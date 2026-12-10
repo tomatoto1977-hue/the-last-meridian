@@ -90,3 +90,5 @@ Continuity: no readable generated UI text; add any approved words as editor over
 - Rendered video previews now verified: EP02 SQ01 4.50s; SQ01/SQ03/SQ04 assembly 13.458s; SQ07 6.25s; SQ08 6.00s. These are local previs files, not finished episode footage.
 
 - EP02-SQ09-SH001 boundary-shift floor-level still candidate r01 generated 2026-12-10; 6.00s silent animatic preview rendered. Single still plate only; does not animate the boundary. Continuity/provenance/creator approval pending. See `production/assets/EP02-SQ09-SH001_r01_asset_record.md`.
+
+- EP02-SQ10-SH001 anonymous terminal/evidence-log still candidate r01 generated 2026-12-10; 6.00s silent animatic preview rendered. Candidate only; device/action/continuity/provenance/creator approval pending. See `production/assets/EP02-SQ10-SH001_r01_asset_record.md`.
