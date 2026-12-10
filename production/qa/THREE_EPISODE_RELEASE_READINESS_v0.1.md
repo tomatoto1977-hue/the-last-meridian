@@ -8,7 +8,7 @@ This is the operational release gate for EP01–EP03. It consolidates the curren
 ## Verified repository baseline
 - Repository: `tomatoto1977-hue/the-last-meridian`
 - Working branch: `feat/ep01-production-foundation`
-- Branch HEAD at review: `db712da79e58cbba614a83e6a848b10f5ccff0cf`
+- Branch HEAD at this readiness review: `5150fe1bb7dc0216173e109ceab86c0a8a05cb39` (before the subsequent blueprint commit).
 - Main branch was not changed. No PR, merge, deployment, GitHub Actions run, paid asset purchase, or public posting was performed in this pass.
 
 ## Episode status
@@ -16,7 +16,7 @@ This is the operational release gate for EP01–EP03. It consolidates the curren
 | Episode | Written package | Visual package | Audio / edit | Release state |
 |---|---|---|---|---|
 | EP01 — THE MISSING MINUTE | Screenplay v0.2 and Japanese translation v0.2; narration ID parity 30/30; SQ09 NAR-023 corrected to “trace / 手がかり” | Existing shotlist and remediation card; no current-session source MP4 available; visual defects Q-001–Q-010 remain open | Music/SFX cue sheet: 12 sequence cues + 14 SFX intentions; actual licensed music/SFX, voice, mix and export not complete | NOT LOCKED |
-| EP02 — THE GIRL OUTSIDE TIME | Screenplay v0.1 draft; Japanese translation v0.1 draft; narration 24/24, dialogue 38/38 coverage | 7 previs prompts; two still candidates exist for SQ03 and SQ04; both remain unapproved; binary candidate images are local, not committed | Narration/dialogue cue sheets exist; no approved voice, recorded dialogue, mix, or render | NOT LOCKED |
+| EP02 — THE GIRL OUTSIDE TIME | Screenplay v0.1 draft; Japanese translation v0.1 draft; narration 24/24, dialogue 38/38 coverage | Twelve-sequence silent structure animatic v0.6 exists (67.708 sec); sequence slots use candidate still-plate coverage, including SQ05/SQ06; all candidate assets remain unapproved and the animatic is not a full episode. Picture Edit Blueprint v0.1 now defines target coverage for all 12 sequences. | Narration/dialogue cue sheets exist; no approved voice, recorded dialogue, mix, timed subtitles, or full-length render | NOT LOCKED |
 | EP03 — SEVEN CITIES | Screenplay v0.1 draft; Japanese translation v0.1 draft; narration 24/24, dialogue 37/37 coverage | 7 previs prompts; no approved final-cut stills; mark and seven settlements remain undefined | Narration/dialogue cue sheets exist; no approved voice, recorded dialogue, mix, or render | NOT LOCKED |
 
 ## Canon and editorial controls
@@ -33,7 +33,7 @@ This is the operational release gate for EP01–EP03. It consolidates the curren
 1. **Recover and identify source media.** Obtain the exact current EP01 source MP4 and confirm its filename, duration, frame rate, dimensions, audio streams and SHA-256 before editing. The historical scan timestamps in the EP01 remediation card are leads only; they have not been re-audited against the current file.
 2. **Complete JP Narrator Studio acceptance.** Confirm the approved profile/engine, real TTS output, persistent storage/recovery, licensing and iPhone Safari workflow. Do not substitute an unapproved voice. Do not expose service tokens in browser code or exported project files.
 3. **Generate approved narration and dialogue.** Use the locked screenplay revisions and cue sheets; record source/profile metadata and retain separate narration/dialogue stems.
-4. **Complete picture edit.** Resolve EP01 Q-001–Q-010 against the actual source. For EP02/EP03, generate only the minimum necessary plates from existing shotlists; use editor overlays for text rather than generated text. Preserve the established corridor continuity in EP02.
+4. **Complete picture edit.** Resolve EP01 Q-001–Q-010 against the actual source. For EP02, use `production/edit-plans/EP02_picture_edit_blueprint_v0.1.md` as the editorial handoff, then build and review the actual sequence coverage; the 67.7-second v0.6 animatic is only a silent structure reference. For EP03, generate only the minimum necessary plates from existing shotlists. Use editor overlays for text rather than generated text and preserve provisional corridor continuity in EP02.
 5. **Music and sound.** Select only rights-cleared assets; record provenance and permitted uses. Build separate dialogue, narration, music and SFX stems. Respect the Silence as a deliberate sound-design event; do not fill it with explanatory effects.
 6. **Subtitle and runtime lock.** Proofread against the locked script and actual approved audio. Create timed SRT only after audio exists. Measure each final cut; 17:00 is a target, not a verified runtime.
 7. **Technical QA.** Export 16:9 master(s), verify audio peaks/clipping, subtitle legibility, black frames, missing media, continuity, and full-length playback on iPhone.
@@ -61,7 +61,8 @@ The series is **not complete** until all three episodes meet these gates. Partia
 
 ## Session evidence
 - Branch state read from GitHub API on 2026-12-10 JST.
-- Screenplays, subtitle drafts, previs shotlist and QA report were read from the feature branch.
+- Screenplays, subtitle drafts, previs shotlist and QA report were read from the feature branch. EP02 v0.6 animatic, SQ06 candidate record, and current EP02/EP03 shotlist supplement were independently read back; the 67.7-second file remains structural only.
+- Added `production/edit-plans/EP02_picture_edit_blueprint_v0.1.md` (12-sequence timing and coverage handoff); readback confirmed. Updated this readiness report's EP02 visual status and stale branch-baseline reference.
 - EP01 audio cue sheet and edit remediation card were read from the feature branch.
 - No source MP4 was uploaded in this session. No voice was generated, no music/SFX licensed, no MP4 exported, no Actions/deploy/merge/publication performed.
 
