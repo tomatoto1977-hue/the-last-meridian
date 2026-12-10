@@ -64,3 +64,12 @@ The series is **not complete** until all three episodes meet these gates. Partia
 - Screenplays, subtitle drafts, previs shotlist and QA report were read from the feature branch.
 - EP01 audio cue sheet and edit remediation card were read from the feature branch.
 - No source MP4 was uploaded in this session. No voice was generated, no music/SFX licensed, no MP4 exported, no Actions/deploy/merge/publication performed.
+
+
+## 2026-12-10 — EP02 three-shot local animatic update
+- The newly uploaded MP4 was inspected and matched the previously generated 4.5-second EP02-SQ01 preview exactly (SHA-256 `519376507434a5cb3f2e0e8f981d2bdee2998e087342bf98675ba630a20b7984`); it is not the EP01 source movie.
+- A further 3-shot EP02 preview was assembled locally from the existing SQ01, SQ03 and SQ04 still candidates in that order.
+- Output: `TLM_EP02_SQ01-SQ03-SQ04_animatic_3shot_v0.1.mp4`; H.264, 1920×1080, 24 fps, 324 frames, 13.458333 s, 4,214,274 bytes; SHA-256 `356ad4186d1c4e8c0df3742a4fdf363d803b37f1d581260ab79e27e841947bf2`.
+- No audio, narration, subtitles, titles, or new lore added. All source stills remain unapproved candidates; this is a local previs assembly, not a finished scene or episode. SQ03 boundary/red indicator and SQ04 continuity remain review holds.
+- Record: `production/animatics/EP02_3shot_animatic_v0.1.md` (GitHub readback verified).
+- Overall release status remains NOT RELEASE-READY. EP01 source MP4, approved JP Narrator Studio audio, rights/provenance review, remaining shots, final mix, timed subtitles, measured runtime, full-length iPhone QA, and creator approval are still required.
