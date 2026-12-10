@@ -85,4 +85,6 @@ Continuity: no readable generated UI text; add any approved words as editor over
 - EP02-SQ01-SH001 r01 exterior plate generated: 1672×941 RGB PNG, 2,382,457 bytes, SHA-256 `d29081927c0f92806955da2e1c902a0c96336ec245d1d69e0b4d39ba3adf072c`. Candidate only; creator approval and rights/provenance review pending. See `production/assets/EP02-SQ01-SH001_r01_asset_record.md` and `production/edit-cards/EP02-SQ01-SH001_iPhone_edit_card_v0.1.md`.
 - EP02 generated still candidates now recorded: SQ01, SQ03, SQ04 (all not approved). This does not imply coverage of all 12 sequences with approved visuals.
 - EP03 final-cut still candidates: none approved.
-- Rendered video clips / completed MP4s: none verified in this session.
+- EP02-SQ07-SH001 indicator macro candidate r01 generated 2026-12-10; 6.25s silent animatic preview rendered. Candidate only; see `production/assets/EP02-SQ07-SH001_r01_asset_record.md`.
+- EP02-SQ08-SH001 corridor/anonymous silhouettes candidate r01 generated 2026-12-10; 6.00s silent animatic preview rendered. Candidate only; see `production/assets/EP02-SQ08-SH001_r01_asset_record.md`.
+- Rendered video previews now verified: EP02 SQ01 4.50s; SQ01/SQ03/SQ04 assembly 13.458s; SQ07 6.25s; SQ08 6.00s. These are local previs files, not finished episode footage.
