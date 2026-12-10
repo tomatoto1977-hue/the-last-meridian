@@ -1,5 +1,5 @@
 # EP02–EP03 Shotlist Supplement — Coverage for Every Sequence
-Version: 0.1.1 | Date: 2026-12-10 JST
+Version: 0.1.2 | Date: 2026-12-10 JST
 Status: PROMPT DRAFTS / CANDIDATE STILLS / NOT APPROVED
 Parent: production/shotlists/EP02_EP03_previs_shotlist_v0.1.md
 
@@ -16,3 +16,8 @@ Continuity: do not explain what lies behind the wall.
 ## Candidate still update — 2026-12-10
 - EP02-SQ11-SH001 r01 generated: PNG RGB 1672×941, 2,048,407 bytes, SHA-256 `6e5666f99bf31e664c216d8f41bfb87e9fd2571d886bb2ce8edce1b39c2fbdb7`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 1,227,661 bytes, SHA-256 `8e0b278b04bc4ddcba33681da80d419c51dd93d17d9bddc1e1d92e94b3b5bed2`. Candidate only; plan geometry, hand/wardrobe, continuity, creator approval and rights/provenance pending. See `production/assets/EP02-SQ11-SH001_r01_asset_record.md`.
 - Preview is a still-plate push-in only. It does not depict seven clicks or prove a passage exists.
+
+
+## Candidate still update — EP02-SQ12 (2026-12-10)
+- EP02-SQ12-SH001 r01 generated: PNG RGB 1672×941, 1,915,318 bytes, SHA-256 `7389c1a4b98b2a8363bb72a50d8b38e66d3581bb53888c3aa26932fb0a04329e`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 1,176,577 bytes, SHA-256 `f4f814b00891dffe9ba4ef12874af0efceeb4318975b410b6d2958ada503e597`. Candidate only; see `production/assets/EP02-SQ12-SH001_r01_asset_record.md`.
+- Static clock/corridor plate with subtle push-in only. It does not animate a backward second-hand jump or the dust fall. Character silhouette, continuity, rights/provenance and creator approval pending.
