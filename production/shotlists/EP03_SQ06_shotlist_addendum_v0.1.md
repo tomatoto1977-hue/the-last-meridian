@@ -56,3 +56,23 @@ Status: PROMPT / CANDIDATE STILL / NOT APPROVED
 - Six-second silent preview: H.264 1920×1080, 24fps, 144 frames, 1,264,818 bytes, SHA-256 `c1b9b0d9b126e26fc1b0a8edf52bf93a6269d6afe50f2bcb101ffe2958a56fa4`.
 - Asset record: `production/assets/EP03-SQ08-SH001_r01_asset_record.md`.
 - Preview is still-plate push-in only; overlay does not animate and is not a verified correspondence.
+
+
+# EP03 SQ09 Shotlist Addendum v0.1
+
+Date: 2026-12-11 JST
+Status: PROMPT / CANDIDATE STILL / NOT APPROVED
+
+## EP03-SQ09-SH001 — THE SEVENTH SOURCE
+- Framing: tight oblique close-up of a rugged sealed offline terminal opened at the edge of the investigation table; unreadable index rows; seven source cards in soft focus behind it; separate unmarked seventh card in foreground.
+- Action intention: Aria checks the isolated source origin twice. No network history or shared storage path is visible as readable UI. The terminal's quiet tone is a later sound cue only; the current plate is silent.
+- Camera: six-second restrained push-in; no synthetic reveal, glitch, or interface animation.
+- Sound intention: later use a quiet isolated terminal tone only if supported by the approved sound plan; avoid a threat sting or autonomous-system implication.
+- Editorial: no readable source IDs, timestamps, network logs, paths, issuer names, labels, settlement names, or geography. Do not reveal or reconstruct the repeated mark. Seven-source count may be added only as a proofread editor overlay. No claim of device owner/manufacturer/provenance.
+- Continuity: Nova steps away in the scripted beat; cropped hand is anonymous/Aria insert and must not be assigned to Nova. No face or character design.
+
+## Candidate evidence — 2026-12-11
+- Still: PNG RGB 1672×941, 1,898,913 bytes, SHA-256 `8b905a7a0092225be9d1d8b140ff901196aa038ff66781e3026abb0a62601d72`.
+- Six-second silent preview: H.264 1920×1080, 24fps, 144 frames, 929,466 bytes, SHA-256 `8275b0d4af32fd09c52240b1a654834a5e1b440ba7c5dc2f70dcb5cdde4825f2`.
+- Asset record: `production/assets/EP03-SQ09-SH001_r01_asset_record.md`.
+- Preview is still-plate push-in only; no readable UI, interaction, audio, or subtitle timing.
