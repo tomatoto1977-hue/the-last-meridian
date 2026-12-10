@@ -68,3 +68,8 @@ Continuity: do not explain what lies behind the wall.
 - EP03-SQ03-SH001 r01 archival-record workstation candidate: PNG RGB 1672×941, 2,013,756 bytes, SHA-256 `c9df2389d328504e5acf737e25ce4a34b6ae2b815ae9132c1138daf93786b049`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 1,209,032 bytes, SHA-256 `094256babf417275a96a19ad2bca99e3aecceed0c01b0b247551d499e2329d87`. See `production/assets/EP03-SQ03-SH001_r01_asset_record.md`.
 - Archival workstation and intentionally blurred document insert for SQ03 “THE FIRST MATCH”. No readable date, location, issuer, source ID, settlement name, or canonical mark geometry is introduced. Six-second preview is a still-plate push-in only.
 - Candidate only. Creator approval, provenance/usage terms, continuity, and editorial fit remain pending; not a completed scene or episode.
+
+
+## EP03 opening animatic v0.2 — SQ01–SQ03 (2026-12-11)
+- Extended the opening previs to three screenplay-order candidate plates: SQ01 “TWO RECORDS” → SQ02 “THE COMPARISON” → SQ03 “THE FIRST MATCH”. Output `TLM_EP03_SQ01-SQ03_opening_animatic_v0.2.mp4`, H.264 1920×1080, 24fps, 432 frames, 18.000 sec, 4,780,985 bytes, SHA-256 `847c32b8bfd80e40b82b4666a143f03671e13e70d0052671e0239504631ed242`. FFprobe readback confirmed.
+- Direct concatenation of three six-second still-plate previews. Silent; no narration, dialogue, subtitles, music, SFX, transitions, or actual scene movement. All source plates remain unapproved candidates. Not a completed scene or episode. See `production/animatics/EP03_opening_SQ01-SQ03_animatic_v0.2.md`.
