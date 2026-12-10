@@ -5,7 +5,7 @@ Status: EDITORIAL DESIGN / NO AUDIO ASSETS SELECTED OR GENERATED
 ## Source and scope
 - Episode: EP01 — THE MISSING MINUTE
 - Screenplay: `docs/EPISODES/EP01_SCREENPLAY_v0.2.md`
-- Screenplay source SHA before this cue-sheet pass: `6e42379a654e8a6472ddcaea1c5b9f5749179e6e`; current screenplay revision includes the canon correction recorded in the same session.
+- Current screenplay file SHA: `3e03b860b5bb6311389b9af26fe34fad231f30f2` (EP01-SQ09 NAR-023 corrected from “instruction” to “trace” so the wrist gesture remains an unresolved clue).
 - Runtime target: 17:00. The existing local animatic is recorded as 18:02; neither runtime is accepted as the final master duration.
 - This document is a cue plan only. No music, ambience, dialogue, or SFX file has been generated, downloaded, licensed, mixed, or approved.
 
