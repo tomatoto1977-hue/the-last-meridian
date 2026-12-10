@@ -36,3 +36,23 @@ Status: PROMPT / CANDIDATE STILL / NOT APPROVED
 - Six-second silent preview: H.264 1920×1080, 24fps, 144 frames, 1,012,772 bytes, SHA-256 `827bea1a7d28218c64a4b839767ca0b01729c5bc5ede4d0f33363b3534a071c4`.
 - Asset record: `production/assets/EP03-SQ07-SH001_r01_asset_record.md`.
 - Preview is still-plate push-in only; no acting, audio, or subtitle timing.
+
+
+# EP03 SQ08 Shotlist Addendum v0.1
+
+Date: 2026-12-11 JST
+Status: PROMPT / CANDIDATE STILL / NOT APPROVED
+
+## EP03-SQ08-SH001 — THE ROTATIONS
+- Framing: overhead tabletop insert with four distinct paper records arranged at visibly different page orientations; a translucent acetate comparison sheet overlaps the center.
+- Action intention: Aria separates the four clearest records and compares them without forcing alignment. Current still only establishes separated records and a provisional transparent overlay; it does not demonstrate a verified correspondence.
+- Camera: six-second restrained push-in. No synthetic lock-in, snapping, or reveal.
+- Sound intention: later use restrained paper and acetate handling only; no synthetic lock-in cue. Current preview remains silent.
+- Editorial: all source marks stay damaged, blurred, or unreadable. Do not reconstruct the canonical mark, finalize geometry/orientation/stroke count, or create a definitive rotation diagram. Add “hypothesis only” as a proofread editor overlay, not generated image text. Preserve all original scans alongside any comparison overlay.
+- Continuity: no character face or identifying design; source ownership and provenance remain unverified.
+
+## Candidate evidence — 2026-12-11
+- Still: PNG RGB 1672×941, 2,298,461 bytes, SHA-256 `d507912f6a0073b49c095ac2a0627b99db19f4811ddd3befcb29de1ede3dc0fa`.
+- Six-second silent preview: H.264 1920×1080, 24fps, 144 frames, 1,264,818 bytes, SHA-256 `c1b9b0d9b126e26fc1b0a8edf52bf93a6269d6afe50f2bcb101ffe2958a56fa4`.
+- Asset record: `production/assets/EP03-SQ08-SH001_r01_asset_record.md`.
+- Preview is still-plate push-in only; overlay does not animate and is not a verified correspondence.
