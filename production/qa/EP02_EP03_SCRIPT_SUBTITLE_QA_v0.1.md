@@ -67,3 +67,12 @@ These are candidates for manual line splitting in the final subtitle layout. Do 
 
 ## Explicitly not done
 No narration/dialogue recording, no audio generation, no subtitle timecode/SRT export, no still/video generation in this QA pass, no MP4 render, no public release, no main merge, no GitHub Actions, no paid service/credit use.
+
+
+## EP02-SQ04 visual candidate intake — 2026-12-10
+- Generated one macro insert candidate for EP02-SQ04-SH001, showing a gloved hand and pencil nudging a metal washer on a hard floor in an industrial archive corridor. No face, readable text, settlement name, logo, or explicit Silence mechanism is depicted.
+- Local PNG: `a_cinematic_photorealistic_close_up_macro_scene_i.png`, 1672×941 RGB, 2,073,366 bytes, SHA-256 `1e5ea6849ecfcfa57f18948e26b172cdf60d7c9e7b8721968eafed3023e3b4f6`.
+- Asset manifest: `production/assets/EP02-SQ04-SH001_r01_asset_record.md`; iPhone edit card: `production/edit-cards/EP02-SQ04-SH001_iPhone_edit_card_v0.1.md`. Both files added to the feature branch.
+- Status remains GENERATED CANDIDATE / NOT APPROVED FOR FINAL CUT. Compare floor/light direction with SQ03 candidate; creator approval and current applicable terms review are still required. Binary PNG remains local to the current session and is not in the GitHub repository.
+- A separate generated promotional composite from this pass was excluded from production because it introduced unapproved character/location/city visuals and inaccurate episode/runtime text. It is not part of the asset library.
+- No video clip, audio, or MP4 was generated/exported.
