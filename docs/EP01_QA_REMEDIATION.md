@@ -40,3 +40,15 @@ Status: open defects; do not treat the animatic as a finished film.
 
 ## Evidence policy
 Every resolved item must link to an updated export, measured technical evidence, and reviewer/date. A document edit alone does not close a media defect.
+
+
+## 2026-12-10 production pass — canon correction and editorial preparation
+
+- Canon audit found that EP01 SQ09 narration said “It had left an instruction.” This prematurely interprets the wrist gesture, conflicting with the project rule that the gesture is an unresolved clue, not a decoded instruction. Corrected the screenplay line to “It had left a trace.” and the Japanese translation to 「手がかりを残していた。」.
+- Screenplay `docs/EPISODES/EP01_SCREENPLAY_v0.2.md` updated; new blob SHA `3e03b860b5bb6311389b9af26fe34fad231f30f2`.
+- Japanese subtitle draft `production/subtitles/EP01_ja_translation_v0.2.md` updated; new blob SHA `f3c6b2fa3deb739d06b21183209df0a37b21ecd3`.
+- Added `production/audio/EP01_MUSIC_SFX_CUE_SHEET_v0.1.md`: sequence-level score and sound design plan for SQ01–SQ12, with 14 SFX cue intentions, separate stems, no borrowed score, and rights/provenance gates. This is a design sheet only; no audio assets were selected or generated.
+- Added `production/edit-cards/EP01_iPhone_remediation_card_v0.1.md`: exact overlay replacements for Q-001/Q-002, iPhone listening workflow for Q-003/Q-004, and BGM/SFX assembly order. Suggested neutral overlay for Q-001 is “UNACCOUNTED INTERVAL / 00:01:00”; generic source labels only, with no invented settlement names.
+- The previously recorded Q-003 interval remains 787.96–830.41 s (13:07.96–13:50.41) and Q-004 remains 871.55 s to approximately 18:02 (14:31.55–end). These are historical scan positions, not newly listened or classified in this session.
+- The two source MP4s named above were not present in the current work session's mounted files. Therefore no picture overlay has been corrected, no abnormal audio span has been classified, no audio has been mixed, and no MP4 has been exported. Q-001–Q-010 remain open until media evidence is supplied and reviewed.
+- No substitute voice, no JP Narrator Studio bypass, no paid asset, no external download, no merge, no deploy, no GitHub Actions, and no public release.
