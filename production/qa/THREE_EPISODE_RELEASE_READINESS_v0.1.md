@@ -135,3 +135,10 @@ The series is **not complete** until all three episodes meet these gates. Partia
 - This is not a completed scene, 17-minute episode, or release candidate. Creator approval, provenance/usage terms, continuity, approved JP Narrator Studio audio, final sound, timed subtitles, full-length edit, iPhone QA, and human release approval remain outstanding. Three episodes remain NOT RELEASE-READY.
 - No main/PR/merge/deploy/Actions, paid asset purchase, credentials, or publication. Obsidian sync not verified.
 - Evidence: local PNG/MP4 SHA-256 and FFprobe; GitHub feature-branch readbacks. Confirmed 2026-12-11 JST.
+
+
+## 2026-12-11 — EP03 SQ10–SQ12 editorial handoff prepared
+- Added `production/shotlists/EP03_SQ10-SQ12_shotlist_editorial_handoff_v0.1.md`, grounded in screenplay v0.1. Defines board negative-space treatment for SQ10, exact request text and offline terminal checks for SQ11, and EP01 pulse / expected-interval / terminal-flash requirements for SQ12.
+- Explicitly blocks invented maps, coordinates, names, source IDs, issuer/protocol metadata, timestamps, canonical mark geometry, Nova face/origin reveal, unapproved audio substitutes, and supernatural/antagonist explanations.
+- File was read back from feature branch; content checks confirmed SQ10, SQ11, SQ12 and exact terminal text. This is a pre-production handoff only: no SQ10–SQ12 visual candidate plates or full sequence edits have been created. Existing nine unapproved stills and 54-second silent opening previs remain unchanged. EP03 remains NOT LOCKED and all three episodes NOT RELEASE-READY.
+- Evidence: GitHub feature branch file create/readback. Confirmed 2026-12-11 JST.
