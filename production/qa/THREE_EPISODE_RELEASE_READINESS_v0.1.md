@@ -62,7 +62,7 @@ The series is **not complete** until all three episodes meet these gates. Partia
 ## Session evidence
 - Branch state read from GitHub API on 2026-12-10 JST.
 - Screenplays, subtitle drafts, previs shotlist and QA report were read from the feature branch. EP02 v0.6 animatic, SQ06 candidate record, and current EP02/EP03 shotlist supplement were independently read back; the 67.7-second file remains structural only.
-- Added `production/edit-plans/EP02_picture_edit_blueprint_v0.1.md` and `production/edit-plans/EP03_picture_edit_blueprint_v0.1.md` (12-sequence timing and coverage handoffs); both readbacks confirmed. Generated and recorded EP03 SQ01 two-records and SQ02 comparison-board candidate stills with six-second silent previews; assembled a 12-second SQ01→SQ02 opening animatic. Asset/animatic records and shotlist readbacks confirmed. Updated this readiness report's EP02/EP03 visual status and stale branch-baseline reference.
+- Added `production/edit-plans/EP02_picture_edit_blueprint_v0.1.md` and `production/edit-plans/EP03_picture_edit_blueprint_v0.1.md` (12-sequence timing and coverage handoffs); both readbacks confirmed. EP03 candidate still/preview coverage has since been extended through SQ04 (four unapproved candidate plates) and the silent opening previs through 24 seconds (SQ01→SQ04). Current asset, animatic, shotlist, and QA evidence is recorded below; this remains previs, not a completed episode.
 - EP01 audio cue sheet and edit remediation card were read from the feature branch.
 - No source MP4 was uploaded in this session. No voice was generated, no music/SFX licensed, no MP4 exported, no Actions/deploy/merge/publication performed.
 
@@ -80,12 +80,12 @@ The series is **not complete** until all three episodes meet these gates. Partia
 - Generated one SQ03 archival-record workstation candidate still and a six-second silent still-plate preview for the screenplay beat “THE FIRST MATCH”. Source PNG: 1672×941 RGB, 2,013,756 bytes, SHA-256 `c9df2389d328504e5acf737e25ce4a34b6ae2b815ae9132c1138daf93786b049`. Preview: H.264 1920×1080, 24fps, 144 frames, 6.000 sec, 1,209,032 bytes, SHA-256 `094256babf417275a96a19ad2bca99e3aecceed0c01b0b247551d499e2329d87`; ffprobe readback confirmed.
 - The monitor document remains blurred/unreadable; no date, location, issuer, source identifier, settlement name, or canonical mark geometry was invented. Preview contains only a subtle still-plate push-in, with no audio or performance.
 - Added asset record `production/assets/EP03-SQ03-SH001_r01_asset_record.md`; shotlist supplement updated. Asset/preview remain unapproved candidates pending creator approval, provenance/usage terms, continuity and editorial review.
-- EP03 now has three candidate still/preview beats recorded (SQ01–SQ03) and a 12-second SQ01–SQ02 opening animatic; this is incremental previs coverage, not an episode cut. All three episodes remain NOT RELEASE-READY. No source MP4 recovery, narration, music/SFX licensing, timed subtitle, full-length render, deployment, merge, Actions, or publication occurred.
+- EP03 now has four unapproved candidate still/preview beats recorded (SQ01–SQ04) and a 24-second SQ01–SQ04 opening animatic; this is incremental silent still-plate previs, not an episode cut. All three episodes remain NOT RELEASE-READY. No source MP4 recovery, narration, music/SFX licensing, timed subtitle, full-length render, deployment, merge, Actions, or publication occurred.
 
 
 ## 2026-12-11 — EP03 opening previs extended through SQ03
 - Assembled the existing six-second SQ01 and SQ02 still-plate previews with the new six-second SQ03 preview in screenplay order. Output `TLM_EP03_SQ01-SQ03_opening_animatic_v0.2.mp4`: H.264 1920×1080, 24fps, 432 frames, 18.000 sec, 4,780,985 bytes, SHA-256 `847c32b8bfd80e40b82b4666a143f03671e13e70d0052671e0239504631ed242`; ffprobe readback confirmed.
-- Updated EP03 visual status from two to three unapproved candidate stills and from 12 to 18 seconds of silent opening previs. This is not an episode cut; no audio, performance, subtitles, final-cut approval, or rights clearance is included. Overall release state remains NOT RELEASE-READY.
+- Updated EP03 visual status from three to four unapproved candidate stills and from 18 to 24 seconds of silent opening previs through SQ04. This is not an episode cut; no audio, performance, subtitles, final-cut approval, or rights clearance is included. Overall release state remains NOT RELEASE-READY.
 
 
 ## 2026-12-11 — EP03 SQ04 and 24-second opening previs
