@@ -30,3 +30,13 @@ Continuity: do not explain what lies behind the wall.
 
 ## EP02 full-order structure pass — 2026-12-10
 - Created a 12-sequence chronological structure animatic v0.4. SQ05 and SQ06 are represented by clearly labelled six-second black VISUAL PENDING cards; they are not coverage or approved assets. The file is 67.708333 seconds, silent, and not the 17-minute episode. See `production/animatics/EP02_twelve_sequence_structure_animatic_v0.4.md`.
+
+
+## Candidate still update — EP02-SQ05 (2026-12-10)
+- SQ05-SH001 r01: PNG 1672×941, 1,970,711 bytes, SHA-256 `a3d2424347d46fbf35d78227801c34a750df3a3b7b99da56f6c6cc4435fb0983`. Six-second silent H.264 preview: 1920×1080, 24fps, 144 frames, 1,345,444 bytes, SHA-256 `791c743ca2d268b877f8382f3542e411603019ef16f54579e2e311ca9c92ec28`. Candidate only; distant figure is not an approved Nova design. See `production/assets/EP02-SQ05-SH001_r01_asset_record.md`.
+- Preview is a still-plate push-in only. No real movement, dialogue, or sound. Creator approval, continuity, and rights/provenance remain pending.
+
+## EP02 structure animatic v0.5 — 2026-12-10
+- SQ05 placeholder replaced by candidate still preview. SQ06 remains a clearly labelled six-second black VISUAL PENDING card. All twelve sequence positions remain in order.
+- Output `TLM_EP02_12sequence_structure_animatic_v0.5.mp4`: H.264 1920×1080, 24fps, 1,626 frames, 67.708333 sec, 13,999,718 bytes, SHA-256 `6b557a6cba35499167b3a3abaeb1d22413d325a41ce6cdc1b44f4659421916f0`. ffprobe readback confirmed.
+- Structural coverage only, not a 17-minute episode. No narration, dialogue, subtitles, BGM, SFX, or actual time/silence effects. SQ06 remains uncovered; candidate stills remain unapproved.
