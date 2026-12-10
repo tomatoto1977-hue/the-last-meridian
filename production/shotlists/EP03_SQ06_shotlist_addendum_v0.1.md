@@ -76,3 +76,48 @@ Status: PROMPT / CANDIDATE STILL / NOT APPROVED
 - Six-second silent preview: H.264 1920×1080, 24fps, 144 frames, 929,466 bytes, SHA-256 `8275b0d4af32fd09c52240b1a654834a5e1b440ba7c5dc2f70dcb5cdde4825f2`.
 - Asset record: `production/assets/EP03-SQ09-SH001_r01_asset_record.md`.
 - Preview is still-plate push-in only; no readable UI, interaction, audio, or subtitle timing.
+
+
+# EP03 SQ10 Shotlist Addendum — THE BLANK CENTER
+
+Date: 2026-12-11 JST
+Status: CANDIDATE STILL / NOT APPROVED
+
+- Plate: seven blank source cards arranged around an empty center; fine lines link adjacent outer positions only.
+- No map, coordinates, named places, settlement imagery, converging lines, eighth point, or canonical mark is shown.
+- Required limitations text (“Seven records. One repeated mark. No verified center.”) remains an editor overlay task for a later proofed cut; it is not baked into this candidate.
+- Preview: six-second restrained push-in; silent still plate only.
+
+## Candidate evidence — 2026-12-11
+- Still: PNG 1920×1080, 1,182,965 bytes, SHA-256 42723c2a7b2268a69eb6b662843537708e55a878a48b4b908c0e898c5fda8c5e.
+- Preview: H.264 1920×1080, 24fps, 144 frames, 6.000 sec, 5,782,675 bytes, SHA-256 daca92a009500fbee274b4b9bdbe1aac222b5cff0c47fa39e11d4aad29250cbb.
+- Asset record: production/assets/EP03-SQ10-SH001_r01_asset_record.md.
+
+# EP03 SQ11 Shotlist Addendum — THE REQUEST
+
+Date: 2026-12-11 JST
+Status: CANDIDATE STILL / NOT APPROVED
+
+- Plate: disconnected terminal with exact scripted request text only: “Comparison package required for correction.”
+- No comparison file, source identifiers, seventh-record supplier name, sender, issuer, protocol, or invented timestamp is rendered. The still does not prove how the offline terminal received the request.
+- Preview: six-second restrained push-in; silent still plate only. The repeated request and power-down action remain edit/performance beats.
+
+## Candidate evidence — 2026-12-11
+- Still: PNG 1920×1080, 1,147,471 bytes, SHA-256 abdaf9f268acc20b615a31e7520c820407132d89622a4726363ff164559bc0af.
+- Preview: H.264 1920×1080, 24fps, 144 frames, 6.000 sec, 5,494,488 bytes, SHA-256 bfc92ffecdd818977b7c3bea95f4d9509e14e516db91d7fe97336ef2819efc02.
+- Asset record: production/assets/EP03-SQ11-SH001_r01_asset_record.md.
+
+# EP03 SQ12 Shotlist Addendum — THE MISSING BEAT
+
+Date: 2026-12-11 JST
+Status: CANDIDATE STILL / NOT APPROVED
+
+- Plate shows the exact note “Expected interval absent.” and the exact terminal line “REFERENCE: NOT FOUND.”
+- No audio pulse is synthesized. The recovered EP01 pulse (three short beats, pause, one longer beat) must come from the approved original source; if unavailable, keep the audio beat unfilled.
+- The transient terminal flash, note-writing action, Nova's dialogue, and cut to black are not animated in this still-plate preview.
+- Preview: six-second restrained push-in; silent still plate only.
+
+## Candidate evidence — 2026-12-11
+- Still: PNG 1920×1080, 1,417,471 bytes, SHA-256 c54b0f9f84517e7e7596b151fb98131b7e49423f4bfc53d2f3c8df1e46.
+- Preview: H.264 1920×1080, 24fps, 144 frames, 6.000 sec, 6,390,404 bytes, SHA-256 f9bc858430545c67f0546ac2db5e924b5a8d8ae3ec8029d5682eeda7d74e19f9.
+- Asset record: production/assets/EP03-SQ12-SH001_r01_asset_record.md.
