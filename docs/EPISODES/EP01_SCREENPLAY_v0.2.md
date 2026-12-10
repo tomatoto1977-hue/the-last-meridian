@@ -300,7 +300,7 @@ The symbol and the sound seem related, but the relationship is not established.
 The figure had not asked for help.
 
 **NAR-023**
-It had left an instruction.
+It had left a trace.
 
 Aria writes: TWO FINGERS / LEFT WRIST / THREE-ONE.
 
