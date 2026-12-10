@@ -74,3 +74,10 @@ The series is **not complete** until all three episodes meet these gates. Partia
 - No audio, narration, subtitles, titles, or new lore added. All source stills remain unapproved candidates; this is a local previs assembly, not a finished scene or episode. SQ03 boundary/red indicator and SQ04 continuity remain review holds.
 - Record: `production/animatics/EP02_3shot_animatic_v0.1.md` (GitHub readback verified).
 - Overall release status remains NOT RELEASE-READY. EP01 source MP4, approved JP Narrator Studio audio, rights/provenance review, remaining shots, final mix, timed subtitles, measured runtime, full-length iPhone QA, and creator approval are still required.
+
+
+## 2026-12-11 — EP03 SQ03 candidate coverage
+- Generated one SQ03 archival-record workstation candidate still and a six-second silent still-plate preview for the screenplay beat “THE FIRST MATCH”. Source PNG: 1672×941 RGB, 2,013,756 bytes, SHA-256 `c9df2389d328504e5acf737e25ce4a34b6ae2b815ae9132c1138daf93786b049`. Preview: H.264 1920×1080, 24fps, 144 frames, 6.000 sec, 1,209,032 bytes, SHA-256 `094256babf417275a96a19ad2bca99e3aecceed0c01b0b247551d499e2329d87`; ffprobe readback confirmed.
+- The monitor document remains blurred/unreadable; no date, location, issuer, source identifier, settlement name, or canonical mark geometry was invented. Preview contains only a subtle still-plate push-in, with no audio or performance.
+- Added asset record `production/assets/EP03-SQ03-SH001_r01_asset_record.md`; shotlist supplement updated. Asset/preview remain unapproved candidates pending creator approval, provenance/usage terms, continuity and editorial review.
+- EP03 now has three candidate still/preview beats recorded (SQ01–SQ03) and a 12-second SQ01–SQ02 opening animatic; this is incremental previs coverage, not an episode cut. All three episodes remain NOT RELEASE-READY. No source MP4 recovery, narration, music/SFX licensing, timed subtitle, full-length render, deployment, merge, Actions, or publication occurred.
