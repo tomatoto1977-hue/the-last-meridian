@@ -1,0 +1,53 @@
+{
+  "project": "THE LAST MERIDIAN",
+  "episode": "EP02 — THE GIRL OUTSIDE TIME",
+  "revision": "v0.5",
+  "archive": {
+    "filename": "TLM_EP02_MEDIA_RECOVERY_v0.5_2026-12-11.zip",
+    "bytes": 30178328,
+    "sha256": "b8ab99f55e5c035e0a6dcbd33fef44285545ee0602c95caf0b7e4cb72dd42d1d",
+    "entries": 15,
+    "mp4_count": 13,
+    "zip_integrity": "PASS"
+  },
+  "source_master": {
+    "filename": "TLM_EP02_12sequence_structure_animatic_v0.6.mp4",
+    "sha256": "ef18ccf3d19fd495761882d92cae16c7aa48819d9634373e93604af5b6bb3c62"
+  },
+  "derived_previews": [
+    {
+      "sequence": "SQ03",
+      "filename": "TLM_EP02_SQ03_SH001_animatic_preview_v0.2_DERIVED_FROM_MASTER.mp4",
+      "source_in": "00:10.500",
+      "duration_seconds": 4.5,
+      "bytes": 1626602,
+      "sha256": "7f703a558c677a3c4169e6bfb97c37e3cb7b9fb14b3e1895820623c71003b576",
+      "codec": "H.264",
+      "resolution": "1920x1080",
+      "fps": 24,
+      "ffprobe": "PASS",
+      "full_decode": "PASS",
+      "provenance": "Derived excerpt, not recovered original"
+    },
+    {
+      "sequence": "SQ04",
+      "filename": "TLM_EP02_SQ04_SH001_animatic_preview_v0.2_DERIVED_FROM_MASTER.mp4",
+      "source_in": "00:15.000",
+      "duration_seconds": 4.5,
+      "bytes": 1285774,
+      "sha256": "24569772e76c835add24daa645e996d5374aa77b99f08d52d538f006e275fafa",
+      "codec": "H.264",
+      "resolution": "1920x1080",
+      "fps": 24,
+      "ffprobe": "PASS",
+      "full_decode": "PASS",
+      "provenance": "Derived excerpt, not recovered original"
+    }
+  ],
+  "limitations": [
+    "EP02 master is a 67.708-second silent structural animatic, not a finished 17-minute episode.",
+    "EP01 v2 binary remains unrecovered.",
+    "Archive-rack/shelving and warm practical lighting remain NON-CANON / REVIEW ONLY pending EP01 comparison and creator approval.",
+    "No final audio, subtitles, rights QA, or iPhone full-length QA."
+  ]
+}
