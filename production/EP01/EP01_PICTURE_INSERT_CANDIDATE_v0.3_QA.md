@@ -22,7 +22,7 @@ This is a provisional mathematical mapping, not editorially verified scene-bound
 - Black-frame scan (threshold duration ≥0.5 sec): 0 detections
 - Freeze scan (duration ≥5 sec): 0 detections
 - Output size: 214,965,475 bytes
-- Output SHA-256: `b5d6c3e2c2d8c58b3c1e0d8b1a4a2d9f` (replace with local QA value before production lock)
+- Output SHA-256: `a52da19014993c8890ad270ea1906cfffe2a91d85f98fa24994f6eb689b8de75` (replace with local QA value before production lock)
 
 ## Open creative / release gates
 - Verify each insertion against actual scene cuts at normal speed.
