@@ -1,5 +1,5 @@
 # EP01 — Elliot HD Narration Recording Script
-Version: 0.2.0 | Status: text draft only — no audio generated
+Version: 0.2.1 | Status: text draft only — no audio generated
 Voice candidate: Speechma Elliot HD, US English (user-selected)
 Direction: natural low male voice, restrained, warm, resonant, clear consonants, measured pace, subtle emotional depth. No exaggerated trailer delivery.
 Recording format target: MP3 original retained; 48 kHz working master after conversion if needed.
@@ -29,7 +29,7 @@ Important: Generate only through the free standard Speechma browser experience a
 | NAR-020 | SQ07 | This one had been left without a name. | Lower, restrained |
 | NAR-021 | SQ08 | A warning is only useful when you know what it is warning you from. | Intimate, measured |
 | NAR-022 | SQ09 | The figure had not asked for help. | Quiet |
-| NAR-023 | SQ09 | It had left an instruction. | Emphasize “instruction” |
+| NAR-023 | SQ09 | It had left a trace. | Quiet, unresolved; do not interpret the clue |
 | NAR-024 | SQ10 | The record was not asking where she had been. | Thoughtful |
 | NAR-025 | SQ10 | It was waiting for her to arrive. | Controlled suspense |
 | NAR-026 | SQ11 | There are moments when preserving the truth is not the same as revealing it. | Calm conviction |
@@ -45,3 +45,7 @@ Important: Generate only through the free standard Speechma browser experience a
 4. If the user approves the actual sample, generate the narration in manageable chunks, preserving the same voice/settings.
 5. Save original MP3s in Files. Do not upload audio to this public repository until redistribution/publication rights for the audio file itself are confirmed.
 6. Provide each audio file for technical inspection and manifest registration. Human listening review remains separate from hash/codec validation.
+
+
+## Revision note — 2026-12-11
+- NAR-023 corrected from “It had left an instruction.” to “It had left a trace.” to match EP01 screenplay v0.2.0 and the Japanese subtitle translation. The wrist gesture remains an unresolved clue, not a decoded instruction.
