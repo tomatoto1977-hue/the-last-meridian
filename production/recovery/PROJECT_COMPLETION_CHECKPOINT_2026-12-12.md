@@ -14,7 +14,7 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - The Notion AI development log records a later EP01 v0.6/v0.7 reconciliation commit 5a2b3899810555adb07aa42ce87aab2331abc2bb. That SHA is not the current branch HEAD. Its ancestry/membership in the current branch was not established in this checkpoint. Do not assume its records are present in the current branch without reapplying or independently reading them.
 - Recursive tree at current feature HEAD: 197 entries, 176 blobs, zero MP4/MOV/M4V/WAV/MP3/M4A/PNG/JPG/JPEG/WEBP/ZIP files.
 - The repository main branch currently contains only README.md (1 tree entry). The audit branch contains QA documentation only. No release artifact is present in the repository branches inspected.
-- This is a repository-scope finding only. It does not prove that user iPhone Files/iCloud Drive or older chat attachments contain no media.
+- This is a repository-scope finding only. A separate current-conversation attachment search returned zero files, and exact-name Library searches returned no TLM media (only unrelated Research Hub documents). This still does not prove that user iPhone Files/iCloud Drive or external storage contain no media.
 
 ## EP01 — THE MISSING MINUTE
 - Current inventory is EP01_74SHOT_COVERAGE_REVIEW_TRACKER_v0.5.csv: 74 unique shot IDs across 12 sequences. All 74 are DRAFT; 55 panel markers require review and 19 await creator approval.
