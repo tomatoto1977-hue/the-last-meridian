@@ -61,3 +61,14 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - This checkpoint is a text-only GitHub record on the existing feature branch.
 - No binary files were uploaded; no media generation, paid service, credential use, merge, deployment, GitHub Actions, automatic posting, or public release was performed.
 - Notion write and Obsidian synchronization are not claimed by this file.
+
+
+## 2026-12-13｜EP02・EP03 音響設計キュー作成
+
+- 既存正本を照合：EP02/EP03 screenplay v0.1.0、各picture edit blueprint v0.1、各narration/dialogue cue sheet、EP01 music/SFX cue sheet v0.1。
+- 新規作成：`production/audio/EP02_MUSIC_SFX_CUE_SHEET_v0.1.md`。12シーケンスの音楽キュー、25項目のSFX設計、音声分離・権利確認・iPhone試聴ゲートを記録。EP02の封鎖annex／停止領域、Aria/Novaのみという正史を維持。列車・Elian・未承認のNova音声を追加しない。
+- 新規作成：`production/audio/EP03_MUSIC_SFX_CUE_SHEET_v0.1.md`。12シーケンスの音楽キュー、26項目のSFX設計、EP01 pulse再利用条件、欠落する第8拍の無音保持を記録。7都市の地理・名称・印の意味を音で確定しない。
+- 両ファイルをGitHubから再取得。EP02 blob SHA `ebcf5c7c38b36202f0f344c10e567c9d00fbf616`、EP03 blob SHA `67a3a924f1c1865e4e0f98a1cca6de14a5a21447`。内容・ステータス・末尾の未実施ゲートを読戻し確認。
+- これらは編集設計書であり、音源ではない。両話とも音楽0件・SFX0件の選定/承認、ナレーション/台詞の承認録音0件、最終ミックス/ラウドネス/MP4未作成。タイムコードは実測前のため未記入。
+- 次のクリティカルパス：EP01/EP02の実メディア・EP01 pulseを回収し、実体のhash/probe/decode/視聴を再検証。JP Narrator Studioの承認済み音声を受け取り、実尺確定後に字幕同期。音響素材は権利確認後にのみ取り込む。
+- 安全：既存feature branchへのテキスト2ファイル追加とcheckpoint更新のみ。main merge、deploy、GitHub Actions、課金、認証情報利用、自動投稿、公開なし。Obsidian同期は未確認。
