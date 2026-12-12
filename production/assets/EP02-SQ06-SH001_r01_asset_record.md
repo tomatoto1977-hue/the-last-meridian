@@ -27,3 +27,34 @@ A restrained close insert for EP02 SQ06 “THE WRIST”. Aria's wrist and two fi
 
 ## Source evidence
 Local PNG/MP4 metadata, SHA-256, FFmpeg/ffprobe readback.
+
+## Alternate candidate r02 — 2026-12-12 JST
+
+Status: CANDIDATE ONLY / NOT CANON-LOCKED / NOT CREATOR-APPROVED / NOT IN MASTER
+
+### Source still
+- File: `a_cinematic_close_up_shallow_depth_of_field_mood.png`
+- Dimensions: 1672×941 RGB PNG
+- Bytes: 1,756,325
+- SHA-256: `15ee93ca87e32513723e92717866dbd8b5892475646aa2131b01427e85188f9a`
+- Current-session PNG decode and metadata verification: PASS.
+
+### Silent preview
+- File: `TLM_EP02_SQ06_SH001_r01_preview.mp4`
+- Duration: 5.000 sec; H.264; 1920×1080; 24 fps; 120 frames; silent.
+- Bytes: 961,777
+- SHA-256: `72590b46c1c1876d7574852be6251346228abe7fd0b1289385f3894ef452617e`
+- Current-session ffprobe readback: PASS.
+- Still-plate optical push-in only; no generated hand/gesture motion and not an episode cut.
+
+### Creative fit and holds
+- Intended coverage: EP02 SQ06 “Gesture Echo”; two hands near their respective wrists, gesture deliberately incomplete.
+- The still depicts hands and a soft reflection in a dark glass panel. No face or readable text.
+- The two hands appear within one composition rather than a clearly separated foreground/reflection matched pair; the reflection is visibly a glass reflection. This is a partial interpretation of the shotlist, not a literal realization of two independent characters.
+- Skin tone, sleeve, glass framing, corridor fixtures and warm practical light are provisional and must not define Aria/Nova appearance or costume.
+- The precise wrist gesture and its meaning remain unresolved. Do not reproduce a complete gesture or infer its meaning.
+- EP01 approved master/reference frames were not available for continuity comparison. Rights/provenance and creator review remain open.
+- Binary still and MP4 remain in the current working session; GitHub stores identification and QA metadata only.
+
+### Next gate
+Compare with approved EP01 gesture frames and the EP02 edit blueprint; if needed, replace with a matched two-hand composition that does not define character identity or gesture meaning. Creator approval before master edit.
