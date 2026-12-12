@@ -3,16 +3,16 @@ Date: 2026-12-12 JST
 Status: PRODUCTION IN PROGRESS / NOT RELEASE-READY
 Repository: tomatoto1977-hue/the-last-meridian
 Active working branch readback: feat/ep01-production-foundation
-Branch HEAD readback: 0947d7b06d7343a80fe00d3184521f5c5b8b2cb4
+Branch HEAD readback: a324d938120cec285fdaee141bf0314e115f253e
 Main HEAD readback: 7f65f5e57135bf8f30f40ab1efe90e4897eef3e8
 
 ## Scope and preservation
 This checkpoint reconciles the current GitHub branch, the existing Notion production packet, and prior QA records. It does not replace any screenplay, storyboard, edit card, media revision, or historical QA report. Existing revisions remain preserved. No binary media is promoted to approved status by this document.
 
 ## Source-of-truth reconciliation
-- Current feature-branch HEAD is 0947d7b06d7343a80fe00d3184521f5c5b8b2cb4. Its parent is cc5d82e5be77760089aaac8bac9a93b69ac7aa62.
+- Current feature-branch HEAD is a324d938120cec285fdaee141bf0314e115f253e (2026-12-12; includes the EP03 61-shot breakdown and asset-map additions).
 - The Notion AI development log records a later EP01 v0.6/v0.7 reconciliation commit 5a2b3899810555adb07aa42ce87aab2331abc2bb. That SHA is not the current branch HEAD. Its ancestry/membership in the current branch was not established in this checkpoint. Do not assume its records are present in the current branch without reapplying or independently reading them.
-- Recursive tree at current feature HEAD: 197 entries, 176 blobs, zero MP4/MOV/M4V/WAV/MP3/M4A/PNG/JPG/JPEG/WEBP/ZIP files.
+- Prior recursive-tree scan at the earlier audited HEAD 0947d7b found 197 entries, 176 blobs, and zero MP4/MOV/M4V/WAV/MP3/M4A/PNG/JPG/JPEG/WEBP/ZIP files. The later additions in this checkpoint are text-only; no new media binaries were added.
 - The repository main branch currently contains only README.md (1 tree entry). The audit branch contains QA documentation only. No release artifact is present in the repository branches inspected.
 - This is a repository-scope finding only. A separate current-conversation attachment search returned zero files, and exact-name Library searches returned no TLM media (only unrelated Research Hub documents). This still does not prove that user iPhone Files/iCloud Drive or external storage contain no media.
 
@@ -34,9 +34,12 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - Next: use the corrected canon and screenplay/blueprint as source; complete physical-action coverage for SQ03/SQ04; map all 61 IDs to actual retrievable files; create missing shots only after checking each ID and parent assets. Do not treat sequence representatives as full shot coverage.
 
 ## EP03 — SEVEN CITIES
-- Current known artifact is production/animatics/EP03_opening_SQ01-SQ12_animatic_v0.9.md: 72-second, 1920x1080, 24fps silent still-plate previs. Its QA record reports SHA-256 34c363b5fe85f707aead056e61e2cf61f1c53502336532fbf72301abf2a999cc.
+- Current known media record is production/animatics/EP03_opening_SQ01-SQ12_animatic_v0.9.md: 72-second, 1920x1080, 24fps silent still-plate previs. Its QA record reports SHA-256 34c363b5fe85f707aead056e61e2cf61f1c53502336532fbf72301abf2a999cc.
+- New text-only production artifacts were added and read back on 2026-12-12:
+  - production/shotlists/EP03_61_SHOT_BREAKDOWN_v0.1.md: 61 editorial shots across 12 sequences, 1,020-second / 17:00 planning allocation. This is a shot plan, not media coverage or a measured cut.
+  - production/shotlists/EP03_61_SHOT_ASSET_MAP_r01.csv: 61 data rows; 12 historical six-second still-plate representatives (one per sequence) and 49 shots with no individual preview verified. All candidates remain unapproved.
 - All 12 plates remain unapproved candidates. No full 17-minute edit, performance, sound, narration, subtitles, rights review, iPhone QA, or creator approval is evidenced.
-- Next: maintain continuity with approved EP01/EP02 evidence; do not lock a series look or character identity from unapproved plates.
+- Next: recover EP01 master/pulse, compare and approve the series look, then reconcile/produce the 49 unverified EP03 shot assets without treating still-plate representatives as completed motion shots.
 
 ## Cross-episode completion gates
 1. Retrieve the actual media binaries from user-controlled durable storage; repository indexes and old sandbox paths are not backups.
