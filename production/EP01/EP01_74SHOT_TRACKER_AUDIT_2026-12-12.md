@@ -46,3 +46,10 @@ No shot is promoted to PASS by this audit. Open gates:
 
 ## Execution record
 This is a new audit report only; no existing tracker or screenplay was modified. No merge, deployment, GitHub Actions run, paid generation, credential use, or publication was performed. Notion/Obsidian synchronization is not claimed.
+
+## Binary inventory cross-check at audit commit
+- Recursive Git tree at the audit commit: 197 entries; no MP4, MOV, M4V, WAV, MP3, M4A, PNG, JPG/JPEG, WEBP, or ZIP blobs found.
+- The only matching media-adjacent file is the unsynchronized subtitle draft `production/subtitles/EP01_ja.unsynced.srt`; it is not a timed release subtitle.
+- Therefore, the 74 tracker YES markers do not correspond to recoverable image binaries in this branch. Treat them as tracker-level panel records/claims until the actual panel files are located and matched.
+- The historical v0.7 MP4 SHA-256 and decode result remain documented claims only; the binary is not present in this repository tree and cannot be re-verified here.
+
