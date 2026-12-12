@@ -13,7 +13,7 @@ The prior coverage review r01 used explicit missing-preview slates for SQ03 and 
 - Treatment: slow optical push-in only. No forcefield, red sensor, laser, portal, or newly invented mechanism. The shelves, corridor width, lamps, floor and architecture remain provisional; compare against approved EP01 annex before use.
 
 ## SQ04 — THE SMALL TEST
-- Source still: `a_cinematic_close_up_macro_still_life_on_a_dark_t.png`, 1672×941 RGB PNG, SHA-256 `a pending value: see original recovered source record`.
+- Source still: `a_cinematic_close_up_macro_still_life_on_a_dark_t.png`, 1672×941 RGB PNG, SHA-256 `3a0056ad777b0b513b9e0415747bea343c4d306201469b4d5307fef5deba0cd5`.
 - Preview: `TLM_EP02_SQ04_SH001_r01_preview.mp4`, 5.000 sec, H.264, 1920×1080, 24fps, 120 frames, silent, 1,370,856 bytes.
 - SHA-256 `d6ed87bb62f4c744ec6a419290cbccde2c8d9801600e6a242cba2f7db845e495`.
 - Treatment: slow optical push-in on a washer and pencil. This does not animate a physical test, magnet, groove, barrier, or material mechanism. Keep the test's physical result undefined until matched to approved screenplay/shot direction.
