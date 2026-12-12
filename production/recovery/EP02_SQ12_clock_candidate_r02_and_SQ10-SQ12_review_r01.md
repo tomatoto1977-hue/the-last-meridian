@@ -10,7 +10,7 @@ Status: CANDIDATE ONLY / NOT MASTER / NOT CREATOR-APPROVED / NOT CONTINUITY-APPR
 
 ## Source still
 - File: `a_cinematic_cinematic_close_up_scene_of_an_indust.png`
-- Dimensions: 1672×941 RGB PNG; bytes: 2,224,412 (working-file measurement to be retained with source package).
+- Dimensions: 1672×941 RGB PNG; bytes: 1,792,305 (working-file measurement to be retained with source package).
 - SHA-256: `e837db7f5af7f81e82409631c1fcaf3bdab4b2289e2fec4c4c5c87d130ea3057`.
 - Generated as a candidate plate on 2026-12-12; no readable text, logos, character face or location name.
 
