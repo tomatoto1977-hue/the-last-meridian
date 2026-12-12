@@ -58,3 +58,33 @@ Status: CANDIDATE ONLY / NOT CANON-LOCKED / NOT CREATOR-APPROVED / NOT IN MASTER
 
 ### Next gate
 Compare with approved EP01 gesture frames and the EP02 edit blueprint; if needed, replace with a matched two-hand composition that does not define character identity or gesture meaning. Creator approval before master edit.
+
+
+## Matched-hands alternate r03 — 2026-12-12 JST
+
+Status: CANDIDATE ONLY / NOT CANON-LOCKED / NOT CREATOR-APPROVED / NOT IN MASTER
+
+### New source still
+- File: `a_cinematic_close_up_scene_of_two_people_s_hands_a.png`
+- Dimensions: 1672×941 RGB PNG
+- Bytes: 1,716,285
+- SHA-256: `6dc8f99428e8c787e4366a51dce395238ec52449127e5bae348837d7fd8cd257`
+- Generated as a new production plate for the EP02 SQ06 action; no faces, readable text, named costumes, or character identity are depicted.
+
+### Silent preview
+- File: `TLM_EP02_SQ06_SH001_r03_matched_hands_preview.mp4`
+- Duration: 6.000 sec; H.264; 1920×1080; 24fps; 144 frames; silent.
+- Bytes: 1,007,809
+- SHA-256: `165bcbe5867ef2c121b0cf46d4885d93bed2240db0b8ccd47966ca77cd391b38`
+- FFprobe readback: PASS (codec, dimensions, frame rate, frame count, duration, size).
+- Full FFmpeg decode: PASS.
+- Motion is a restrained still-plate push-in only; the generated still establishes two spatially distinct hand actions, not animated motion.
+
+### Script fit and limits
+- Foreground hand shows two fingers touching the inside of a wrist; a separate, out-of-focus hand pair in the background approaches its own wrist but remains visibly incomplete. This is a clearer two-action visual interpretation than r02's glass reflection.
+- The exact gesture remains deliberately unresolved. Do not add a completed matching gesture, infer meaning, or use this plate to define either character's appearance, age, build, costume, or identity.
+- Skin tone, sleeves, lighting and background are provisional visual choices, not locked character design or location canon. EP01 approved master/reference frames and rights/provenance review remain unavailable/unverified.
+- Candidate only; not an approved final shot and not inserted into an episode master.
+
+### Next gate
+Compare against approved EP01 gesture reference and the EP02 edit blueprint; creator review and provenance/usage confirmation before master use.
