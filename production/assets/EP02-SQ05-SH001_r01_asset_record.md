@@ -26,3 +26,34 @@ The corridor plate places an indistinct, backlit human silhouette at the far end
 - Replace or revise if silhouette/wardrobe implies unapproved character traits.
 
 No audio, subtitles, music, SFX, final cut, or public release approval.
+
+
+## Alternate candidate r02 — 2026-12-12 JST
+
+Status: CANDIDATE ONLY / NOT CANON-LOCKED / NOT CREATOR-APPROVED / NOT IN MASTER
+
+### Source still
+- File: `a_cinematic_moody_photorealistic_corridor_archiv.png`
+- Dimensions: 1672×941 RGB PNG
+- Bytes: 1,732,127
+- SHA-256: `dfc9cb4a7694db4d66532c30b32c281bb1ad1137f0e291ce1d498b82ea8eb10a`
+- Current-session PNG decode and metadata verification: PASS.
+
+### Silent preview
+- File: `TLM_EP02_SQ05_SH001_r01_preview.mp4`
+- Duration: 5.000 sec; H.264; 1920×1080; 24 fps; 120 frames; silent.
+- Bytes: 581,105
+- SHA-256: `92d50964d2f8ee11b13f24c5681695fee3b69dd2a7af6ad1de5a5f88e1452000`
+- Current-session ffprobe readback: PASS.
+- Still-plate optical push-in only; no generated scene motion and not an episode cut.
+
+### Creative fit and holds
+- Intended coverage: EP02 SQ05 “Someone Moves” / distant figure within the suspended-dust corridor.
+- Distant indistinct backlit figure; no face or readable text.
+- Corridor architecture, shelving, practical light, floor reflection, dust density, figure scale and clothing impression remain provisional. No EP01 approved master/reference frame was available for continuity comparison.
+- Do not use this plate to lock Nova's identity, appearance, age, body build, costume, or the Silence's physical rules.
+- Visible shelves and amber practical lamp are not approved facility canon.
+- Rights/provenance and creator review remain open. Binary files remain in the current working session; GitHub stores identification and QA metadata only.
+
+### Next gate
+Recover and compare approved EP01 master/reference frames; review against the EP02 screenplay and continuity rules; creator approval before any master edit. Preserve the 2026-12-10 r01 record above unchanged.
