@@ -3,14 +3,14 @@ Date: 2026-12-12 JST
 Status: PRODUCTION IN PROGRESS / NOT RELEASE-READY
 Repository: tomatoto1977-hue/the-last-meridian
 Active working branch readback: feat/ep01-production-foundation
-Last verified branch HEAD before this checkpoint refresh: ab08d0cacd18b651fde70c6b585a59829a1a1f67
+Last verified branch HEAD before this checkpoint refresh: 0d73f64d3ac977b8f81f3426ce98548e4cf962cf
 Main HEAD readback: 7f65f5e57135bf8f30f40ab1efe90e4897eef3e8
 
 ## Scope and preservation
 This checkpoint reconciles the current GitHub branch, the existing Notion production packet, and prior QA records. It does not replace any screenplay, storyboard, edit card, media revision, or historical QA report. Existing revisions remain preserved. No binary media is promoted to approved status by this document.
 
 ## Source-of-truth reconciliation
-- Last verified feature-branch source before this checkpoint refresh is ab08d0cacd18b651fde70c6b585a59829a1a1f67. It includes the EP03 61-shot breakdown/asset map and the EP02 Japanese subtitle translation cue sheet/notes added in this session.
+- Last verified feature-branch source before this checkpoint refresh is 0d73f64d3ac977b8f81f3426ce98548e4cf962cf. It includes EP03's 61-shot breakdown/asset map and the EP02 and EP03 Japanese subtitle translation cue sheets/notes.
 - The Notion AI development log records a later EP01 v0.6/v0.7 reconciliation commit 5a2b3899810555adb07aa42ce87aab2331abc2bb. That SHA is not the current branch HEAD. Its ancestry/membership in the current branch was not established in this checkpoint. Do not assume its records are present in the current branch without reapplying or independently reading them.
 - Prior recursive-tree scan at the earlier audited HEAD 0947d7b found 197 entries, 176 blobs, and zero MP4/MOV/M4V/WAV/MP3/M4A/PNG/JPG/JPEG/WEBP/ZIP files. The later additions in this checkpoint are text-only; no new media binaries were added.
 - The repository main branch currently contains only README.md (1 tree entry). The audit branch contains QA documentation only. No release artifact is present in the repository branches inspected.
@@ -43,6 +43,7 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
   - production/shotlists/EP03_61_SHOT_BREAKDOWN_v0.1.md: 61 editorial shots across 12 sequences, 1,020-second / 17:00 planning allocation. This is a shot plan, not media coverage or a measured cut.
   - production/shotlists/EP03_61_SHOT_ASSET_MAP_r01.csv: 61 data rows; 12 historical six-second still-plate representatives (one per sequence) and 49 shots with no individual preview verified. All candidates remain unapproved.
 - All 12 plates remain unapproved candidates. No full 17-minute edit, performance, sound, narration, subtitles, rights review, iPhone QA, or creator approval is evidenced.
+- New localization preparation added in this session: `production/subtitles/EP03_JA_SUBTITLE_TRANSLATION_CUE_SHEET_v0.1.csv` and `EP03_JA_SUBTITLE_TRANSLATION_NOTES_v0.1.md`. The sheet contains 24 screenplay-native narration cues, 37 dialogue lines assigned editorial IDs, one unclassified final line, and two non-spoken text overlays (64 rows total). Timecodes remain blank; this is not SRT/VTT or approved localization. Source English was cross-checked against the screenplay with 0 missing/changed cues and 64 unique IDs.
 - Next: recover EP01 master/pulse, compare and approve the series look, then reconcile/produce the 49 unverified EP03 shot assets without treating still-plate representatives as completed motion shots.
 
 ## Cross-episode completion gates
