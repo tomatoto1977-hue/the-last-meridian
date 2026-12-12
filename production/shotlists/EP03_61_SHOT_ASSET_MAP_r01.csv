@@ -1,16 +1,3 @@
-# EP03 61-shot asset map r01
-
-Date: 2026-12-12 JST  
-Source: EP03 screenplay v0.1.0, picture edit blueprint v0.1, 61-shot editorial breakdown v0.1, and EP03 opening animatic v0.9 / 12 candidate asset records.
-
-- Planned shots: 61; target runtime: 1020s (17:00).
-- Representative previews recorded: 12 (one per sequence; six-second still-plate push-ins).
-- Other planned shots without individual preview records: 49.
-- All representative previews are candidate-only and unapproved. They do not establish performance, action animation, rights clearance, or full-shot coverage.
-- EP03 opening animatic v0.9: 72 seconds, silent, 1920×1080, 24fps; it is not a 17-minute episode.
-- This map records historical asset evidence, not binary presence in the current GitHub tree. No MP4 binaries are stored in the branch.
-- Do not treat a representative still-plate preview as coverage of all five/six editorial shots in that sequence.
-
 shot_id,sequence,target_in,target_out,target_duration_s,representative_candidate_preview,preview_scope,individual_shot_media_state,approval_state,next_action
 "EP03-SQ01-SH001","SQ01","00:00","00:16","16","TLM_EP03_SQ01_SH001_animatic_preview_v0.1.mp4","ONE 6s STILL-PLATE REPRESENTATIVE ONLY","NO INDIVIDUAL MOTION SHOT VERIFIED","UNAPPROVED / CREATOR REVIEW PENDING","Review candidate against screenplay, continuity, provenance and creator approval"
 "EP03-SQ01-SH002","SQ01","00:16","00:32","16","","NO INDIVIDUAL PREVIEW VERIFIED","NO INDIVIDUAL MOTION SHOT VERIFIED","UNAPPROVED / CREATOR REVIEW PENDING","Create/verify this shot's actual action coverage; do not stretch representative still"
