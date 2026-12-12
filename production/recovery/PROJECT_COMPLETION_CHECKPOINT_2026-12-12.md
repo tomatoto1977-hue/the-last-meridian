@@ -3,14 +3,14 @@ Date: 2026-12-12 JST
 Status: PRODUCTION IN PROGRESS / NOT RELEASE-READY
 Repository: tomatoto1977-hue/the-last-meridian
 Active working branch readback: feat/ep01-production-foundation
-Last verified branch HEAD before this checkpoint refresh: 0d73f64d3ac977b8f81f3426ce98548e4cf962cf
+Last verified branch HEAD before this checkpoint refresh: a6f4c6ec010f183bcb37cbd9bb62c91986ea2c8c
 Main HEAD readback: 7f65f5e57135bf8f30f40ab1efe90e4897eef3e8
 
 ## Scope and preservation
 This checkpoint reconciles the current GitHub branch, the existing Notion production packet, and prior QA records. It does not replace any screenplay, storyboard, edit card, media revision, or historical QA report. Existing revisions remain preserved. No binary media is promoted to approved status by this document.
 
 ## Source-of-truth reconciliation
-- Last verified feature-branch source before this checkpoint refresh is 0d73f64d3ac977b8f81f3426ce98548e4cf962cf. It includes EP03's 61-shot breakdown/asset map and the EP02 and EP03 Japanese subtitle translation cue sheets/notes.
+- Last verified feature-branch source before this checkpoint refresh is 0d73f64d3ac977b8f81f3426ce98548e4cf962cf. It includes EP03's 61-shot breakdown/asset map and Japanese subtitle translation cue sheets/notes for EP01, EP02, and EP03.
 - The Notion AI development log records a later EP01 v0.6/v0.7 reconciliation commit 5a2b3899810555adb07aa42ce87aab2331abc2bb. That SHA is not the current branch HEAD. Its ancestry/membership in the current branch was not established in this checkpoint. Do not assume its records are present in the current branch without reapplying or independently reading them.
 - Prior recursive-tree scan at the earlier audited HEAD 0947d7b found 197 entries, 176 blobs, and zero MP4/MOV/M4V/WAV/MP3/M4A/PNG/JPG/JPEG/WEBP/ZIP files. The later additions in this checkpoint are text-only; no new media binaries were added.
 - The repository main branch currently contains only README.md (1 tree entry). The audit branch contains QA documentation only. No release artifact is present in the repository branches inspected.
@@ -23,6 +23,7 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - Existing v0.7 storyboard QA record reports a 17:00, 1280x720, H.264, 12fps silent animatic, full decode PASS, and reported MP4 SHA-256 1d59d64e28969d53d4e451b99ab6fe01cdab3d52a2c615257b67e99ec9f59bca. The MP4 itself is absent from the current Git tree and was not independently decoded here.
 - The v0.6 SH006 clock-close-up issue is historical. The v0.7 record says only SH006 (62.5–75.0s) was replaced by the public information-screen close-up. Do not regenerate SH006 from stale v0.6 evidence; verify the actual v0.7 binary when recovered.
 - The best-known later EP01 quality-edit history is v2 audio-level, approximately 18:02, but that binary is also unrecovered. It is not a finished feature film or release master.
+- Existing Japanese translation draft `production/EP01/EP01_JAPANESE_SUBTITLE_TRANSLATION_v0.1.md` was structured into `production/EP01/EP01_JA_SUBTITLE_TRANSLATION_CUE_SHEET_v0.1.csv` (52 rows: 30 narration, 8 Aria dialogue, 3 UNKNOWN VOICE dialogue, 11 non-spoken on-screen text entries). The CSV was read back and checked against the source translation: 52/52 English/Japanese pairs match, IDs unique, Japanese fields populated, timecodes blank. It remains unsynced and unapproved.
 - Next: recover v0.7 or the latest approved source binary; independently hash/probe/decode/listen; complete the 74-shot screenplay-to-picture review against v0.5 tracker; verify provenance/rights and creator acceptance. Keep EP01 NOT COMPLETE until the master and acceptance evidence are retrievable.
 
 ## EP02 — THE GIRL OUTSIDE TIME
