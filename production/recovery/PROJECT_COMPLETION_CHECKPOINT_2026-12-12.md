@@ -147,3 +147,14 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - 各promptは既存editorial beatに沿う提案。Novaの顔/年齢/体格/衣装/出自/声、全編look、建築/光/レンズを新規確定しない。画面文字/UIなし。列車/Elian/都市/portal/monster/新勢力なし。SQ03紙片境界、SQ04二つのwasher結果、SQ11七つの不均等クリック、SQ12時計と塵の順序を保護。
 - 未完了：49個の実画像/動画生成・回収、12候補MP4の現セッション再取得、EP01 master/look参照回収、creator prompt/asset approval、62 voice cue録音、music/SFX、字幕同期、17分実編集、mix/master、iPhone full playback QA。
 - この成果は制作プロンプト引継ぎと静的ID QAであり、映像生成や本編完成ではない。Actions/CIなし、merge/deploy/課金/credentials/auto-post/publishなし。Obsidian同期未確認。
+
+
+## 2026-12-13｜EP02 binary retrieval recheck
+
+- 現行feature branch HEADを再取得：`2912f0a5aa115548ea0c3e6acff38ccb8db2f3d9`。recursive Git treeは224 entries。MP4/MOV/M4V/WAV/MP3/M4A/PNG/JPG/JPEG/WEBP/ZIPの実体0件。
+- GitHub Actions artifact inventoryはtotal_count=0。Actionsは実行していない。
+- EP02 v0.4/v0.5 recovery README、iPhone restore guide、QA report、derived preview manifestを再読。過去のZIP/ffprobe/decode PASSは履歴証拠として保持するが、今回のバイナリ再取得・再検証とは扱わない。
+- Notion exact-filename searchと利用可能なConversation/Library file searchでも該当ZIP/MP4の実体を確認できなかった。GitHub v0.4 READMEは54,918,117-byte ZIP、v0.5 READMEは30,178,328-byte ZIPをローカル成果物として記録し、GitHubにはバイナリを格納していないと明記。iPhone upload guide記載の分割partも現行treeには存在しない。
+- 新規監査記録：`production/recovery/EP02_BINARY_RETRIEVAL_RECHECK_2026-12-13.md`。GitHub commit `9706d7ff212ba4b296418ffe11a9840a9e5af482`。
+- 結論：歴史的ZIP/MP4は接続済みソースから取得不能。manifestやSHAだけからバイナリを復元したことにしない。次の実メディアゲートは元ZIP bytesの回収とサイズ/SHA検証。回収できない場合は、新規生成物をdraft候補として明示し、EP01 look/正史/creator review HOLDを維持する。
+- 安全：読取調査とテキスト監査記録のみ。Actions/merge/deploy/課金/credentials/auto-post/publicationなし。Obsidian同期未確認。
