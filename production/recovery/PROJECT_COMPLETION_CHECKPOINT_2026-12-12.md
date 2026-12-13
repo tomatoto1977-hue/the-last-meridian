@@ -83,3 +83,19 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - 制約：この表はショット別の音響編集指示案で、実音源・実タイムコード・承認済み音声ではない。全74ショットはDRAFT_NOT_CONFORMED。音楽/SFX選定0、承認録音0確認、実映像・音源の回収、ミックス、ラウドネス/true peak、MP4、iPhone全編試聴は未実施。
 - 次の実制作ゲート：EP01 picture/audio master・panel assetsを回収してhash/metadata/decode/playbackを検証し、JP Narrator Studioの承認済みstemを得てから本表を実カットにコンフォームする。
 - 安全：既存feature branchにテキスト2ファイル追加とcheckpoint追記のみ。main merge、deploy、GitHub Actions、課金、認証情報利用、自動投稿、公開なし。Obsidian同期は未確認。
+
+
+## 2026-12-13｜EP02・EP03 122ショット音響コンフォーム表作成
+
+- EP02の現行61-shot asset map r01と61-shot editorial breakdown v0.1、EP02 sequence-level music/SFX cue sheet v0.1を照合。新規作成：
+  - `production/audio/EP02_61SHOT_SOUND_CUE_CONFORM_MAP_v0.1.csv`（61行/61 unique IDs）
+  - `production/audio/EP02_61SHOT_SOUND_CUE_CONFORM_MAP_NOTES_v0.1.md`
+- EP03の現行61-shot asset map r01と61-shot editorial breakdown v0.1、EP03 sequence-level music/SFX cue sheet v0.1を照合。新規作成：
+  - `production/audio/EP03_61SHOT_SOUND_CUE_CONFORM_MAP_v0.1.csv`（61行/61 unique IDs）
+  - `production/audio/EP03_61SHOT_SOUND_CUE_CONFORM_MAP_NOTES_v0.1.md`
+- 各行に既存sequence music/SFX cue、編集上の同期イベント、ショット固有のミックス/正史ガード、asset mapに記録されたpreview/coverage stateを保持。EP02のsealed annex/Aria・Novaのみ/7 clicks、EP03の7 settlements unnamed/obscured mark/blank center/EP01 pulse only if source-approvedを保護。
+- GitHub readback検査：EP02 CSV 61行、blob SHA `b1768ac9112b5580aab8ddddaf6c61bebb6f7b0d`。EP03 CSV 61行、blob SHA `27b9837f611f233559099625d896a829c7fc6e03`。両notesも再取得し、内容一致を確認。
+- 全話のshot-level cue map集計：EP01 74行 + EP02 61行 + EP03 61行 = 196行。いずれもDRAFT_NOT_CONFORMEDであり、音源・実映像・承認録音・測定タイムコードは未接続。候補previewは完成ショットとして扱わない。
+- したがって実音源選定/権利確認/録音/ミックス/ラウドネス・true peak/17分本編MP4/全編iPhone QAは未実施。今回の成果は編集コンフォーム準備の具体化であり、映画完成ではない。
+- 次のクリティカルパス：実映像/音声バイナリとパネルを回収し、provenance/hash/metadata/decode/playbackを検証。JP Narrator Studioの承認済みstemを接続後、各shot mapを実尺へコンフォーム。
+- 安全：既存feature branchへのテキスト4ファイル追加とcheckpoint追記のみ。main merge、deploy、GitHub Actions、課金、認証情報利用、自動投稿、公開なし。
