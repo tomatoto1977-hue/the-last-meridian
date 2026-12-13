@@ -72,3 +72,14 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - これらは編集設計書であり、音源ではない。両話とも音楽0件・SFX0件の選定/承認、ナレーション/台詞の承認録音0件、最終ミックス/ラウドネス/MP4未作成。タイムコードは実測前のため未記入。
 - 次のクリティカルパス：EP01/EP02の実メディア・EP01 pulseを回収し、実体のhash/probe/decode/視聴を再検証。JP Narrator Studioの承認済み音声を受け取り、実尺確定後に字幕同期。音響素材は権利確認後にのみ取り込む。
 - 安全：既存feature branchへのテキスト2ファイル追加とcheckpoint更新のみ。main merge、deploy、GitHub Actions、課金、認証情報利用、自動投稿、公開なし。Obsidian同期は未確認。
+
+
+## 2026-12-13｜EP01 74ショット音響コンフォーム表作成
+
+- EP01現行74-shot tracker v0.5（74 unique IDs、12 sequences）と脚本v0.2.0、既存EP01 music/SFX cue sheet v0.1を基に、ショット単位の音響設計対応表を作成。
+- 新規：`production/audio/EP01_74SHOT_SOUND_CUE_CONFORM_MAP_v0.1.csv`（74行、74 unique shot IDs）。各ショットに既存MUS-01〜12、SFX cue参照、画面上の同期トリガー、ミックス/正史ガード、DRAFT_NOT_CONFORMED状態を割当。
+- 新規：`production/audio/EP01_74SHOT_SOUND_CUE_CONFORM_MAP_NOTES_v0.1.md`。生成方法、使用条件、保護すべき無音、UNKNOWN VOICE、未解読ジェスチャー、三短一長パルス、SQ12欠落音声と最終黒画面の扱いを記録。
+- 機械検査：元tracker 74行→出力74行、shot ID重複0。GitHub再取得後もCSVヘッダー、先頭/末尾行、74データ行を確認。CSV blob SHA `d61b06d3f55889fbda8dbbfcc3bd441a8a107567`、notes blob SHA `8ae125443b645e0df49c510d33cc34cee6904b52`。
+- 制約：この表はショット別の音響編集指示案で、実音源・実タイムコード・承認済み音声ではない。全74ショットはDRAFT_NOT_CONFORMED。音楽/SFX選定0、承認録音0確認、実映像・音源の回収、ミックス、ラウドネス/true peak、MP4、iPhone全編試聴は未実施。
+- 次の実制作ゲート：EP01 picture/audio master・panel assetsを回収してhash/metadata/decode/playbackを検証し、JP Narrator Studioの承認済みstemを得てから本表を実カットにコンフォームする。
+- 安全：既存feature branchにテキスト2ファイル追加とcheckpoint追記のみ。main merge、deploy、GitHub Actions、課金、認証情報利用、自動投稿、公開なし。Obsidian同期は未確認。
