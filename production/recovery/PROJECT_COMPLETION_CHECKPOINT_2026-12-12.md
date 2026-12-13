@@ -132,3 +132,8 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - 未完了：61ショットの素材実体回収/生成/権利・来歴/creator approval、24 narration + 38 dialogueの録音・承認・実測同期、音楽/SFX権利・音源、字幕、17分実編集、mix/master、全編iPhone QA。EP01 master/reference frames未回収のため全編共通lookもHOLD。
 - 出典：EP02 screenplay blob `ba6e3af2699c74e681f1b08376bf44b6e9920b75`、blueprint blob `071869d36b522dfe8d5a8e4cb0ebc0bc63fdcbf0`、shot breakdown blob `aa0e6aced0723d342a687cda01a7fce13c988134`、asset map blob `99cc8e6a162c55cca8afaccf833449e53bf8a684`、sound cue map blob from current GitHub source, coverage r03 blob `a200165303c0db07b5d3c8f30972bb56efc04d64`。
 - 安全：既存feature branchへテキスト3ファイルとcheckpoint追記。main merge/deploy/Actions/課金/認証情報/自動投稿/公開なし。Obsidian同期未確認。
+
+
+### EP02 v0.4 ledger precision note — 2026-12-13
+
+- The 24 NAR / 38 DLG cue ID lists in the 61-shot ledger are explicitly sequence-level inventories repeated for editing reference, not shot-level assignments or measured sync. Ledger fields renamed `sequence_narration_cue_ids` / `sequence_dialogue_cue_ids` and `voice_cue_scope=SEQUENCE_LEVEL_ONLY_NOT_SHOT_CONFORMED` added. Runbook wording corrected accordingly.
