@@ -120,3 +120,15 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - Master register：101 rows/101 unique asset IDs（36 MUS、65 SFX）。shot mapに記載された全73 cue refsがepisode-scoped asset IDへ解決することを確認。
 - 静的QAレポート：`production/audio/TLM_AUDIO_REGISTER_CROSS_REFERENCE_QA_v0.1.md`。CSV quote parsing、行数、unique ID、cue-reference resolutionを検査。GitHub Actions/CIは実行していない。
 - このPASSはデータ整合性のみ。音源・権利・実タイムコード・音質・final picture sync・loudness/true peak・MP4・iPhone playback・creator approvalは未検証。全101 asset rowはNOT_SOURCED / HOLD_NOT_ASSESSED / NOT_REVIEWED / NOT_CONFORMEDを維持。
+
+
+## 2026-12-13｜EP02 iPhone Assembly Execution Pack v0.4
+
+- ユーザー提供の3資料（Master Recovery Index v0.2.2、EP02 Assembly Runbook v0.3、EP02 Media Recovery v0.4）を読み込み、現行GitHub正本と照合。EP02の正史は封鎖された記録保管施設別館・時間停止区域、AriaとNovaのみ。古い列車/Elian/最初の都市案は使用禁止。
+- 復旧履歴を時系列で整理：2026-12-11 v0.4はv0.6 master + 10 previewの11 MP4、SQ03/SQ04 preview欠落を記録。後続2026-12-12 coverage r03ではSQ03 r02、SQ04 r02、SQ06 r03、SQ12 r02等を含む12 sequence representative candidatesの技術QA PASSを記録。後続r03を優先し、代表previewは12/12、ただし61ショット中49ショットは個別preview未確認。全12本も代表候補であり承認済みショットではない。
+- 新規：`production/shotlists/EP02_12SEQUENCE_IPHONE_ASSEMBLY_GATE_MATRIX_v0.1.csv`（12 sequence）、`production/shotlists/EP02_61SHOT_IPHONE_ASSEMBLY_EXECUTION_LEDGER_v0.4.csv`（61 shots）、`production/edit-plans/EP02_IPHONE_ASSEMBLY_RUNBOOK_v0.4.md`。
+- 自動照合：61/61 shot rowsにbreakdown beat・asset map・sound cue mapが存在。12 sequence、12 representative candidate file references、49 missing individual preview flags、24 narration cue IDs、38 dialogue cue IDs（計62）を統合。全ショットの音声cue map参照欠落0、breakdown行欠落0。
+- 17:00/1,020秒は編集目標。実測尺ではない。現セッションに存在する添付は3つのMarkdownのみで、ZIP/MP4実体は添付されていない。過去の復旧報告のSHA/ffprobe/decode PASSは履歴証拠として保持し、今回再実行済みとは扱わない。
+- 未完了：61ショットの素材実体回収/生成/権利・来歴/creator approval、24 narration + 38 dialogueの録音・承認・実測同期、音楽/SFX権利・音源、字幕、17分実編集、mix/master、全編iPhone QA。EP01 master/reference frames未回収のため全編共通lookもHOLD。
+- 出典：EP02 screenplay blob `ba6e3af2699c74e681f1b08376bf44b6e9920b75`、blueprint blob `071869d36b522dfe8d5a8e4cb0ebc0bc63fdcbf0`、shot breakdown blob `aa0e6aced0723d342a687cda01a7fce13c988134`、asset map blob `99cc8e6a162c55cca8afaccf833449e53bf8a684`、sound cue map blob from current GitHub source, coverage r03 blob `a200165303c0db07b5d3c8f30972bb56efc04d64`。
+- 安全：既存feature branchへテキスト3ファイルとcheckpoint追記。main merge/deploy/Actions/課金/認証情報/自動投稿/公開なし。Obsidian同期未確認。
