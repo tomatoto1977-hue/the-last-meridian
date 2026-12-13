@@ -111,3 +111,12 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - cue sheet source blob SHA：EP01 `6d9dad9774f905c83b8fe55efc2d9ad993a5af00`、EP02 `ebcf5c7c38b36202f0f344c10e567c9d00fbf616`、EP03 `67a3a924f1c1865e4e0f98a1cca6de14a5a21447`。
 - 未完了：音楽/SFX実音源の選定・権利確認・ファイル検証・creator review・実尺コンフォーム・mix・master loudness/true peak・MP4・全編iPhone QA。今回の成果は音源の受入と承認を管理するproduction ledgerであり、音源/完成映画ではない。
 - 安全：既存feature branchへの新規テキスト2ファイルとcheckpoint追記のみ。main merge、deploy、GitHub Actions、課金、認証情報、自動投稿、公開なし。Obsidian同期は未確認。
+
+
+## 2026-12-13｜3話音響台帳クロスリファレンス静的QA
+
+- 3つのshot-level sound cue mapと共通101-row master asset registerをCSV再取得・解析して照合。
+- EP01：74行/74 unique shot IDs/25 unique cue refs、未解決参照0。EP02：61/61/24、未解決0。EP03：61/61/24、未解決0。合計196 shot rows/196 unique IDs/73 episode-scoped cue references、未解決参照0。
+- Master register：101 rows/101 unique asset IDs（36 MUS、65 SFX）。shot mapに記載された全73 cue refsがepisode-scoped asset IDへ解決することを確認。
+- 静的QAレポート：`production/audio/TLM_AUDIO_REGISTER_CROSS_REFERENCE_QA_v0.1.md`。CSV quote parsing、行数、unique ID、cue-reference resolutionを検査。GitHub Actions/CIは実行していない。
+- このPASSはデータ整合性のみ。音源・権利・実タイムコード・音質・final picture sync・loudness/true peak・MP4・iPhone playback・creator approvalは未検証。全101 asset rowはNOT_SOURCED / HOLD_NOT_ASSESSED / NOT_REVIEWED / NOT_CONFORMEDを維持。
