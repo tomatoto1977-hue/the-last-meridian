@@ -99,3 +99,15 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - したがって実音源選定/権利確認/録音/ミックス/ラウドネス・true peak/17分本編MP4/全編iPhone QAは未実施。今回の成果は編集コンフォーム準備の具体化であり、映画完成ではない。
 - 次のクリティカルパス：実映像/音声バイナリとパネルを回収し、provenance/hash/metadata/decode/playbackを検証。JP Narrator Studioの承認済みstemを接続後、各shot mapを実尺へコンフォーム。
 - 安全：既存feature branchへのテキスト4ファイル追加とcheckpoint追記のみ。main merge、deploy、GitHub Actions、課金、認証情報利用、自動投稿、公開なし。
+
+
+## 2026-12-13｜3話共通 Music / SFX Asset Register v0.1
+
+- EP01/02/03の現行Music & SFX Cue Sheetを照合し、エピソード別IDを付けた共通音源受入台帳を追加。
+- 新規：`production/audio/TLM_MASTER_MUSIC_SFX_ASSET_REGISTER_v0.1.csv`（101 unique rows：music 36、SFX 65）。cue ID、対象sequence/event、設計内容、entry/treatment、参照元cue sheet/blob SHA、asset/rights/review/conform statusと、provider/license/attribution/file metadata/hashの受入欄を保持。
+- 新規：`production/audio/TLM_MASTER_MUSIC_SFX_ASSET_REGISTER_NOTES_v0.1.md`。権利確認、ファイル完全性、人間/iPhone試聴、実カットの測定タイムコードを承認ゲートとして定義。Unknown rights / provenance incomplete = HOLD。
+- 機械検査：101行、asset_id重複0。内訳 EP01 12 MUS + 14 SFX、EP02 12 MUS + 25 SFX、EP03 12 MUS + 26 SFX。全行 NOT_SOURCED / HOLD_NOT_ASSESSED / NOT_REVIEWED / NOT_CONFORMED。空欄は未確認を表し、providerや権利を推測していない。
+- 既存音声manifestも再照合：EP01 NAR-005〜010に限り、21,816 ms / 130,896 bytes / SHA-256 `e4a04bdc75ca9a776c828cb935bbf2c24297e1b1c81969236f2e3ae364af6005` の承認済みElliot HD narration segmentが記録されている。元MP3はpublic repo外。これは6行分の音声承認であり、配置・字幕同期・mix・完成版QAの承認ではない。NAR-001〜004はtest assetとして区別。
+- cue sheet source blob SHA：EP01 `6d9dad9774f905c83b8fe55efc2d9ad993a5af00`、EP02 `ebcf5c7c38b36202f0f344c10e567c9d00fbf616`、EP03 `67a3a924f1c1865e4e0f98a1cca6de14a5a21447`。
+- 未完了：音楽/SFX実音源の選定・権利確認・ファイル検証・creator review・実尺コンフォーム・mix・master loudness/true peak・MP4・全編iPhone QA。今回の成果は音源の受入と承認を管理するproduction ledgerであり、音源/完成映画ではない。
+- 安全：既存feature branchへの新規テキスト2ファイルとcheckpoint追記のみ。main merge、deploy、GitHub Actions、課金、認証情報、自動投稿、公開なし。Obsidian同期は未確認。
