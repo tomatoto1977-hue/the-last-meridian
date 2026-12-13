@@ -34,7 +34,7 @@ This v0.4 operationalizes the supplied `TLM_EP02_ASSEMBLY_RUNBOOK_v0.3_2026-12-1
 - All 61 picture shots remain editorial plans, not approved shot assets. Representative candidate does not approve all five/six planned shots in its sequence.
 
 ## 3. Shot-level execution ledger
-Use `EP02_61SHOT_IPHONE_ASSEMBLY_EXECUTION_LEDGER_v0.4.csv` as the per-shot source of truth for target windows, picture beat, candidate preview, current-session availability, NAR/DLG cue IDs, MUS/SFX cue references, sync design, canon guards, and next action. Do not overwrite the earlier shot map or cue map.
+Use `EP02_61SHOT_IPHONE_ASSEMBLY_EXECUTION_LEDGER_v0.4.csv` as the per-shot source of truth for target windows, picture beat, candidate preview, current-session availability, sequence-level NAR/DLG cue inventory, MUS/SFX cue references, sync design, canon guards, and next action. The NAR/DLG IDs are repeated at sequence scope for editing reference only; they are NOT assigned to individual shots, timed, recorded, or conformed. Do not treat the CSV as a shot-level dialogue timing sheet. Do not overwrite the earlier shot map or cue map.
 
 ## 4. iPhone editing procedure
 1. In iPhone Files, save the recovery ZIP as a new working copy. Preserve the source archive and original MP4s; never overwrite them. The uploaded Markdown index is not the ZIP itself.
