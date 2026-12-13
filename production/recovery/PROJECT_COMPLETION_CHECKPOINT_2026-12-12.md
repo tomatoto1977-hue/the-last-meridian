@@ -137,3 +137,13 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 ### EP02 v0.4 ledger precision note — 2026-12-13
 
 - The 24 NAR / 38 DLG cue ID lists in the 61-shot ledger are explicitly sequence-level inventories repeated for editing reference, not shot-level assignments or measured sync. Ledger fields renamed `sequence_narration_cue_ids` / `sequence_dialogue_cue_ids` and `voice_cue_scope=SEQUENCE_LEVEL_ONLY_NOT_SHOT_CONFORMED` added. Runbook wording corrected accordingly.
+
+
+## 2026-12-13｜EP02 49 missing-shot visual prompt handoff v0.1
+
+- 現行EP02 61-shot execution ledger v0.4を再取得し、candidate_preview_fileが空の49 shot IDsを抽出。既存脚本v0.1.0、picture edit blueprint v0.1、61-shot breakdown v0.1、asset map r01に基づき、各ショット固有のstill prompt / motion prompt / proposed framing / single-action direction / continuity guardを作成。
+- 新規：`production/shotlists/EP02_49_MISSING_SHOT_VISUAL_PROMPT_PACK_v0.1.csv`（49行/49 unique IDs）、`production/shotlists/EP02_49_MISSING_SHOT_VISUAL_PROMPT_PACK_NOTES_v0.1.md`、`production/shotlists/EP02_49_MISSING_SHOT_VISUAL_PROMPT_PACK_QA_v0.1.md`、`production/edit-plans/EP02_IPHONE_ASSEMBLY_EXECUTION_PACK_v0.5.md`。
+- 静的QA：元ledger 61行、missing IDs 49、prompt pack 49行、unique 49、欠落0、余剰0、重複0。全49行にshot-specific still/motion promptがあり、全行PROPOSED_PROMPT_ONLY_NOT_GENERATED / EP01_LOOK_REFERENCE_MISSING / CREATOR_REVIEW_REQUIRED / NOT_APPROVEDを保持。12本のSH001代表候補は別管理し、承認済み扱いにしていない。
+- 各promptは既存editorial beatに沿う提案。Novaの顔/年齢/体格/衣装/出自/声、全編look、建築/光/レンズを新規確定しない。画面文字/UIなし。列車/Elian/都市/portal/monster/新勢力なし。SQ03紙片境界、SQ04二つのwasher結果、SQ11七つの不均等クリック、SQ12時計と塵の順序を保護。
+- 未完了：49個の実画像/動画生成・回収、12候補MP4の現セッション再取得、EP01 master/look参照回収、creator prompt/asset approval、62 voice cue録音、music/SFX、字幕同期、17分実編集、mix/master、iPhone full playback QA。
+- この成果は制作プロンプト引継ぎと静的ID QAであり、映像生成や本編完成ではない。Actions/CIなし、merge/deploy/課金/credentials/auto-post/publishなし。Obsidian同期未確認。
