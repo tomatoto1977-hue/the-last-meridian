@@ -36,3 +36,12 @@ Status: GENERATED STILL CANDIDATE / NOT CANON-LOCKED / NOT CREATOR-APPROVED / NO
 
 ## Acceptance
 CANDIDATE ONLY. Do not place in release master or publish until continuity, provenance/usage and explicit creator approval are complete.
+
+
+## Derived technical preview (not generated scene motion)
+- Filename: `TLM_EP02_SQ02_SH002_r01_stillplate_preview.mp4`
+- H.264, 1920×1080, 24fps, 144 frames, exactly 6.000 seconds, silent.
+- Bytes: 1,669,874; SHA-256: `0998dc6c7c46d7f2e835af39154689529cdaf32316cf55c57812d413ff272bcd`.
+- ffprobe metadata check PASS; full FFmpeg decode PASS.
+- This is a restrained optical push-in over the same still image. It is not generated latch movement, not a sound cue, and not the 17-second target shot. Do not treat as completed shot coverage.
+- MP4 binary remains local to this session; not stored in GitHub/Notion.
