@@ -214,3 +214,14 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - Asset record：`production/assets/EP02-SQ02-SH005_r01_asset_record.md`。PNG/MP4バイナリはローカルセッションのみ。
 - 手の外見、ラッチ形状、材質、光/水滴/色は仮。SQ02-SH002/SQ02-SH004との小道具連続性、EP01 look基準、provenance/usage、creator approvalはHOLD。本編・完成ショットには未採用。
 - Actions/deploy/merge/payment/credentials/auto-post/publicationなし。Obsidian同期未確認。
+
+
+## 2026-12-14｜EP02 SQ03-SH005 paper-strip boundary test candidate r01
+
+- 49-shot prompt packの正確な行SQ03-SH005を確認。SQ03、03:53–04:10、17秒目標。要求動作は「紙が手前側で移動し、先端が敷居で正確に停止。発光バリアなし」。
+- 静止画候補：`a_cinematic_close_up_macro_scene_a_worn_slightly.png`、PNG RGB 1672×941、1,960,617 bytes、SHA-256 `50d15ade5c89173cb00c62a1d13f38a2449f39d6b03eb7d726d0ed0adb46ce13`、generator ref `31fca42e-32da-42dc-8dee-a03593845451`。PNG decode PASS。
+- 紙片の先端が床の微かな継ぎ目で止まっているように見える静止画。継ぎ目は閾値の確定表現ではなく仮の視覚的プレースホルダー。紙片の移動・物理停止は静止画から証明できない。
+- 派生プレビュー：`TLM_EP02_SQ03_SH005_r01_stillplate_preview.mp4`、H.264 1920×1080/24fps/144 frames/6.000s/silent、721,508 bytes、SHA-256 `40d99ec49e5b38bc54b32c839f4001bf54deae7127fae3c72aaf7390eb5a1844`。ffprobeと全フレームdecode PASS。静止画への光学push-inのみで、紙の移動/停止動作なし。
+- Asset record：`production/assets/EP02-SQ03-SH005_r01_asset_record.md`。PNG/MP4バイナリはローカルセッションのみ。
+- EP01 look基準未回収、紙/床/継ぎ目/光/色は仮。実動作検証、隣接shot continuity、provenance/usage、creator approvalはHOLD。本編・完成ショットには未採用。
+- Actions/deploy/merge/payment/credentials/auto-post/publicationなし。Obsidian同期未確認。
