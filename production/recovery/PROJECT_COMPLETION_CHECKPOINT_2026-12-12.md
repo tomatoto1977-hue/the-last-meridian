@@ -203,3 +203,14 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - Asset record：`production/assets/EP02-SQ02-SH003_r01_asset_record.md`。PNG/MP4バイナリはローカルセッションのみ。
 - EP01 look基準未回収のため色/照明/材質/小道具は仮。隣接shot continuity、provenance/usage、creator approvalはHOLD。本編・完成ショットには未採用。
 - Actions/deploy/merge/payment/credentials/auto-post/publicationなし。Obsidian同期未確認。
+
+
+## 2026-12-14｜EP02 SQ02-SH005 entry-attempt/latch candidate r01
+
+- 49-shot prompt packの正確な行SQ02-SH005を確認。SQ02、02:28–02:45、17秒目標、editorial beat「Aria records entry attempt / latch click」、tight macro framing。
+- 静止画候補：`a_cinematic_ultra_detailed_close_up_macro_shot_of.png`、PNG RGB 1672×941、1,879,154 bytes、SHA-256 `106a390a407986be61755196018e2999aaaa4c856395a50ffa29a75c38736720`、generator ref `9c35a958-7c05-43c3-b0d3-9cdb7ba0e56a`。PNG decode PASS。
+- 濡れた産業用ラッチに手が触れるクロップ静止画。ラッチ移動・クリック音・entry attemptの完了・17秒完成ショットを証明しない。顔/文字/UI/新規記号なし。
+- 派生プレビュー：`TLM_EP02_SQ02_SH005_r01_stillplate_preview.mp4`、H.264 1920×1080/24fps/144 frames/6.000s/silent、797,455 bytes、SHA-256 `5234f5f1598dee3bc71ece7d771d22034c5044c02555df51d016d81349b56da4`。ffprobeと全フレームdecode PASS。静止画への光学push-inのみ。
+- Asset record：`production/assets/EP02-SQ02-SH005_r01_asset_record.md`。PNG/MP4バイナリはローカルセッションのみ。
+- 手の外見、ラッチ形状、材質、光/水滴/色は仮。SQ02-SH002/SQ02-SH004との小道具連続性、EP01 look基準、provenance/usage、creator approvalはHOLD。本編・完成ショットには未採用。
+- Actions/deploy/merge/payment/credentials/auto-post/publicationなし。Obsidian同期未確認。
