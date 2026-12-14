@@ -192,3 +192,14 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - Actions/deploy/merge/payment/credentials/auto-post/publicationなし。Obsidian同期未確認。
 
 - SQ02-SH002の派生プレビュー：`TLM_EP02_SQ02_SH002_r01_stillplate_preview.mp4`、H.264 1920×1080/24fps/144 frames/6.000s/silent、1,669,874 bytes、SHA-256 `0998dc6c7c46d7f2e835af39154689529cdaf32316cf55c57812d413ff272bcd`。ffprobe PASS、全フレームdecode PASS。静止画への光学push-inのみで、ラッチ動作・音・17秒完成ショットではない。MP4はローカルセッションのみ。
+
+
+## 2026-12-14｜EP02 SQ02-SH003 paper-fiber recovery candidate r01
+
+- 49-shot prompt packの正確な行SQ02-SH003を確認。SQ02、01:54–02:11、17秒目標、editorial beat「Paper fiber recovery」、tight macro framing。
+- 静止画候補：`a_highly_detailed_macro_close_up_still_life_a_dar.png`、PNG RGB 1672×941、1,917,941 bytes、SHA-256 `00195e3a19c71752880dd4b3a3bf75d58df2c4e0269ae2b4cc6774b7a4f86b4b`、generator ref `67064ace-add2-4d5e-a09c-c8c122acc97e`。PNG decode PASS。
+- 紙片のほつれた繊維を精密ピンセットで扱うマクロ静止画。実際の繊維回収動作・音・17秒完成ショットではない。文字/UI/人物/新規記号なし。
+- 派生プレビュー：`TLM_EP02_SQ02_SH003_r01_stillplate_preview.mp4`、H.264 1920×1080/24fps/144 frames/6.000s/silent、568,621 bytes、SHA-256 `77c50f19d10e5794fcb17155c10a9a80ab19a028245a48a38cddd1e5cfeb7206`。ffprobeと全フレームdecode PASS。静止画への光学push-inのみ。
+- Asset record：`production/assets/EP02-SQ02-SH003_r01_asset_record.md`。PNG/MP4バイナリはローカルセッションのみ。
+- EP01 look基準未回収のため色/照明/材質/小道具は仮。隣接shot continuity、provenance/usage、creator approvalはHOLD。本編・完成ショットには未採用。
+- Actions/deploy/merge/payment/credentials/auto-post/publicationなし。Obsidian同期未確認。
