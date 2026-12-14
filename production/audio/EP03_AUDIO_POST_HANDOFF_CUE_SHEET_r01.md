@@ -36,6 +36,17 @@ Language rule: Series Bible and EP03 screenplay specify English narration/dialog
 | SQ11 — THE REQUEST | 14:30–16:00 | NAR-EP03-021–022 | Institutional pressure without naming a sender or villain. |
 | SQ12 — THE MISSING BEAT | 16:00–17:00 | NAR-EP03-023–024 | Quiet finality; the final missing beat remains absent. |
 
+### Explicit narration ID inventory (24 lines)
+
+NAR-EP03-001, NAR-EP03-002, NAR-EP03-003, NAR-EP03-004,
+NAR-EP03-005, NAR-EP03-006, NAR-EP03-007, NAR-EP03-008,
+NAR-EP03-009, NAR-EP03-010, NAR-EP03-011, NAR-EP03-012,
+NAR-EP03-013, NAR-EP03-014, NAR-EP03-015, NAR-EP03-016,
+NAR-EP03-017, NAR-EP03-018, NAR-EP03-019, NAR-EP03-020,
+NAR-EP03-021, NAR-EP03-022, NAR-EP03-023, NAR-EP03-024.
+
+The sequence table groups adjacent IDs for readability; this explicit inventory is the line-level completeness checklist. Verify all 24 against the screenplay export before recording.
+
 ## Dialogue recording queue
 
 Use the exact screenplay text and speaker labels; the list below is a completeness routing aid, not replacement copy.
