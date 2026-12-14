@@ -170,3 +170,13 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - 外観・建築・植生・照明・色調はすべて仮候補。EP01 approved referenceとの比較、隣接shot continuity、rights/provenance、creator approvalはHOLD。バイナリは現セッションのローカル成果物のみで、GitHub/Notionにはバイナリ保存していない。
 - 次工程：他の不足shotを同じ基準で候補化するが、1 shotごとに正史・連続性・ファイルQAを行い、Novaの未承認外見やEP01 lookを推測で確定しない。静止画からの動きは別途候補化・実測QAし、代表プレートを完成shotと誤認しない。
 - 安全：無料生成、ローカルffmpeg preview、GitHubテキスト記録のみ。merge/deploy/Actions/課金/credentials/auto-post/publicationなし。Obsidian同期未確認。
+
+
+## 2026-12-14｜EP02 SQ02-SH004 service-panel detail candidate r01
+
+- 49-shot prompt packのSQ02-SH004「Clean screw heads / service panel」を再取得し、対象行の正確なshot ID・sequence・target window（02:11–02:28）・still framingを確認。
+- 画像候補を新規生成：`a_cinematic_close_up_macro_style_still_of_an_ind.png`、PNG RGB 1672×941、1,758,299 bytes、SHA-256 `cb685b26c831831a6ed8f02331b4e283693f0b399b60c3917276f7954b42bee6`、generator ref `9df8c6a7-6977-4ec2-9b42-cbd27cf1011d`。PNG decode PASS。
+- 画像は金属サービスパネルと2本のねじ頭の静止画ディテール。動作・ノック・パネル応答・17秒ショットを表現したものではない。文字/UI/人物/新規記号なし。
+- Asset record：`production/assets/EP02-SQ02-SH004_r01_asset_record.md`。GitHubへテキスト記録を追加。画像バイナリ自体は現セッションのローカル成果物のみで、GitHub/Notionには未格納。
+- 色調・光・パネル表面・カメラ距離は仮候補。EP01基準映像、隣接shot continuity、provenance/usage、creator approvalはHOLD。EP02本編/完成ショット/採用素材とは扱わない。
+- 安全：既存feature branchへのテキストasset recordとcheckpoint追記のみ。main merge、deploy、GitHub Actions、課金、credentials、auto-post、publicationなし。Obsidian同期未確認。
