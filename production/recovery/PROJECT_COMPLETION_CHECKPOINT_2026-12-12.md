@@ -158,3 +158,15 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - 新規監査記録：`production/recovery/EP02_BINARY_RETRIEVAL_RECHECK_2026-12-13.md`。GitHub commit `9706d7ff212ba4b296418ffe11a9840a9e5af482`。
 - 結論：歴史的ZIP/MP4は接続済みソースから取得不能。manifestやSHAだけからバイナリを復元したことにしない。次の実メディアゲートは元ZIP bytesの回収とサイズ/SHA検証。回収できない場合は、新規生成物をdraft候補として明示し、EP01 look/正史/creator review HOLDを維持する。
 - 安全：読取調査とテキスト監査記録のみ。Actions/merge/deploy/課金/credentials/auto-post/publicationなし。Obsidian同期未確認。
+
+
+## 2026-12-14｜EP02 SQ01-SH003 sealed annex exterior candidate r01
+
+- 過去EP02 v0.5 ZIPがユーザーのiPhone Files/iCloud Driveにも残っていないことを確認。過去バイナリ復旧ルートは閉じ、新規ドラフト素材を作る代替ルートへ切替。
+- 49-shot prompt packからSQ01-SH003「Annex exterior master」の行を再取得し、既存の正史制約（sealed annex、Aria/Novaのみ、no train/Elian/station/city/portal/monster、EP01 look未確定）を確認して静止画候補を生成。
+- Still: `a_cinematic_realistic_moody_exterior_scene_a_wet.png`、PNG RGB 1672×941、2,636,635 bytes、SHA-256 `6f134b20220f5ff0152cd2db145ea55b726edebb830f8c6e9d6f69ff2597329e`、generator ref `2656f3d9-2a6f-4074-b465-800270f00c3a`。PNG decode PASS。
+- Preview: `TLM_EP02_SQ01_SH003_r01_preview.mp4`、H.264 1920×1080 24fps 144 frames 6.000 sec silent, 2,493,694 bytes, SHA-256 `f87804a6e0123fe562518713e61a76c072a7ae21210a6c8fd0c6971762ee2506`。ffprobe PASS。これはstill plateへの6秒optical push-inであり、生成されたシーン動作ではなく、16秒shot全体の完成でもない。
+- Asset record追加：`production/assets/EP02-SQ01-SH003_r01_asset_record.md`。GitHub commit `68bccb498e586714a6ce17224edc39beb9c4e6d6`。
+- 外観・建築・植生・照明・色調はすべて仮候補。EP01 approved referenceとの比較、隣接shot continuity、rights/provenance、creator approvalはHOLD。バイナリは現セッションのローカル成果物のみで、GitHub/Notionにはバイナリ保存していない。
+- 次工程：他の不足shotを同じ基準で候補化するが、1 shotごとに正史・連続性・ファイルQAを行い、Novaの未承認外見やEP01 lookを推測で確定しない。静止画からの動きは別途候補化・実測QAし、代表プレートを完成shotと誤認しない。
+- 安全：無料生成、ローカルffmpeg preview、GitHubテキスト記録のみ。merge/deploy/Actions/課金/credentials/auto-post/publicationなし。Obsidian同期未確認。
