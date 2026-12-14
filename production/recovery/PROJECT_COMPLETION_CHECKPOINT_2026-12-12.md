@@ -180,3 +180,13 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - Asset record：`production/assets/EP02-SQ02-SH004_r01_asset_record.md`。GitHubへテキスト記録を追加。画像バイナリ自体は現セッションのローカル成果物のみで、GitHub/Notionには未格納。
 - 色調・光・パネル表面・カメラ距離は仮候補。EP01基準映像、隣接shot continuity、provenance/usage、creator approvalはHOLD。EP02本編/完成ショット/採用素材とは扱わない。
 - 安全：既存feature branchへのテキストasset recordとcheckpoint追記のみ。main merge、deploy、GitHub Actions、課金、credentials、auto-post、publicationなし。Obsidian同期未確認。
+
+
+## 2026-12-14｜EP02 SQ02-SH002 condensation-on-latch candidate r01
+
+- 49-shot prompt packの正確な行SQ02-SH002を再確認。SQ02、01:37–01:54、17秒目標、editorial beat「Condensation on latch」、tight macro framing。
+- 静止画候補生成：`a_hyper_realistic_cinematic_close_up_macro_of_a.png`、PNG RGB 1672×941、1,871,551 bytes、SHA-256 `d44a99335d9762704201304b178a08cc5e6dc701998b99934c5ef95421ba03db`、generator ref `1547e4a8-c2d2-4d4d-a230-f20bef8c97cd`。PNG decode PASS。
+- 濡れた産業用ラッチと結露のマクロ静止画。ラッチ動作・クリック音・17秒ショットの完成は示さない。人物/文字/UI/新規記号なし。
+- GitHub asset record：`production/assets/EP02-SQ02-SH002_r01_asset_record.md`。画像バイナリはローカルセッションのみ。
+- EP01 look基準未回収のため質感/照明/色/ラッチ形状は仮候補。隣接shot continuity、provenance/usage、creator approvalはHOLD。本編・完成ショットには未採用。
+- Actions/deploy/merge/payment/credentials/auto-post/publicationなし。Obsidian同期未確認。
