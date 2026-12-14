@@ -190,3 +190,5 @@ This checkpoint reconciles the current GitHub branch, the existing Notion produc
 - GitHub asset record：`production/assets/EP02-SQ02-SH002_r01_asset_record.md`。画像バイナリはローカルセッションのみ。
 - EP01 look基準未回収のため質感/照明/色/ラッチ形状は仮候補。隣接shot continuity、provenance/usage、creator approvalはHOLD。本編・完成ショットには未採用。
 - Actions/deploy/merge/payment/credentials/auto-post/publicationなし。Obsidian同期未確認。
+
+- SQ02-SH002の派生プレビュー：`TLM_EP02_SQ02_SH002_r01_stillplate_preview.mp4`、H.264 1920×1080/24fps/144 frames/6.000s/silent、1,669,874 bytes、SHA-256 `0998dc6c7c46d7f2e835af39154689529cdaf32316cf55c57812d413ff272bcd`。ffprobe PASS、全フレームdecode PASS。静止画への光学push-inのみで、ラッチ動作・音・17秒完成ショットではない。MP4はローカルセッションのみ。
