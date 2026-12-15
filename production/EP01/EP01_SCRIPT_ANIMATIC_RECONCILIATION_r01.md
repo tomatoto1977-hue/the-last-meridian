@@ -35,7 +35,7 @@ Screenplay target ranges are approximate scene targets; the v0.3 record uses 12 
 | SQ11 THE COPY | 14:30–16:00 | 90s | 14:00–15:24 | -6s |
 | SQ12 THE DATE | 16:00–17:00 | 60s | 15:24–16:48 | +24s |
 
-Total screenplay nominal target = 1010s (16:50); v0.3 = 1008s (16:48), only 2s shorter overall. But equal 84s labels create a distribution mismatch: the opening is 9s longer, the middle sections are generally 6s shorter, and the ending is 24s longer than the screenplay's nominal SQ12 target. If the v0.3 labels are indeed equal-duration sequence cards, their timing does not follow the screenplay's scene targets. Confirm actual label boundaries from the MP4 before editing.
+Total screenplay nominal target = 1020s (17:00); v0.3 = 1008s (16:48), 12s shorter overall. Equal 84s labels create a distribution mismatch: the opening is 9s longer, SQ02–SQ04 are each 1s shorter, SQ05–SQ11 are each 6s shorter, and the ending is 24s longer than the screenplay's nominal SQ12 target. If the v0.3 labels are indeed equal-duration sequence cards, their timing does not follow the screenplay's scene targets. Confirm actual label boundaries from the MP4 before editing.
 
 ## Story-beat coverage checklist (source-driven; visual evidence not available)
 | Sequence | Required visual beats from screenplay | Script cues/dialogue to place against picture | Status |
