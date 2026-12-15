@@ -110,13 +110,13 @@ If a model or voice asset changes, run a short regression audition against the a
 | Candidate pool | IDENTIFIED | Studio v1.3.16 source voice list |
 | Actual audition renders | NOT RUN | Requires canonical sample text and iPhone listen |
 | Exact voice/asset rights audit | OPEN | Verify per voice/model/dependency |
-| EP01 approved script and cue source | NOT LOCATED IN CURRENT REVIEW | Find exact canonical file and line IDs |
+| EP01 script source | LOCATED — DEVELOPMENT DRAFT ONLY | `docs/EPISODES/EP01_SCREENPLAY_v0.2.md` v0.2.0 explicitly says DRAFT / NOT PRODUCTION-LOCKED; creator approval still required |
 | User voice approval | NOT STARTED | Explicit listen approval required |
 | Episode stems | NOT GENERATED | Only after approval |
 | Episode mix / subtitles | NOT READY | Requires approved stems and measured timing |
 
 ## 9. Immediate critical path
-1. Recover the exact approved EP01 screenplay and narration cue sheet from the canonical GitHub/Notion sources; do not use an unapproved paraphrase.
+1. Obtain creator approval of the located EP01 screenplay wording or a newer approved revision; current v0.2.0 is draft-only. Do not use unapproved wording as production narration.
 2. Re-read the deployed Studio source and its current voice list/asset notices before each audition round.
 3. Verify the licenses for the specific shortlisted voices and their source datasets.
 4. Prepare a short, identical Aria audition using the approved EP01 text; only then render the comparison set.
@@ -124,4 +124,4 @@ If a model or voice asset changes, run a short regression audition against the a
 6. Build locked character presets and continue to EP02/EP03 only after the EP01 audio gate passes.
 
 ## 10. Truthful status
-As of 2026-12-15: casting direction and audition method are documented. No character voice is locked, no audition audio is approved, no episode narration is complete, and no full iPhone long-form acceptance is claimed.
+As of 2026-12-15: casting direction and audition method are documented; the current EP01 screenplay v0.2.0 and its four opening narration lines have been located, but the screenplay is explicitly a development draft. An exploratory-only audition source card is prepared from those exact lines. No character voice is locked, no audition audio is generated or approved, no production narration is complete, and no full iPhone long-form acceptance is claimed.
