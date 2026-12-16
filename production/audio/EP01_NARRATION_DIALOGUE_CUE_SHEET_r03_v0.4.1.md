@@ -1,7 +1,7 @@
 # EP01 — Narration & Dialogue Cue Sheet r03
 Date: 2026-12-16 JST
 Source: docs/EPISODES/EP01_SCREENPLAY_v0.4.1_SERIES_ALIGNED_VOICE_HOLD.md
-Source blob SHA: cf7ebce7f947a900e77a09ac7f1d5de127b6d417
+Source blob SHA: 91fd27bb9af3778f3cb4b98341775e387f10ff07
 Status: PRE-PRODUCTION CUE MAP / NOT APPROVED FOR RECORDING
 
 ## Authority
