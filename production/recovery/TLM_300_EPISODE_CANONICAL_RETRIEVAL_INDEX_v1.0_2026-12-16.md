@@ -1,0 +1,82 @@
+# THE LAST MERIDIAN — 300-Episode Canonical Retrieval Index
+Version: 1.0
+Recorded: 2026-12-16 JST
+Repository: https://github.com/tomatoto1977-hue/the-last-meridian
+Branch: feat/ep01-production-foundation
+Verified branch HEAD: 355c7191e5a4953f0a6769bfe5528445ae716c3f
+Verified tree SHA: 6efe00363d99c207dfbb3742caba028bf8b7702f
+Purpose: durable recovery map for the 10-chapter / 300-episode architecture and EP01 production handoff.
+
+## 1. Canonical recovery rule
+- GitHub is the versioned source of truth for the full architecture, episode boards, scripts, shot maps, and production logs.
+- Notion stores durable project context, decisions, continuity locks, and links to the GitHub originals.
+- Obsidian AI development integration log is an intended third index, but synchronization is NOT verified from this session. Do not claim it has been updated.
+- Never use a filename, SHA in a note, storyboard panel marker, or prior QA claim as proof that a binary image/audio/video file exists.
+- Never overwrite or delete older revisions. All revisions are additive.
+- Architecture status: detailed development proposal v0.2 / chapter boards v0.1; not fully canon-locked until creator review.
+
+## 2. Master architecture files (all fetched from GitHub at verified branch HEAD)
+- [10-chapter / 300-episode architecture v0.2](../docs/MASTER_SERIES_ARCHITECTURE_10_CHAPTERS_300_EPISODES_v0.2.md) — blob ac2935b8d03a7f0e0403d5a8d439bfd5b97a0f81
+- [Master 300-episode development index](../docs/MASTER_300_EPISODE_DEVELOPMENT_INDEX_v0.1.md) — blob 96fe0e4d01b13a40f4a9a84a0afe4f53c262dd77
+- [World Bible & Narrative Engine](../docs/WORLD_BIBLE_AND_NARRATIVE_ENGINE_v0.1.md) — blob 63fa9d986e46ebb357e53022a1ae0a4a0709fc45
+- [Ten-Chapter Twist Cascade & Reveal Design](../docs/TEN_CHAPTER_TWIST_CASCADE_AND_REVEAL_DESIGN_v0.1.md) — blob 5893d3aa6efac3c9d0190df6eabd24dd7f5cf434
+- [Character Arc & Relationship Chronology](../docs/CHARACTER_ARC_AND_RELATIONSHIP_CHRONOLOGY_v0.1.md) — blob def656e6b7d3072e13ce2599e852aec77fe44366
+- [Chronology & Chapter-End Proof Matrix](../docs/MASTER_CHRONOLOGY_AND_CLIFFHANGER_PROOF_MATRIX_v0.1.md) — blob ffd7bcc5453d1418299224b9262920864117df6e
+
+## 3. Ten detailed episode boards — verified readback
+Each file was fetched from the repository. A heading-level audit found exactly 30 episode headings in each chapter board, 300 total, with contiguous coverage EP001–EP300.
+
+| Chapter | Episode range | File | Git blob SHA |
+|---|---|---|---|
+| 01 | EP001–EP030 | docs/CHAPTER_01_EP001_EP030_DETAILED_EPISODE_BOARD_v0.1.md | efdcdd8d34d3571b0dcb38a6280f8854dc09e987 |
+| 02 | EP031–EP060 | docs/CHAPTER_02_EP031_EP060_DETAILED_EPISODE_BOARD_v0.1.md | b7339c2c77e911b8fc2e0a030faf3831e6c91376 |
+| 03 | EP061–EP090 | docs/CHAPTER_03_EP061_EP090_DETAILED_EPISODE_BOARD_v0.1.md | 0eadaa412ca0761a9d794de62c790c30b511ae0d |
+| 04 | EP091–EP120 | docs/CHAPTER_04_EP091_EP120_DETAILED_EPISODE_BOARD_v0.1.md | 9e5ded115c25d5659f44b001af7938d72097e2ae |
+| 05 | EP121–EP150 | docs/CHAPTER_05_EP121_EP150_DETAILED_EPISODE_BOARD_v0.1.md | 8429e86c100e0fa341374bb2c16c4c2a1b8a470a |
+| 06 | EP151–EP180 | docs/CHAPTER_06_EP151_EP180_DETAILED_EPISODE_BOARD_v0.1.md | 904c91e97288114af58e586c5074af37d18c9aff |
+| 07 | EP181–EP210 | docs/CHAPTER_07_EP181_EP210_DETAILED_EPISODE_BOARD_v0.1.md | 2faa195fcc681a507b22b547da3376460092bd7d |
+| 08 | EP211–EP240 | docs/CHAPTER_08_EP211_EP240_DETAILED_EPISODE_BOARD_v0.1.md | 9d81f819ff6b8b17904cd85ae24e2f985fe85b4f |
+| 09 | EP241–EP270 | docs/CHAPTER_09_EP241_EP270_DETAILED_EPISODE_BOARD_v0.1.md | 765f4e5c616d32682a9373f5cb9a0a1d6839c0d8 |
+| 10 | EP271–EP300 | docs/CHAPTER_10_EP271_EP300_DETAILED_EPISODE_BOARD_v0.1.md | d53fcd210c1f722ceb42667e1a8646756df0331e |
+
+Verification: all 10 files returned successfully; each contains 30 episode headings. The repository tree was not truncated. This verifies the episode-board structure and retrievability, not production-ready dialogue scripts for all 300 episodes.
+
+## 4. EP01 current working references (all fetched at same branch)
+- Current screenplay draft: docs/EPISODES/EP01_SCREENPLAY_v0.4.1_SERIES_ALIGNED_VOICE_HOLD.md — blob cf7ebce7f947a900e77a09ac7f1d5de127b6d417. Status remains development / not production-locked. Voice is explicitly NOT CAST; Speechma Elliot HD is not approved for use.
+- Previous screenplay v0.4.0 remains preserved: docs/EPISODES/EP01_SCREENPLAY_v0.4.0_SERIES_ALIGNED.md — blob 8eb7cda70ef44c6877263f556e8775a88248b1c3.
+- 74-shot gap matrix v0.2 canonical: production/EP01/EP01_74SHOT_REQUIRED_VISUAL_ASSET_GAP_MATRIX_v0.2_CANONICAL.csv — blob 150c1aaf10b94e2c62fa6be63516b9752b7d897d.
+- 74-shot conform/rebuild map v0.3: production/EP01/EP01_74SHOT_CONFORM_AND_REBUILD_MAP_v0.3_SYMBOL_HOLD.csv — blob 9a11505e299b990e8559534818450fb3b67d62f8.
+- 74-shot generation prompts v0.4: production/EP01/EP01_74SHOT_VISUAL_GENERATION_PROMPTS_v0.4_SYMBOL_HOLD.csv — blob 3bdfe7babbff2c032db8588f9fdb1de8ea953b77.
+- Coverage tracker v0.5: production/EP01/EP01_74SHOT_COVERAGE_REVIEW_TRACKER_v0.5.csv — blob 76708e460b8c07abbb34d8e5e03074285b47e9ee.
+- Script/animatic reconciliation r01: production/EP01/EP01_SCRIPT_ANIMATIC_RECONCILIATION_r01.md — blob e448e6f5a36f84a3ada14037742aae3ef89c688a.
+- Sequence screenplay coverage audit v0.1: production/EP01/EP01_SEQUENCE_SCREENPLAY_COVERAGE_AUDIT_v0.1.md — blob db7a3f25b4f801cebdcb086061c6b0f6f84d4297.
+- Media readiness audit v0.1: production/EP01/EP01_FINAL_ALIGNMENT_AND_MEDIA_READINESS_AUDIT_v0.1.md — blob a7707c8f6d4373317a8001520f6303433576d201.
+- Music/ambience plan: docs/EP01_MUSIC_AMBIENCE_INSERT_PLAN_v0.1.md — blob 31c5de736630b398d0271216f803fb1b2691b57a.
+
+## 5. Current EP01 production truth
+- 74 shot IDs exist as planning rows; tracker status is DRAFT / creator review. A row or panel marker is not an actual image.
+- Historical storyboard/animatic records and prior MP4 QA metadata are not the corresponding binary files. The currently inspected GitHub tree contains no recovered MP4/PNG/WAV/ZIP media binaries.
+- A fresh EP01-SQ01-SH001 still candidate was generated in the current ChatGPT session on 2026-12-16. Its binary remains only in the active generation/session workspace, not committed to GitHub. A text asset record is present at production/assets/EP01-SQ01-SH001_r01_asset_record.md. Do not count it as durable binary backup.
+- A prior assistant-created draft accidentally contained the stale voice candidate; v0.4.1 corrects the header to NOT CAST / NO VOICE CANDIDATE APPROVED. Do not use Speechma Elliot HD without new explicit approval.
+- The 300-episode architecture v0.2 proposes a major EP150 reveal; EP01 must not disclose that reveal early.
+- EP02 remains the first direct Nova encounter; EP04 remains THE SILENT TRAIN. EP01 does not add Nova, Elian, Regent, a train scene, settlement names, an exact future date, or an interpretation of UNKNOWN VOICE / the mark / wrist gesture.
+
+## 6. Recovery workflow
+1. Start from this index, then fetch the master architecture, development index, world bible, chronology matrix, and the appropriate chapter board(s).
+2. Check branch HEAD and compare blob SHAs. If changed, re-run coverage validation before relying on the prior index.
+3. For EP01, read screenplay v0.4.1 together with continuity rules, all 74-shot ledgers, subtitle and audio cue sheets, and the latest recovery notice.
+4. Reconcile the actual image binaries by bytes and SHA-256. Keep duplicates, collages, storyboard composites, and approved individual stills separate.
+5. Create only genuinely missing shot assets. Every new asset needs a shot ID, revision, prompt/provenance, rights status, dimensions, byte size, SHA-256, continuity review, creator review, and durable binary storage.
+6. Never call EP01 complete until an actual 15–18 minute MP4, SHA-256, fresh media probe/full decode, audio/subtitle synchronization, rights ledger, and full iPhone playback are verified and the creator approves.
+7. Keep publication manual and gated by explicit creator approval.
+
+## 7. Durable locations
+- GitHub repository (versioned source and logs): https://github.com/tomatoto1977-hue/the-last-meridian/tree/feat/ep01-production-foundation
+- This retrieval index: production/recovery/TLM_300_EPISODE_CANONICAL_RETRIEVAL_INDEX_v1.0_2026-12-16.md
+- Notion full-series plan: https://app.notion.com/p/4387868c8f6f814091a1da637a490adb
+- Notion long-form iPhone production system: https://app.notion.com/p/42c7868c8f6f810dbdc5e6419643b622
+- Notion AI development integration log: https://app.notion.com/p/42b7868c8f6f819eb884eef46236b6f8
+- Obsidian AI development integration log: intended destination; this session did not verify a write/sync.
+
+## 8. Safety boundary
+No merge, deploy, GitHub Actions, paid service, credential use, public release, auto-post, or destructive file operation was performed for this index.
