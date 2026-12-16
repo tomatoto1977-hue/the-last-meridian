@@ -126,3 +126,10 @@ No merge, deploy, GitHub Actions, paid service, credential use, public release, 
 - User archive: TLM_EP01_visual_candidates_r03_2026-12-16.zip; 7,446,431 bytes; SHA-256 2aed67607b0ecb4569e75ccc9aff2d2948080cc0b8fbddf3d515bdc3248c5acb. Contains four PNG candidates, none creator-approved or in master. iCloud Drive/Files save is not confirmed.
 - Current hard blockers remain: approved Aria reference, approved damaged-symbol reference, matched concourse continuity, 74-shot binary/provenance/rights/creator review, approved narration/audio/music/SFX, timed subtitles, actual 17-minute MP4, and full iPhone playback QA.
 - The 300 episode boards remain 10×30 and recoverable; they are episode development cards, not 300 finished dialogue scripts.
+
+## 14. 2026-12-17 FFmpeg pipeline verification
+- [EP01 production checkpoint r04](EP01_PRODUCTION_CHECKPOINT_r04_2026-12-17.md) — FFmpeg/FFprobe 7.1.5 availability and current blockers.
+- [FFmpeg technical render test r01](EP01_FFMPEG_TECHNICAL_RENDER_TEST_r01_2026-12-17.md) — 25.5-second silent 1080p/24fps H.264/AAC test from three candidate stills.
+- Output MP4: 6,215,988 bytes; SHA-256 9b521108c9adbdc4afc42f0328557830757949c52b6c8a3edf907623a574f5bb.
+- FFprobe stream inspection PASS; full decode PASS.
+- This proves the local render pipeline works. It is NOT a screenplay-conformed animatic, NOT a 17-minute master, and NOT creator-approved. Source stills remain unapproved candidates and SQ01 SH001/SH002 remain continuity-mismatched.
