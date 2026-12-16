@@ -36,3 +36,10 @@ Status: GENERATED CANDIDATE / CREATOR REVIEW REQUIRED / NOT APPROVED / NOT MASTE
 
 ## Next action
 Review this exact candidate on iPhone. If accepted as a provisional SQ01-SH003 plate, create a separate r02 motion/edit test and inspect adjacent SQ01 shots. Do not call it a completed shot or completed episode.
+
+## Delivery package
+- ZIP: `EP02-SQ01-SH003_candidate_r01_package.zip` (original PNG + reduced review JPG + README)
+- ZIP bytes: 2,481,053
+- ZIP SHA-256: `0d547554adc6f96b2da6a10597a344d51bf0d86d8f5144364f77473f801c9138`
+- ZIP integrity test: PASS (3 entries; no CRC errors).
+- The ZIP is a conversation delivery artifact, not yet stored as a GitHub binary or Notion attachment. Preserve the original PNG inside it unchanged.
