@@ -72,3 +72,18 @@ This is an additive execution queue for EP01–EP03. It does not replace any scr
 
 ## Approval and safety boundary
 No paid generation, paid API, credential use, auto-posting, publication, deploy, merge, GitHub Actions, destructive overwrite, or external sharing was performed or is authorized by this queue. All new media and final edits require creator review.
+
+## 2026-12-16｜Notion添付・回収記録の実査結果（追記）
+- 現在観測したbranch HEAD：`06183d0ae0efeaca638de5317efd0a193bc1a8c7`。この追記は既存キュー本文を保持するaddendumであり、v0.1を置き換えない。
+- Immediate next actionsの最初の2項目（Notion attachment links解決、取得できた添付とGitHub recovery recordsの比較）を実施。
+- Notion EP02 production packetに添付された4つの正確なfile-block referenceを解決。取得した実ファイルは次のMarkdown文書のみ：
+  1. `TLM_MASTER_RECOVERY_INDEX_2026-12-11.md`
+  2. `TLM_MASTER_RECOVERY_INDEX_v0.2.2_2026-12-11.md`
+  3. `TLM_EP02_ASSEMBLY_RUNBOOK_v0.3_2026-12-11.md`
+  4. `TLM_EP02_MEDIA_RECOVERY_v0.4_2026-12-11.md`
+  いずれもテキストであり、MP4/ZIP/WAVバイナリではない。Notionの署名付き添付URLが解決したことは、参照先のテキスト添付が取得できた証拠であって、記載されたメディア原本の存在証明ではない。
+- 2026-12-11 master recovery indexは、EP01 v2約18:02とEP02 v0.6（67.708333秒、SHA `ef18ccf3d19fd495761882d92cae16c7aa48819d9634373e93604af5b6bb3c62`）を過去の最新既知版として記録する一方、現物バイナリは未回収と明記。別のv0.2.2 indexもローカルZIPのサイズ/hash/ZIP integrityを記録するが、現バイナリは取得できていない。
+- EP02 runbook v0.3は編集準備パケットであり、EP01 v2/EP02 v0.6動画、個別素材、62件の承認音声、17分本編は未取得/未完成と明記。
+- EP02 media recovery v0.4の「11 MP4 restored」「SQ03/SQ04 standalone previews absent」は2026-12-11時点の履歴。後続r03/v0.5では12代表候補の履歴へ更新されている。ただし49/61個別ショットの未確認は残り、現セッションにMP4はない。
+- v0.4の「User-provided archive」という出所表記は、後日のprovenance reconciliationで誤りと訂正済み。2026-12-11 recovery snapshotは当時のアシスタント生成物として扱い、ユーザー提供と再記述しない。
+- よって最初の2項目は「添付テキストの取得・照合済み／メディア原本は未取得」として完了。次のbinary intake checkpointは原本バイト取得後のみ作成する。メタデータから動画/ZIPを再構成しない。
