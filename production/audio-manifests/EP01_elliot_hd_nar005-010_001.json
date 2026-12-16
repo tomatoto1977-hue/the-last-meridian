@@ -17,5 +17,8 @@
   "review_status": "APPROVED",
   "revision": 2,
   "created_at": "2026-12-05T16:00:00+09:00",
-  "notes": "User confirmed on 2026-12-05 that the recording contains all six intended lines NAR-005 through NAR-010 without omissions or wording errors. Technical metadata and SHA-256 were independently verified locally. Voice quality was approved previously. Speechma free browser version commercial-use terms were checked on 2026-12-05. Original MP3 remains outside this public repository. Approval is for this narration asset; placement in the film timeline, subtitle synchronization, mix, and final film QA remain pending."
+  "notes": "User confirmed on 2026-12-05 that the recording contains all six intended lines NAR-005 through NAR-010 without omissions or wording errors. Technical metadata and SHA-256 were independently verified locally. Voice quality was approved previously. Speechma free browser version commercial-use terms were checked on 2026-12-05. Original MP3 remains outside this public repository. Approval is for this narration asset; timeline placement, subtitle synchronization, mix, and final film QA remain pending.",
+  "current_casting_status": "WITHDRAWN_BY_CREATOR_2026-12-15",
+  "current_use": "HISTORICAL_PROVENANCE_ONLY_DO_NOT_USE_FOR_CURRENT_PRODUCTION",
+  "withdrawal_note": "The 2026-12-15 creator direction withdrew Elliot HD from the candidate pool. The historical review_status APPROVED records the earlier review only and is superseded for current casting."
 }
