@@ -99,3 +99,12 @@ No merge, deploy, GitHub Actions, paid service, credential use, public release, 
 - User archive: TLM_EP01_controlled_graphics_SVG_v0.1_2026-12-16.zip, 6,764 bytes, SHA-256 aba5f89492092ace561221dbd14cc7790f82dafba142cf59c7ee06e1d0bead55.
 - All candidate images and graphics remain NOT CREATOR-APPROVED / NOT IN MASTER. User-controlled iCloud/Files backup is still required; GitHub stores text/vector sources, not PNG/ZIP binaries.
 - Previous r02 narration cue sheet and v0.3 subtitle text are historical; use r03/v0.4.1 files for current screenplay. Do not use the stale v0.3.0 train/Nova cue sheet.
+
+## 11. Latest verified production state — 2026-12-16 22:xx JST
+- Latest verified branch HEAD at this checkpoint: d72c85ab955e89690bd74c7b8f1c90bc81d8f74d.
+- Current screenplay v0.4.1 was read back after correction; change-note header now also says v0.4.1.
+- Current cue sheet r03 (30 narration + 11 dialogue cues) and Japanese subtitle text v0.4.1 were created and read back. They are text-only and not timed/approved. Do not use stale cue sheet r02 for current production because it references v0.3.0 train/Nova content.
+- [EP01 visual candidate manifest r01](../assets/EP01_VISUAL_CANDIDATE_MANIFEST_r01.csv) records three still candidate hashes, 12 SVG Git blob SHAs, and both archive hashes.
+- [EP01 production checkpoint r02](EP01_PRODUCTION_CHECKPOINT_r02_2026-12-16.md) is the concise handoff for the latest production work.
+- [EP01 controlled SVG graphics README](../graphics/EP01/README_v0.1.md) indexes 12 transparent editable overlays.
+- The 3-still ZIP and 12-SVG ZIP are user-facing artifacts, not repository binary assets. Preserve them in iCloud Drive/Files. Candidate status remains NOT CREATOR-APPROVED / NOT IN MASTER.
