@@ -55,3 +55,27 @@ The recovery indexes and runbook were successfully read from Notion. The current
 2. Recover EP02 v0.6 and the v0.5 recovery ZIP (or their exact source components) and verify the bytes anew.
 3. Recover/verify the approved JP Narrator Studio audio stems and cue-to-file mapping; do not assume a narration pack mentioned in another chat is already in this repository.
 4. Only then perform continuity review, re-use existing candidates, assemble full episodes, and run iPhone full-playback QA.
+
+
+## 2026-12-16 addendum — EP01 narration source records recovered from Notion/GitHub
+
+### Approved historical narration assets (binary not present here)
+- Test asset `EP01_NAR001-004_TEST`: Speechma / Elliot HD / en-US; file `speechma_audio_Elliot HD_at_8_34_21 AM_on_December_5th_2026.mp3`; historical size 84,096 bytes; duration 14.016 sec; SHA-256 `fe3f49694894cdea94d69b96fc0f174d19c8de1c14adaab2222a85f0e3f7c14e`; rights source checked 2026-12-05; manifest review_status APPROVED. This is a test sample, not a full narration track.
+- Asset `EP01_NAR005-010`: Speechma / Elliot HD / en-US; file `speechma_audio_Elliot HD_at_8_53_34 AM_on_December_5th_2026.mp3`; historical size 130,896 bytes; duration 21.816 sec; SHA-256 `e4a04bdc75ca9a776c828cb935bbf2c24297e1b1c81969236f2e3ae364af6005`; user confirmed the six intended lines with no omissions/wording errors on 2026-12-05; rights source checked 2026-12-05; manifest review_status APPROVED. Approval covers this narration asset only; timeline placement, subtitle sync, mix and final-film QA remain pending.
+- GitHub manifests (text records, independently fetched/read back 2026-12-16):
+  - [EP01 Elliot HD test manifest](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio-manifests/EP01_elliot_hd_test_001.json) — blob SHA `bb2c438180048ee1947216816cab86b61323d417`.
+  - [EP01 Elliot HD NAR005-010 manifest](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio-manifests/EP01_elliot_hd_nar005-010_001.json) — blob SHA `37ff895e4b8024f4b2c307bdebac4b4673ebfd75`.
+- The manifests explicitly say original MP3s remain outside the public repository. Their SHA values are historical source identifiers, not proof that the MP3 bytes are available in the current runtime. Recovered MP3s must be hashed again before reuse.
+
+### JP Narrator Studio — durable integration context
+- Existing Notion source: [JP Narrator Studio v1.0 RC strict audit / completion instructions](https://app.notion.com/p/4247868c8f6f81a79ededf9601d311e9).
+- As of the latest saved project record (2026-12-13): Render Live at `https://jp-narrator-studio-safari.onrender.com`, latest noted deployment commit `730cc50e1fc742afc0d3ad1bb85e59249843a566`; the user reported that the restored `combined.wav` (4.47 MB) played successfully on iPhone Safari. This proves one existing audio file restored/listed/played, not that EP01 Elliot MP3s or all TLM narration cues are imported.
+- Treat Studio source code as its own GitHub repository. TLM retains only its own cue sheets, asset manifests and film edit references. Do not copy Studio code into this repository.
+- For EP02, the recovery index v0.2.2 states 24 narration + 38 dialogue cues (62 total), all NOT_RECORDED / NOT_APPROVED at that checkpoint. The Studio's successful `combined.wav` is not automatically an approved EP02 cue set.
+
+### Next safe reuse path
+1. Recover the two approved Elliot MP3 originals from the user's durable Files/iCloud Drive or original chat attachment; do not regenerate if the originals can be recovered.
+2. Recompute SHA-256 and compare to the manifest; inspect duration/codec, listen end-to-end, and compare the spoken words to the script.
+3. Map each approved asset to its script IDs and edit timeline; generate subtitle timing only from the actual audio.
+4. Keep the original MP3s unchanged in the user's durable binary store. Store only manifests/checksums/rights/placement records in GitHub; add stable Notion attachment references only after a successful binary upload and readback.
+5. Generate remaining narration only after cue text, voice settings, and human review are confirmed. Never infer that a sample or `combined.wav` completes the full episode.
