@@ -109,3 +109,30 @@ The earlier addendum above that described the two Elliot MP3 manifests as “app
 2. Inspect its 7 entries, determine whether it is the same package the user heard, and record exact filenames, sizes, SHA-256, WAV metadata, SRT/script/manifest/credit contents, and the voice ID stated by its manifest.
 3. Cross-check the package against the EP01 English cue sheet and Voice Bible v0.2. The package may be a Studio test or another project's voice; do not assume TLM mapping.
 4. Only after exact cue/voice identity and rights are verified should approved stems be added to the film edit. Preserve original ZIP and extracted files unchanged; store a versioned index and a second independent backup.
+
+
+## 2026-12-16 correction — prior-chat narration ZIP inspection evidence
+
+A deeper prior-conversation search recovered specific inspection results that were missing from the previous summary. This corrects the earlier wording that implied pack 5/6 had never been inspected.
+
+### pack 5 — historical inspection
+- Prior conversation inspection: 2026-12-15 10:32 JST.
+- ZIP contained 7 files; 36 SRT cues; combined WAV 137.84 seconds, PCM 16-bit mono 24 kHz.
+- ZIP/CRC, manifest, subtitle end-time, and cue/audio duration checks were reported PASS; three intentional 180 ms gaps and no overlaps were recorded.
+- This is historical inspection evidence, not a currently retrievable ZIP binary.
+
+### pack 6 — historical inspection and iPhone playback
+- Prior conversation inspection: 2026-12-15 23:18 JST.
+- Exact ZIP filename: `ナレーション作品_narration_pack 6.zip`; size 6,627,929 bytes.
+- Seven entries were reported: `combined.wav`, `CREDIT`, `manifest.json`, `README`, `review_report`, `script`, and SRT subtitles.
+- `combined.wav`: 137.84 seconds, PCM 16-bit mono 24 kHz. SRT: 36 entries, ending at 137.840 seconds. ZIP/CRC, manifest duration, full read, zero clipping, and 579 normalized script/subtitle characters matching were reported PASS.
+- On 2026-12-15 23:25 JST, the user reported that the saved audio played audibly on production iPhone Safari (“きこえました”). This confirms playback, not final casting approval or picture-edit approval.
+- The exact voice ID, source text hash, audio SHA-256, full manifest values, credit wording, and EP01 cue mapping are not present in the recovered conversation summary. Do not infer `jf_alpha`: that ID belongs to a separate 18.875-second Japanese test (pack 3), not proven to be pack 6.
+- Treat pack 6 as a historically inspected and audibly playable Studio export, but keep THE LAST MERIDIAN production-use status HOLD until the original bytes and exact voice/script/rights mapping are recovered and checked.
+
+### Current binary retrieval attempts — 2026-12-16 JST
+- Current conversation Files listing contains only text recovery/index artifacts; no narration ZIP or media binary.
+- Personal Library ZIP listing under `/THE LAST MERIDIAN/` shows two `TLM_Working_Production_Package_v1.5*.zip` entries with size 0 bytes. The `MASTER_RECOVERY` folder is empty. Searches for pack 5, pack 6, `combined.wav`, and the 2026-12-11 recovery snapshot returned no matching binary.
+- TLM GitHub branch `feat/ep01-production-foundation`, HEAD `75386750807a09e7019d8e6bded6c8bfd588494a`, tree has 257 entries and no MP4/MOV/WAV/MP3/M4A/PNG/JPG/ZIP media binaries. JP Narrator Studio repository has 16 tree entries and no exported audio/ZIP binaries or Releases. Its IndexedDB is device-local, not a cloud backup.
+- Notion's film design document records EP01's best-known historical edit as `the_last_meridian_ep01_quality_edit_v2_audiolevel.mp4` (~18:02) but states its bytes were not recovered. It records EP02 v0.6 as a 67.708333-second silent structural animatic (14,870,856 bytes; SHA-256 `ef18ccf3d19fd495761882d92cae16c7aa48819d9634373e93604af5b6bb3c62`) and the historical recovery snapshot as 27,307,921 bytes (SHA-256 `cea5e64a4c2499a82008c7d290f4e991fd97c5f0e46278537f42bc4a29cb7eee`). The snapshot was not attached to Notion or stored as a GitHub binary in that record.
+- Result: prior inspection metadata has been recovered, but the original pack 5/6 bytes and EP01–EP03 media masters cannot currently be fetched from the available Notion, Files/Library, or GitHub surfaces. Do not recreate or overwrite historical masters from filenames or metadata.
