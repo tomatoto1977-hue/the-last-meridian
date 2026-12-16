@@ -76,3 +76,11 @@ Face-visible Recorded Aria coverage, exact mark geometry, and any character-iden
 
 ## 9. Safety
 No merge, deploy, GitHub Actions, paid service, credential use, public release, auto-post, or destructive operation was performed. All prior script, asset and QA revisions remain preserved.
+
+## 10. Candidate package handoff
+- A ZIP handoff package was assembled in the active session: `TLM_EP01_SQ01_visual_candidates_r01_2026-12-16.zip`.
+- Contents: the original PNG bytes for SH001 r01 and SH002 r01, README, and manifest.csv.
+- ZIP size: 4,084,905 bytes.
+- ZIP SHA-256: `af8047fed386aa494a4ae76594b2bbd1d4f9e2cf80d4827431452eb6424a26e2`.
+- Integrity: both source PNGs were rechecked against the recorded byte sizes and SHA-256 before packaging.
+- This ZIP is a session handoff artifact, not a remote GitHub/Notion archive. For durable iPhone access, the creator must save it to Files/iCloud Drive; no automatic iCloud write or Obsidian sync was performed.
