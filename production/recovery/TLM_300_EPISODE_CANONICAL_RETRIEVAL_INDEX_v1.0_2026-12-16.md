@@ -88,3 +88,14 @@ No merge, deploy, GitHub Actions, paid service, credential use, public release, 
 - Both candidates are not creator-approved and not in master. The wide concourse and close-up clock-wall environments currently differ; continuity is HOLD.
 - 74-shot gap matrix audit: 74 rows, 74 unique IDs; P0=17, P1=43, P2=14. All 74 are still unverified for actual binary, rights/provenance, and creator approval.
 - This index remains a versioned retrieval map; its historical verified HEAD is the snapshot recorded in Section 1. Subsequent commits add the review and candidate records without changing the ten 30-episode boards.
+
+## 10. EP01 production checkpoint r02 — 2026-12-16
+- [EP01 Production Checkpoint r02](EP01_PRODUCTION_CHECKPOINT_r02_2026-12-16.md) — current development state, corrected cue/subtitle lineage, asset and graphics archive hashes, hard blockers, next execution order.
+- [EP01 narration/dialogue cue sheet r03 for screenplay v0.4.1](../audio/EP01_NARRATION_DIALOGUE_CUE_SHEET_r03_v0.4.1.md) — 30 narration cues / 11 dialogue cues; NOT CAST, no recording approval.
+- [EP01 Japanese subtitle text v0.4.1](../subtitles/EP01_JAPANESE_SUBTITLE_TEXT_v0.4.1_SERIES_ALIGNED.md) — text aligned to screenplay v0.4.1; NOT TIMED / NOT APPROVED.
+- [EP01-SQ07-SH001 r01 damaged monitor candidate record](../assets/EP01-SQ07-SH001_r01_asset_record.md) — candidate only; no exact mark geometry.
+- [12 controlled editable SVG overlays](../graphics/EP01/README_v0.1.md) — GFX-001–011 and GFX-013; GFX-012 intentionally omitted.
+- User archive: TLM_EP01_visual_candidates_r01_2026-12-16.zip, 5,744,360 bytes, SHA-256 a901e6f4908114587b2f4e69de0a4033fbd606442392d3cdeb6737f5f701aa31.
+- User archive: TLM_EP01_controlled_graphics_SVG_v0.1_2026-12-16.zip, 6,764 bytes, SHA-256 aba5f89492092ace561221dbd14cc7790f82dafba142cf59c7ee06e1d0bead55.
+- All candidate images and graphics remain NOT CREATOR-APPROVED / NOT IN MASTER. User-controlled iCloud/Files backup is still required; GitHub stores text/vector sources, not PNG/ZIP binaries.
+- Previous r02 narration cue sheet and v0.3 subtitle text are historical; use r03/v0.4.1 files for current screenplay. Do not use the stale v0.3.0 train/Nova cue sheet.
