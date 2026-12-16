@@ -79,3 +79,33 @@ The recovery indexes and runbook were successfully read from Notion. The current
 3. Map each approved asset to its script IDs and edit timeline; generate subtitle timing only from the actual audio.
 4. Keep the original MP3s unchanged in the user's durable binary store. Store only manifests/checksums/rights/placement records in GitHub; add stable Notion attachment references only after a successful binary upload and readback.
 5. Generate remaining narration only after cue text, voice settings, and human review are confirmed. Never infer that a sample or `combined.wav` completes the full episode.
+
+
+## 2026-12-16 correction — Elliot HD withdrawn; use the later Voice Bible
+
+The earlier addendum above that described the two Elliot MP3 manifests as “approved historical narration assets” must NOT be read as current casting approval. It records an earlier 2026-12-05 state only. The later creator instruction on 2026-12-15 explicitly withdrew Elliot HD and says to restart casting from zero. **Elliot HD is excluded from current production and must not be reintroduced.** The earlier approval does not survive the later withdrawal for current use.
+
+### Correct current casting authority (recovered from GitHub)
+- [Voice Bible & Casting Matrix v0.2](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio/TLM_VOICE_BIBLE_CASTING_MATRIX_v0.2.md) — current voice direction and exploratory voice pool; status CASTING DESIGN / NOT CAST-LOCKED. Explicitly withdraws Elliot HD.
+- [EP01 Casting Audition Source Card r01](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio/EP01_CASTING_AUDITION_SOURCE_CARD_r01.md) — four exact exploratory lines from screenplay v0.2.0; not production approved; says the Elliot script is historical only.
+- [EP01 JP Narrator Studio Pilot Acceptance r01](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio/EP01_JP_NARRATOR_STUDIO_PILOT_ACCEPTANCE_r01.md) — explicit rule: Elliot withdrawn, no voice ID selected, rights and iPhone audition gates still apply.
+- [EP01 narration/dialogue cue sheet r01](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio/EP01_NARRATION_DIALOGUE_CUE_SHEET_r01.md) — 30 narration cues and 11 dialogue cues from development draft v0.2.0; no voice selected, no audio generated.
+- [JP Narrator Studio v1.3.16](https://github.com/tomatoto1977-hue/jp-narrator-studio-safari) is a separate tool repository. Its main README lists English Kokoro technical options (af_sarah, af_nova, bf_emma, af_heart, bf_alice, am_michael, bm_daniel etc.). Those are technical audition IDs, not a final casting choice.
+
+### Historical chat chronology and ambiguity
+- 2026-12-15 00:03 JST context records a separate short Japanese Kokoro test using `jf_alpha`, two clips, total 18.875 sec, exported as `ナレーション作品_narration_pack 3.zip`. This is not evidence of the final English narrator for THE LAST MERIDIAN.
+- 2026-12-15 14:41 JST creator direction: exclude Elliot completely; develop a voice from zero to fit the theme/characters. 14:46 JST Voice Bible v0.1 and later v0.2 recorded role directions and exploratory voice IDs; no final cast was locked in those records.
+- A later same-day report says the Studio's main audio played on iPhone (“きこえました”) and ZIP output was checked. The recovered conversation summary does not preserve the exact voice ID, exact narration passage, attachment identifier, or audio hash for that playback. Do not infer it was a final TLM cast or map it to the 00:03 `jf_alpha` test.
+- User-context history references `ナレーション作品_narration_pack 5.zip` and `ナレーション作品_narration_pack 6.zip` as attachments in prior conversations, but the actual ZIP bytes and their seven member filenames are not retrievable through the current Files/Library surfaces or the inspected GitHub repositories in this turn. Their contents, exact voice ID, WAV hashes and cue mapping remain UNVERIFIED. Do not regenerate or substitute for them.
+
+### Corrections applied to repository guidance
+- `production/narration/README.md` now identifies Voice Bible v0.2 as active authority and Elliot as withdrawn.
+- `production/audio-manifests/README.md` now explains that old Elliot manifests are historical only and that later withdrawal supersedes the earlier approval.
+- The old Elliot recording script is explicitly labelled HISTORICAL / WITHDRAWN without deleting its historical contents.
+- The two Elliot JSON manifests retain their original historical `review_status` and checksums but now carry `current_casting_status=WITHDRAWN_BY_CREATOR_2026-12-15` and a supersession note.
+
+### Recovery priority for the actual accepted narration package
+1. Retrieve the exact `ナレーション作品_narration_pack 6.zip` (or latest user-confirmed package) from the original 2026-12-15 conversation attachment, not from an inferred filename or old sandbox path.
+2. Inspect its 7 entries, determine whether it is the same package the user heard, and record exact filenames, sizes, SHA-256, WAV metadata, SRT/script/manifest/credit contents, and the voice ID stated by its manifest.
+3. Cross-check the package against the EP01 English cue sheet and Voice Bible v0.2. The package may be a Studio test or another project's voice; do not assume TLM mapping.
+4. Only after exact cue/voice identity and rights are verified should approved stems be added to the film edit. Preserve original ZIP and extracted files unchanged; store a versioned index and a second independent backup.
