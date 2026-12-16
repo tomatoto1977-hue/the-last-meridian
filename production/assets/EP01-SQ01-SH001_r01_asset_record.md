@@ -40,7 +40,7 @@ Before acceptance:
 
 ## Source of truth
 
-- Screenplay: docs/EPISODES/EP01_SCREENPLAY_v0.4.0_SERIES_ALIGNED.md
+- Screenplay: docs/EPISODES/EP01_SCREENPLAY_v0.4.1_SERIES_ALIGNED_VOICE_HOLD.md
 - Prompt ledger: production/EP01/EP01_74SHOT_VISUAL_GENERATION_PROMPTS_v0.4_SYMBOL_HOLD.csv
 - Gap matrix: production/EP01/EP01_74SHOT_REQUIRED_VISUAL_ASSET_GAP_MATRIX_v0.2_CANONICAL.csv
 - Branch: feat/ep01-production-foundation
