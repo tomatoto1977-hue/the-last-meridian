@@ -1,3 +1,5 @@
+> **HISTORICAL / WITHDRAWN — DO NOT USE FOR CURRENT PRODUCTION.** Elliot HD was withdrawn by creator direction on 2026-12-15. This script and its voice-specific performance instructions are retained only as historical provenance. The active casting authority is `production/audio/TLM_VOICE_BIBLE_CASTING_MATRIX_v0.2.md`; no replacement voice is locked. Do not generate, record, or edit this script into THE LAST MERIDIAN.
+
 # EP01 — Elliot HD Narration Recording Script
 Version: 0.2.1 | Status: text draft only — no audio generated
 Voice candidate: Speechma Elliot HD, US English (user-selected)
