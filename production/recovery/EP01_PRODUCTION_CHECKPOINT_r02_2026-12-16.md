@@ -57,3 +57,9 @@ No merge, deploy, GitHub Actions, paid service, credential use, public release, 
 - CSV parser audit: canonical gap matrix 74 rows / 74 unique shot IDs; prompt ledger 74 rows / 74 unique shot IDs; all 74 matched by shot ID.
 - Map consolidates existing screenplay coverage, time windows, asset family, must-show / must-not-show constraints, framing/camera, reference dependency, recovery state, priority and acceptance gate.
 - It is a director-facing working aid, not a new canon source or production approval. Source matrix/prompt lineage predates screenplay v0.4.1 and must be reconciled at production lock.
+
+## 9. Combined user archive and rejected generated collages
+- Combined archive: TLM_EP01_production_assets_bundle_r02_2026-12-16.zip; 5,752,350 bytes; SHA-256 155677286e0afdcdddc74437e9447c8b80002b5e5011e61aea08f0c09aed6561.
+- ZIP test PASS; contains exactly 3 PNG still candidates and 12 SVG overlays, with inner manifests and README.
+- Four unrelated storyboard/completion collage images generated during this session were rejected and excluded. They contain unapproved faces/locations/marks, incorrect sequence counts or fabricated “complete/ready” status. None is an EP01 asset.
+- The combined ZIP is a downloadable conversation artifact; the user's iCloud Drive/Files retention remains unconfirmed.
