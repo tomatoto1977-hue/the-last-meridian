@@ -108,3 +108,8 @@ No merge, deploy, GitHub Actions, paid service, credential use, public release, 
 - [EP01 production checkpoint r02](EP01_PRODUCTION_CHECKPOINT_r02_2026-12-16.md) is the concise handoff for the latest production work.
 - [EP01 controlled SVG graphics README](../graphics/EP01/README_v0.1.md) indexes 12 transparent editable overlays.
 - The 3-still ZIP and 12-SVG ZIP are user-facing artifacts, not repository binary assets. Preserve them in iCloud Drive/Files. Candidate status remains NOT CREATOR-APPROVED / NOT IN MASTER.
+
+## 12. EP01 director coverage map
+- [74-shot Director Coverage & Conform Map v0.1](../EP01/EP01_74SHOT_DIRECTOR_COVERAGE_MAP_v0.1.md) consolidates all 74 unique shot IDs from the canonical gap matrix and matches all 74 prompt rows, including time windows, visual coverage, framing/camera guidance, reference dependencies, priorities and acceptance gates.
+- This is a working map based on the existing matrix/prompt lineage; it does not replace the screenplay or constitute approval. All shots remain subject to actual asset, rights, continuity, SHA and creator-review gates.
+- The current screenplay source blob referenced by the cue sheet, subtitle file and director map is 91fd27bb9af3778f3cb4b98341775e387f10ff07.
