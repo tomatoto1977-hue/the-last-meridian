@@ -419,8 +419,10 @@ END.
 - The final runtime must be measured from the assembled cut. The 17-minute target is a planning estimate, not a verified duration.
 
 
-## v0.4.0 change note
+## v0.4.1 change note
 - Continuity-only alignment to `MASTER_SERIES_ARCHITECTURE_10_CHAPTERS_300_EPISODES_v0.2.md`.
+- Voice status explicitly reset to NOT CAST / NO VOICE CANDIDATE APPROVED; Speechma Elliot HD withdrawn.
+- NAR-016 clarified to state that the evidence does not explain how the woman entered the missing minute; Japanese subtitle text is aligned in v0.4.1.
 - No scene, dialogue, shot ID, character appearance, clue interpretation, or ending beat was changed in this revision.
 - EP01 intentionally preserves ambiguity; it does not reveal the EP150 human-origin answer.
 - Previous screenplay versions remain unchanged. This file is still a draft, not a finished episode or production lock.
