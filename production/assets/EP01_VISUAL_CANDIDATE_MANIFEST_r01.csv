@@ -16,3 +16,4 @@ shot_or_graphic_id,revision_or_sequence,format,dimensions_or_type,bytes_or_blob_
 "GFX-013","SQ12-SH006","SVG","1920x1080 transparent","1877b917ef694a32ce1463e7ff57715c3493834c","Git blob SHA","production/graphics/EP01/GFX-013_SQ12-SH006.svg","editable text overlay; not timed/approved/in master"
 "BUNDLE-VISUALS","r01","ZIP","","5744360","a901e6f4908114587b2f4e69de0a4033fbd606442392d3cdeb6737f5f701aa31","TLM_EP01_visual_candidates_r01_2026-12-16.zip","verified ZIP; user must retain in iCloud Drive"
 "BUNDLE-GRAPHICS","v0.1","ZIP","","6764","aba5f89492092ace561221dbd14cc7790f82dafba142cf59c7ee06e1d0bead55","TLM_EP01_controlled_graphics_SVG_v0.1_2026-12-16.zip","verified ZIP; source SVGs also in GitHub"
+"BUNDLE-COMBINED","r02","ZIP","","5752350","155677286e0afdcdddc74437e9447c8b80002b5e5011e61aea08f0c09aed6561","TLM_EP01_production_assets_bundle_r02_2026-12-16.zip","verified ZIP test PASS; exactly 3 PNG and 12 SVG; user iCloud retention not confirmed"
