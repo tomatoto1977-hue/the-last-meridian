@@ -101,7 +101,7 @@ No merge, deploy, GitHub Actions, paid service, credential use, public release, 
 - Previous r02 narration cue sheet and v0.3 subtitle text are historical; use r03/v0.4.1 files for current screenplay. Do not use the stale v0.3.0 train/Nova cue sheet.
 
 ## 11. Latest verified production state — 2026-12-16 22:xx JST
-- Latest verified branch HEAD at this checkpoint: d72c85ab955e89690bd74c7b8f1c90bc81d8f74d.
+- Branch HEAD was d72c85ab955e89690bd74c7b8f1c90bc81d8f74d immediately before this index update; the subsequent commit is visible in GitHub history. For current HEAD, use the live branch reference rather than treating this historical snapshot as current.
 - Current screenplay v0.4.1 was read back after correction; change-note header now also says v0.4.1.
 - Current cue sheet r03 (30 narration + 11 dialogue cues) and Japanese subtitle text v0.4.1 were created and read back. They are text-only and not timed/approved. Do not use stale cue sheet r02 for current production because it references v0.3.0 train/Nova content.
 - [EP01 visual candidate manifest r01](../assets/EP01_VISUAL_CANDIDATE_MANIFEST_r01.csv) records three still candidate hashes, 12 SVG Git blob SHAs, and both archive hashes.
