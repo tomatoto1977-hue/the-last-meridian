@@ -1,5 +1,5 @@
 # EP01 — THE MISSING MINUTE
-## Screenplay v0.4.0 — aligned to the 10-chapter / 300-episode architecture v0.2
+## Screenplay v0.4.1 — aligned to the 10-chapter / 300-episode architecture v0.2
 Status: REVISED DEVELOPMENT MASTER / ARCHITECTURE-ALIGNED / NOT PRODUCTION-LOCKED
 Target: 17:00 (15–18 minute acceptance range)
 Language: English; Japanese subtitle translation maintained separately
