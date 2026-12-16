@@ -51,3 +51,9 @@ Three PNG still candidates were decoded and SHA-256 checked; all are 1672×941:
 
 ## 7. Safety and publication
 No merge, deploy, GitHub Actions, paid service, credential use, public release, auto-post, or destructive operation. All new assets remain candidate-only. Creator approval is mandatory before final master acceptance and publication.
+
+## 8. 74-shot director coverage map
+- Added production/EP01/EP01_74SHOT_DIRECTOR_COVERAGE_MAP_v0.1.md.
+- CSV parser audit: canonical gap matrix 74 rows / 74 unique shot IDs; prompt ledger 74 rows / 74 unique shot IDs; all 74 matched by shot ID.
+- Map consolidates existing screenplay coverage, time windows, asset family, must-show / must-not-show constraints, framing/camera, reference dependency, recovery state, priority and acceptance gate.
+- It is a director-facing working aid, not a new canon source or production approval. Source matrix/prompt lineage predates screenplay v0.4.1 and must be reconciled at production lock.
