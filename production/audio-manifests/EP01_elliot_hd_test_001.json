@@ -1,21 +1,111 @@
-{
-  "asset_id": "tlm-ep01-elliot-hd-test-001",
-  "project_id": "THE_LAST_MERIDIAN",
-  "speaker_id": "NARRATOR_ELLIOT_HD",
-  "provider": "Speechma",
-  "voice_variant": "Elliot HD",
-  "language": "en-US",
-  "script_id": "EP01_NAR001-004_TEST",
-  "script_text_sha256": "5f972b600c232c78c18bf164bec5db54c19bf21755841a03456c75f16f330cac",
-  "audio_file": "speechma_audio_Elliot HD_at_8_34_21 AM_on_December_5th_2026.mp3",
-  "mime_type": "audio/mpeg",
-  "file_size_bytes": 84096,
-  "duration_ms": 14016,
-  "audio_sha256": "fe3f49694894cdea94d69b96fc0f174d19c8de1c14adaab2222a85f0e3f7c14e",
-  "rights_source_url": "https://speechma.com/terms",
-  "rights_checked_at": "2026-12-05",
-  "review_status": "APPROVED",
-  "revision": 2,
-  "created_at": "2026-12-05T08:35:00+09:00",
-  "notes": "User explicitly approved the Elliot HD voice quality for EP01 on 2026-12-05. Speechma's official free web-tool terms and Elliot HD voice page state that generated outputs may be used commercially, including monetized video, subject to the terms and third-party rights. Speechma attribution is not required. This approval covers use of this generated audio in the project; it does not grant rights to redistribute the MP3 file itself publicly or guarantee exclusivity/copyright protection. Original audio remains outside this public repository."
-}
+# THE LAST MERIDIAN — Master Recovery & Read-back Protocol
+Date: 2026-12-16 JST
+Status: RECOVERY INDEXED / MEDIA BINARIES PARTIALLY UNAVAILABLE
+
+## Purpose
+This file is the durable GitHub entry point for locating production originals, historical revisions, recovery records, and the exact limits of what can currently be re-opened. It is an index, not a media archive. Never treat a filename, old sandbox path, checksum copied from history, or QA report as proof that the binary is presently available.
+
+## Canonical destinations
+- GitHub repository: https://github.com/tomatoto1977-hue/the-last-meridian
+- Production branch: `feat/ep01-production-foundation`
+- Notion project history: https://app.notion.com/p/42c7868c8f6f810dbdc5e6419643b622
+- Notion production log: https://app.notion.com/p/42b7868c8f6f819eb884eef46236b6f8
+- EP02 production packet and continuity lock: https://app.notion.com/p/4337868c8f6f81c28424e7b1e2c9df04
+- Master recovery index attachment (2026-12-11): https://app.notion.com/p/4337868c8f6f81c28424e7b1e2c9df04
+- Master recovery v0.2.2 attachment, assembly runbook v0.3, and EP02 media recovery v0.4 are attached to the EP02 production packet above.
+
+## Historical source records — preserve revisions
+### EP01
+- Best-known historical quality edit: `the_last_meridian_ep01_quality_edit_v2_audiolevel.mp4`, approx. 18:02. Historical record says v1 picture was retained and audio level was adjusted. Current binary, SHA-256, ffprobe, full decode, loudness, visual and audio review are NOT RECOVERED / NOT RUN.
+- EP01 picture-only v0.2 and v0.3, labelled insert review reels v0.1/v0.2, and older revisions are separate historical artifacts. Do not overwrite or collapse them.
+- Important later correction in the production log: EP01 v0.7 storyboard animatic QA is recorded with reported MP4 SHA-256 `1d59d64e28969d53d4e451b99ab6fe01cdab3d52a2c615257b67e99ec9f59bca`; the binary was not in the imported QA package and was not independently decoded in that session. All 74 shots remained DRAFT / creator review required. Reconcile v0.7 against the later EP01 v2 audio-level historical quality edit; do not assume either is present or final without binary retrieval.
+- EP01 coverage tracker and recovery matrix are text records only; a panel marker does not prove the still file exists, is approved, or has rights clearance.
+
+### EP02
+- Historical v0.6 structural animatic: 67.708333 sec, 1920x1080, 24fps, silent, SHA-256 `ef18ccf3d19fd495761882d92cae16c7aa48819d9634373e93604af5b6bb3c62`. Historical ffprobe/full-decode PASS; current binary not present in the inspected runtime.
+- Historical v0.5 recovery ZIP: 30,178,328 bytes, 15 entries, 13 MP4s, SHA-256 `b8ab99f55e5c035e0a6dcbd33fef44285545ee0602c95caf0b7e4cb72dd42d1d`. Prior QA records indicate master + 10 previews + two derived excerpts. Current ZIP binary is not present in Notion/GitHub/Library/runtime checked.
+- SQ03/SQ04 previews in v0.5 are derived excerpts from v0.6, not the missing original standalone source clips.
+- EP02 plan: 61 editorial IDs / 12 sequences / 17:00 target; 62 audio cues. Historical recovery v0.2.2 records all cues NOT_RECORDED / NOT_APPROVED. The 67.7-second animatic is not a 17-minute episode.
+- EP02 continuity lock: sealed records annex / same corridor / stopped-time zone; Aria and Nova only; no train or Elian. Unknown character designs and world rules remain unresolved as stated in the Notion packet.
+
+### EP03
+- Existing screenplay, shotlist, asset records, and opening animatic documentation are planning/previs records. Do not label them a complete episode or assume the associated video/image binaries are present.
+
+## Notion attachments already found and readable
+- `TLM_MASTER_RECOVERY_INDEX_2026-12-11.md` — stable Notion file attachment; text index only, explicitly states master media binaries not recovered.
+- `TLM_MASTER_RECOVERY_INDEX_v0.2.2_2026-12-11.md` — 36-entry recovery package manifest and status.
+- `TLM_EP02_ASSEMBLY_RUNBOOK_v0.3_2026-12-11.md` — iPhone edit procedure and completion gates.
+- `TLM_EP02_MEDIA_RECOVERY_v0.4_2026-12-11.md` — historical partial-recovery report. Its phrase “User-provided archive” is corrected by the production log: the snapshot ZIP was generated by the assistant on 2026-12-10 UTC, not uploaded by the user. The v0.4 report also contains a TODO source SHA and must not be treated as an independent provenance proof.
+All are attached to the EP02 production packet. The stable Notion page/attachment is the durable pointer; do not reuse old sandbox paths.
+
+## Read-back and preservation protocol
+1. Start from this file and the linked Notion production packet/log. Read the current GitHub branch head before editing.
+2. For every recovered media binary, record: exact original filename, source page/chat or storage location, retrieval date (JST), byte size, SHA-256 computed now, media metadata (ffprobe), full decode result, representative-frame/contact-sheet review, audio stream/loudness/listening result, rights/provenance, canon status, creator approval, and storage locations.
+3. Keep every original byte-for-byte. Put fixes/derivatives in a new versioned path; never overwrite the original. Distinguish original, derivative, proxy, storyboard still, still-plate, animatic, and final edit.
+4. Store binary media in a durable file store that can actually return the bytes (user's iCloud Drive/Files and/or another explicitly approved durable binary store). Notion stores the index, source references, checksums and decision history; GitHub stores code and text manifests. A Notion page or GitHub markdown record alone is not a video backup.
+5. After each upload, download/read it back from the durable store and recompute SHA-256. A successful metadata write is not a backup verification.
+6. Maintain at least one second independent copy for irreplaceable masters. Do not claim automatic iCloud/Obsidian sync unless tested on iPhone.
+7. Never publish, merge, deploy, run Actions, spend money, or alter permissions without explicit approval. Human approval remains required before release.
+
+## Current limitation as of 2026-12-16 JST
+The recovery indexes and runbook were successfully read from Notion. The current production GitHub branch previously had text records but no MP4/MOV/WAV/MP3/PNG/JPG/ZIP media binaries in its recursive tree. Current-session Files/runtime also contains only the recovery Markdown attachments, not the historical media archives. This does not prove that the user’s iPhone Files/iCloud Drive or old chat attachments contain no copies; those locations have not been directly inspected in this turn.
+
+## Next recovery priority
+1. Recover the latest creator-approved EP01 reference/master binary and reconcile the EP01 v0.7 QA record with the v2 audio-level history.
+2. Recover EP02 v0.6 and the v0.5 recovery ZIP (or their exact source components) and verify the bytes anew.
+3. Recover/verify the approved JP Narrator Studio audio stems and cue-to-file mapping; do not assume a narration pack mentioned in another chat is already in this repository.
+4. Only then perform continuity review, re-use existing candidates, assemble full episodes, and run iPhone full-playback QA.
+
+
+## 2026-12-16 addendum — EP01 narration source records recovered from Notion/GitHub
+
+### Approved historical narration assets (binary not present here)
+- Test asset `EP01_NAR001-004_TEST`: Speechma / Elliot HD / en-US; file `speechma_audio_Elliot HD_at_8_34_21 AM_on_December_5th_2026.mp3`; historical size 84,096 bytes; duration 14.016 sec; SHA-256 `fe3f49694894cdea94d69b96fc0f174d19c8de1c14adaab2222a85f0e3f7c14e`; rights source checked 2026-12-05; manifest review_status APPROVED. This is a test sample, not a full narration track.
+- Asset `EP01_NAR005-010`: Speechma / Elliot HD / en-US; file `speechma_audio_Elliot HD_at_8_53_34 AM_on_December_5th_2026.mp3`; historical size 130,896 bytes; duration 21.816 sec; SHA-256 `e4a04bdc75ca9a776c828cb935bbf2c24297e1b1c81969236f2e3ae364af6005`; user confirmed the six intended lines with no omissions/wording errors on 2026-12-05; rights source checked 2026-12-05; manifest review_status APPROVED. Approval covers this narration asset only; timeline placement, subtitle sync, mix and final-film QA remain pending.
+- GitHub manifests (text records, independently fetched/read back 2026-12-16):
+  - [EP01 Elliot HD test manifest](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio-manifests/EP01_elliot_hd_test_001.json) — blob SHA `bb2c438180048ee1947216816cab86b61323d417`.
+  - [EP01 Elliot HD NAR005-010 manifest](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio-manifests/EP01_elliot_hd_nar005-010_001.json) — blob SHA `37ff895e4b8024f4b2c307bdebac4b4673ebfd75`.
+- The manifests explicitly say original MP3s remain outside the public repository. Their SHA values are historical source identifiers, not proof that the MP3 bytes are available in the current runtime. Recovered MP3s must be hashed again before reuse.
+
+### JP Narrator Studio — durable integration context
+- Existing Notion source: [JP Narrator Studio v1.0 RC strict audit / completion instructions](https://app.notion.com/p/4247868c8f6f81a79ededf9601d311e9).
+- As of the latest saved project record (2026-12-13): Render Live at `https://jp-narrator-studio-safari.onrender.com`, latest noted deployment commit `730cc50e1fc742afc0d3ad1bb85e59249843a566`; the user reported that the restored `combined.wav` (4.47 MB) played successfully on iPhone Safari. This proves one existing audio file restored/listed/played, not that EP01 Elliot MP3s or all TLM narration cues are imported.
+- Treat Studio source code as its own GitHub repository. TLM retains only its own cue sheets, asset manifests and film edit references. Do not copy Studio code into this repository.
+- For EP02, the recovery index v0.2.2 states 24 narration + 38 dialogue cues (62 total), all NOT_RECORDED / NOT_APPROVED at that checkpoint. The Studio's successful `combined.wav` is not automatically an approved EP02 cue set.
+
+### Next safe reuse path
+1. Recover the two approved Elliot MP3 originals from the user's durable Files/iCloud Drive or original chat attachment; do not regenerate if the originals can be recovered.
+2. Recompute SHA-256 and compare to the manifest; inspect duration/codec, listen end-to-end, and compare the spoken words to the script.
+3. Map each approved asset to its script IDs and edit timeline; generate subtitle timing only from the actual audio.
+4. Keep the original MP3s unchanged in the user's durable binary store. Store only manifests/checksums/rights/placement records in GitHub; add stable Notion attachment references only after a successful binary upload and readback.
+5. Generate remaining narration only after cue text, voice settings, and human review are confirmed. Never infer that a sample or `combined.wav` completes the full episode.
+
+
+## 2026-12-16 correction — Elliot HD withdrawn; use the later Voice Bible
+
+The earlier addendum above that described the two Elliot MP3 manifests as “approved historical narration assets” must NOT be read as current casting approval. It records an earlier 2026-12-05 state only. The later creator instruction on 2026-12-15 explicitly withdrew Elliot HD and says to restart casting from zero. **Elliot HD is excluded from current production and must not be reintroduced.** The earlier approval does not survive the later withdrawal for current use.
+
+### Correct current casting authority (recovered from GitHub)
+- [Voice Bible & Casting Matrix v0.2](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio/TLM_VOICE_BIBLE_CASTING_MATRIX_v0.2.md) — current voice direction and exploratory voice pool; status CASTING DESIGN / NOT CAST-LOCKED. Explicitly withdraws Elliot HD.
+- [EP01 Casting Audition Source Card r01](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio/EP01_CASTING_AUDITION_SOURCE_CARD_r01.md) — four exact exploratory lines from screenplay v0.2.0; not production approved; says the Elliot script is historical only.
+- [EP01 JP Narrator Studio Pilot Acceptance r01](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio/EP01_JP_NARRATOR_STUDIO_PILOT_ACCEPTANCE_r01.md) — explicit rule: Elliot withdrawn, no voice ID selected, rights and iPhone audition gates still apply.
+- [EP01 narration/dialogue cue sheet r01](https://github.com/tomatoto1977-hue/the-last-meridian/blob/feat/ep01-production-foundation/production/audio/EP01_NARRATION_DIALOGUE_CUE_SHEET_r01.md) — 30 narration cues and 11 dialogue cues from development draft v0.2.0; no voice selected, no audio generated.
+- [JP Narrator Studio v1.3.16](https://github.com/tomatoto1977-hue/jp-narrator-studio-safari) is a separate tool repository. Its main README lists English Kokoro technical options (af_sarah, af_nova, bf_emma, af_heart, bf_alice, am_michael, bm_daniel etc.). Those are technical audition IDs, not a final casting choice.
+
+### Historical chat chronology and ambiguity
+- 2026-12-15 00:03 JST context records a separate short Japanese Kokoro test using `jf_alpha`, two clips, total 18.875 sec, exported as `ナレーション作品_narration_pack 3.zip`. This is not evidence of the final English narrator for THE LAST MERIDIAN.
+- 2026-12-15 14:41 JST creator direction: exclude Elliot completely; develop a voice from zero to fit the theme/characters. 14:46 JST Voice Bible v0.1 and later v0.2 recorded role directions and exploratory voice IDs; no final cast was locked in those records.
+- A later same-day report says the Studio's main audio played on iPhone (“きこえました”) and ZIP output was checked. The recovered conversation summary does not preserve the exact voice ID, exact narration passage, attachment identifier, or audio hash for that playback. Do not infer it was a final TLM cast or map it to the 00:03 `jf_alpha` test.
+- User-context history references `ナレーション作品_narration_pack 5.zip` and `ナレーション作品_narration_pack 6.zip` as attachments in prior conversations, but the actual ZIP bytes and their seven member filenames are not retrievable through the current Files/Library surfaces or the inspected GitHub repositories in this turn. Their contents, exact voice ID, WAV hashes and cue mapping remain UNVERIFIED. Do not regenerate or substitute for them.
+
+### Corrections applied to repository guidance
+- `production/narration/README.md` now identifies Voice Bible v0.2 as active authority and Elliot as withdrawn.
+- `production/audio-manifests/README.md` now explains that old Elliot manifests are historical only and that later withdrawal supersedes the earlier approval.
+- The old Elliot recording script is explicitly labelled HISTORICAL / WITHDRAWN without deleting its historical contents.
+- The two Elliot JSON manifests retain their original historical `review_status` and checksums but now carry `current_casting_status=WITHDRAWN_BY_CREATOR_2026-12-15` and a supersession note.
+
+### Recovery priority for the actual accepted narration package
+1. Retrieve the exact `ナレーション作品_narration_pack 6.zip` (or latest user-confirmed package) from the original 2026-12-15 conversation attachment, not from an inferred filename or old sandbox path.
+2. Inspect its 7 entries, determine whether it is the same package the user heard, and record exact filenames, sizes, SHA-256, WAV metadata, SRT/script/manifest/credit contents, and the voice ID stated by its manifest.
+3. Cross-check the package against the EP01 English cue sheet and Voice Bible v0.2. The package may be a Studio test or another project's voice; do not assume TLM mapping.
+4. Only after exact cue/voice identity and rights are verified should approved stems be added to the film edit. Preserve original ZIP and extracted files unchanged; store a versioned index and a second independent backup.
