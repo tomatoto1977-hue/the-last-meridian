@@ -1,7 +1,7 @@
 # EP01 — 74-Shot Director Coverage & Conform Map v0.1
 Date: 2026-12-16 JST
 Status: WORKING DIRECTOR'S MAP / NOT CREATOR-APPROVED / NOT PRODUCTION-LOCKED
-Current screenplay: docs/EPISODES/EP01_SCREENPLAY_v0.4.1_SERIES_ALIGNED_VOICE_HOLD.md (blob cf7ebce7f947a900e77a09ac7f1d5de127b6d417; v0.4.1 change-note correction recorded separately).
+Current screenplay: docs/EPISODES/EP01_SCREENPLAY_v0.4.1_SERIES_ALIGNED_VOICE_HOLD.md (blob 91fd27bb9af3778f3cb4b98341775e387f10ff07; v0.4.1 change-note correction recorded separately).
 Inputs: canonical gap matrix v0.2 and visual prompt ledger v0.4, both retained unchanged.
 
 ## Purpose and authority
