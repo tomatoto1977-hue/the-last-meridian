@@ -119,3 +119,10 @@ No merge, deploy, GitHub Actions, paid service, credential use, public release, 
 - Size 5,752,350 bytes; SHA-256 155677286e0afdcdddc74437e9447c8b80002b5e5011e61aea08f0c09aed6561; ZIP CRC test PASS; contains exactly 3 PNG still candidates and 12 SVG overlays.
 - Four unrelated storyboard/completion collages generated during the session were rejected and excluded; they are not production assets and must not be reused.
 - User iCloud Drive/Files retention is not confirmed. The archive must be saved by the user to a durable location and re-hash checked after copy.
+
+## 10. 2026-12-16 EP01 checkpoint r03
+- [EP01_PRODUCTION_CHECKPOINT_r03_2026-12-16.md](EP01_PRODUCTION_CHECKPOINT_r03_2026-12-16.md) records the latest verified production state and blockers.
+- [EP01_UNASSIGNED_CORRUPTED_MONITOR_r01_asset_record.md](../assets/EP01_UNASSIGNED_CORRUPTED_MONITOR_r01_asset_record.md) records one additional 1672×941 PNG still candidate. It is deliberately UNASSIGNED; it does not establish a specific screenplay beat or symbol.
+- User archive: TLM_EP01_visual_candidates_r03_2026-12-16.zip; 7,446,431 bytes; SHA-256 2aed67607b0ecb4569e75ccc9aff2d2948080cc0b8fbddf3d515bdc3248c5acb. Contains four PNG candidates, none creator-approved or in master. iCloud Drive/Files save is not confirmed.
+- Current hard blockers remain: approved Aria reference, approved damaged-symbol reference, matched concourse continuity, 74-shot binary/provenance/rights/creator review, approved narration/audio/music/SFX, timed subtitles, actual 17-minute MP4, and full iPhone playback QA.
+- The 300 episode boards remain 10×30 and recoverable; they are episode development cards, not 300 finished dialogue scripts.
