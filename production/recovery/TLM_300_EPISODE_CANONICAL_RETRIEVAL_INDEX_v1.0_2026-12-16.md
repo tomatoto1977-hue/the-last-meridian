@@ -80,3 +80,11 @@ Verification: all 10 files returned successfully; each contains 30 episode headi
 
 ## 8. Safety boundary
 No merge, deploy, GitHub Actions, paid service, credential use, public release, auto-post, or destructive file operation was performed for this index.
+
+## 9. 2026-12-16 EP01 review and first new still candidates
+- EP01 screenplay/direction review: [EP01_SCREENPLAY_AND_DIRECTION_REVIEW_v0.1_2026-12-16.md](EP01_SCREENPLAY_AND_DIRECTION_REVIEW_v0.1_2026-12-16.md).
+- EP01-SQ01-SH001 r01 asset record: [EP01-SQ01-SH001_r01_asset_record.md](../assets/EP01-SQ01-SH001_r01_asset_record.md); metadata only, original PNG not stored in GitHub.
+- EP01-SQ01-SH002 r01 asset record: [EP01-SQ01-SH002_r01_asset_record.md](../assets/EP01-SQ01-SH002_r01_asset_record.md); metadata only, original PNG not stored in GitHub.
+- Both candidates are not creator-approved and not in master. The wide concourse and close-up clock-wall environments currently differ; continuity is HOLD.
+- 74-shot gap matrix audit: 74 rows, 74 unique IDs; P0=17, P1=43, P2=14. All 74 are still unverified for actual binary, rights/provenance, and creator approval.
+- This index remains a versioned retrieval map; its historical verified HEAD is the snapshot recorded in Section 1. Subsequent commits add the review and candidate records without changing the ten 30-episode boards.
