@@ -113,3 +113,9 @@ No merge, deploy, GitHub Actions, paid service, credential use, public release, 
 - [74-shot Director Coverage & Conform Map v0.1](../EP01/EP01_74SHOT_DIRECTOR_COVERAGE_MAP_v0.1.md) consolidates all 74 unique shot IDs from the canonical gap matrix and matches all 74 prompt rows, including time windows, visual coverage, framing/camera guidance, reference dependencies, priorities and acceptance gates.
 - This is a working map based on the existing matrix/prompt lineage; it does not replace the screenplay or constitute approval. All shots remain subject to actual asset, rights, continuity, SHA and creator-review gates.
 - The current screenplay source blob referenced by the cue sheet, subtitle file and director map is 91fd27bb9af3778f3cb4b98341775e387f10ff07.
+
+## 13. Combined EP01 production asset bundle
+- [EP01 production assets bundle r02](TLM_EP01_production_assets_bundle_r02_2026-12-16.zip) is provided as a conversation download artifact, not committed as a binary to GitHub.
+- Size 5,752,350 bytes; SHA-256 155677286e0afdcdddc74437e9447c8b80002b5e5011e61aea08f0c09aed6561; ZIP CRC test PASS; contains exactly 3 PNG still candidates and 12 SVG overlays.
+- Four unrelated storyboard/completion collages generated during the session were rejected and excluded; they are not production assets and must not be reused.
+- User iCloud Drive/Files retention is not confirmed. The archive must be saved by the user to a durable location and re-hash checked after copy.
