@@ -143,3 +143,9 @@ No merge, deploy, GitHub Actions, paid service, credential use, public release, 
 - New candidate PNG SHA-256: `0ee3600428086fca99a6f9cd490faee2f9d671299f65e6a5cd04b19286a11f1a`.
 - Review MP4 SHA-256: `61e8c06828960330db5ad4b6c813669b71a23c3fd6d2a6ccd1bcc07df465fe77`.
 - Current voice remains NOT CAST; subtitle remains NOT TIMED; 74 individual shots are not all recovered/approved; historical 18:02 v2 binary remains absent in this runtime. EP01 master is NOT COMPLETE.
+
+
+## 16. 2026-12-17 FFmpeg helper smoke test
+- [EP01 production checkpoint r06](EP01_PRODUCTION_CHECKPOINT_r06_2026-12-17.md) records a one-shot helper smoke test: 2.000s H.264, 1920×1080/24fps, full decode PASS. Review-only unapproved input was explicitly enabled.
+- Output SHA-256: `1686e8aed16ec2453cdcec9195f252a0f9c2ebc0f7c1f3ec5ddb527d18f81b80`.
+- This is a helper smoke test, not multi-shot continuity or a full episode master.
