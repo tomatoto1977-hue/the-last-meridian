@@ -133,3 +133,13 @@ No merge, deploy, GitHub Actions, paid service, credential use, public release, 
 - Output MP4: 6,215,988 bytes; SHA-256 9b521108c9adbdc4afc42f0328557830757949c52b6c8a3edf907623a574f5bb.
 - FFprobe stream inspection PASS; full decode PASS.
 - This proves the local render pipeline works. It is NOT a screenplay-conformed animatic, NOT a 17-minute master, and NOT creator-approved. Source stills remain unapproved candidates and SQ01 SH001/SH002 remain continuity-mismatched.
+
+## 15. 2026-12-17 archive-station candidate and FFmpeg handoff
+- [EP01 production checkpoint r05](EP01_PRODUCTION_CHECKPOINT_r05_2026-12-17.md) — current blockers and next steps.
+- [Archive-station candidate record](../assets/EP01_ARCHIVE_STATION_UNASSIGNED_r01_asset_record.md) — one new anonymous archive-room environment candidate; UNASSIGNED, not creator-approved, not in master.
+- [FFmpeg assembly handoff](EP01_FFMPEG_ASSEMBLY_HANDOFF_r01_2026-12-17.md) — 10-second silent 1080p/24fps review insert; FFprobe and full decode PASS.
+- [Offline FFmpeg assembly helper](../tools/build_ep01_animatic.py) — local-only helper, refuses unapproved assets by default, no synthetic audio or subtitles.
+- User ZIP: `TLM_EP01_FFmpeg_assembly_handoff_r01_2026-12-17.zip`, 3,478,124 bytes, SHA-256 `6da26f864ae53a76f4753e04433eb050d1523996ab0db213f03c15f857b6f6b6`; contains one candidate PNG, its 10-second review MP4, manifest, helper and README. Not a master.
+- New candidate PNG SHA-256: `0ee3600428086fca99a6f9cd490faee2f9d671299f65e6a5cd04b19286a11f1a`.
+- Review MP4 SHA-256: `61e8c06828960330db5ad4b6c813669b71a23c3fd6d2a6ccd1bcc07df465fe77`.
+- Current voice remains NOT CAST; subtitle remains NOT TIMED; 74 individual shots are not all recovered/approved; historical 18:02 v2 binary remains absent in this runtime. EP01 master is NOT COMPLETE.
