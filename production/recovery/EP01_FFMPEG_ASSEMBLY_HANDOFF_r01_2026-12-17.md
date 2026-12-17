@@ -33,3 +33,7 @@ The image has not been approved or assigned to a shot. The candidate is an envir
 
 ## Safety
 No paid services, credentials, merge, deployment, GitHub Actions, public publishing or automatic posting were used.
+
+
+## 74-shot render manifest template
+- [EP01 74-shot render manifest template v0.1](../EP01/EP01_74SHOT_RENDER_MANIFEST_TEMPLATE_v0.1.csv) — 74 unique canonical shot IDs and source time windows carried forward. Image paths intentionally blank; approval set to `no` for all rows until verified assets and creator approval exist.
