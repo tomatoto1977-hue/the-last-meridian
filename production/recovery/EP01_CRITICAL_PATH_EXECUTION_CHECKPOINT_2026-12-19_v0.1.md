@@ -112,3 +112,11 @@ Known conform conflicts to resolve before new generation: SQ01-SH004 replacement
 
 ## 9. Immediate next action
 Start with the 17 P0 shot IDs that can be represented without inventing unapproved character identity; preserve all other 57 rows and historical candidate references. Resolve the three known conform conflicts, then produce a matched SQ01 environment set and a 30–60 second conform test. No EP02/EP03 production expansion until EP01 is accepted.
+
+
+## 10. EP02 / EP03 downstream hold — conflict intentionally unresolved
+
+- EP02 has two incompatible development directions in the preserved records: the 2026-12-16 train-continuation rebuild draft and the sealed-annex/corridor draft / Chapter 1 episode-board reference. The 2026-12-16 creator correction recorded in the 2026-12-17 Notion checkpoint rejects the annex/corridor treatment, while the later 300-episode Chapter 1 board still mentions a sealed-annex reference. Neither direction is promoted here to production lock.
+- EP01 v0.4.1 remains the current active EP01 screenplay and contains no train scene or physical Nova encounter; therefore the train-continuation EP02 draft cannot be treated as a conforming continuation without a later creator-approved EP01/EP02 revision.
+- Keep all EP02 drafts, storyboard/corridor images, and train-based drafts as separate historical candidates. Do not delete them, combine them, generate replacement EP02 images, or begin EP02 picture production until EP01 is accepted and the creator-authority conflict is reconciled.
+- EP03's seven-settlement investigation remains downstream of EP02. The 2026-12-18 beat-map is a development draft only; do not treat it as production authorization or begin EP03 media production before EP02 is accepted.
