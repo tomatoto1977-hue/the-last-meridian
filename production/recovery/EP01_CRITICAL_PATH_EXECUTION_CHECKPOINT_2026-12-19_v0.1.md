@@ -84,3 +84,31 @@ The original four-panel lineup image bytes and a formally approved character she
 ## 7. Next checkpoint
 
 The next valid completion checkpoint must contain at least one real, shot-ID-assigned visual binary with source/provenance, SHA-256, continuity review, and creator review state, plus a verified 30–60 second picture test. Do not report the episode complete before the full acceptance gate above passes.
+
+
+## 8. Detailed visual recovery priority — source review 2026-12-16
+
+A separate screenplay/direction review (blob `cdbec1a6118ac2037356b39a7508c6d9b06bf32f`) recorded the canonical 74-shot gap matrix priority split:
+- P0: 17 shots
+- P1: 43 shots
+- P2: 14 shots
+- All 74: NOT VERIFIED — no current binary/SHA/review record.
+
+P0 IDs (17):
+- `EP01-SQ02-SH003`
+- `EP01-SQ04-SH005`
+- `EP01-SQ05-SH001`–`SH004`, `SH006`
+- `EP01-SQ07-SH001`–`SH006`
+- `EP01-SQ08-SH006`
+- `EP01-SQ09-SH002`, `SH004`, `SH006`
+
+Historical inventory reconciliation:
+- A 2026-12-16 user-provided inventory was summarized as 36 records total: EP01 19, EP02 10, EP03 7.
+- The 19 EP01 entries were described as 10 standalone still records, 2 early generated-image records, and 7 collages/composites. Collages must not be counted as independent shot assets. The original CSV/workbook bytes are not present in the current conversation file list or Library search results, so row-level source reinspection is still unavailable.
+- Two EP01 SQ01 concept stills were generated in a prior 2026-12-16 session: SH001 r01 (1672×941 PNG; historical SHA-256 `722ed41ea73ec81dfd5d1f3da9b13a740636cc0ba534b534959d413deaa1c299`) and SH002 r01 (1672×941 PNG; historical SHA-256 `dab770de04eecb4dd6883db26bca81fa164d0b85b52e97f0e1675792bd2f29a9`). Their ZIP handoff was recorded as `TLM_EP01_SQ01_visual_candidates_r01_2026-12-16.zip` (4,084,905 bytes; SHA-256 `af8047fed386aa494a4ae76594b2bbd1d4f9d`). These binaries are not available in the current session and are not creator-approved.
+- The two prior SQ01 concepts were explicitly recorded as an environment mismatch (wide concourse vs dark stone/metal clock wall). Do not cut them together; recover both and compare or rebuild as a matched environment pair.
+
+Known conform conflicts to resolve before new generation: SQ01-SH004 replacement, SQ03 canonical mismatch, and SQ05 prompt/gap-matrix mismatch. These are not resolved by this checkpoint.
+
+## 9. Immediate next action
+Start with the 17 P0 shot IDs that can be represented without inventing unapproved character identity; preserve all other 57 rows and historical candidate references. Resolve the three known conform conflicts, then produce a matched SQ01 environment set and a 30–60 second conform test. No EP02/EP03 production expansion until EP01 is accepted.
