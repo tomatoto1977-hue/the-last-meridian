@@ -1,0 +1,29 @@
+# THE LAST MERIDIAN — EP01 SQ05/SQ06 candidate provenance r01
+
+Date: 2026-12-23
+Repository: tomatoto1977-hue/the-last-meridian
+Branch: feat/ep01-production-foundation
+Source screenplay: docs/EPISODES/EP01_SCREENPLAY_v0.4.1_SERIES_ALIGNED_VOICE_HOLD.md
+Source conform map: production/EP01/EP01_74SHOT_CONFORM_AND_REBUILD_MAP_v0.3_SYMBOL_HOLD.csv
+
+## SQ05 SH002–SH007
+Six 1920x1080 storyboard candidate plates. SH002 distant figure entry; SH003 turn with face withheld; SH004 rear-view Aria leaning to display; SH005 recorded figure looking toward camera but featureless; SH006 wrist comparison; SH007 two-finger wrist gesture.
+- SH002 PNG: 5546b39970a29e626a56d53bfe76f8272d48ba05aa6b54904feea08706cac70a; ZIP: 9b95fee2cb649cf2e72676917cfca43f9fbad3ae8a2daa4891c07936c8dfd31b
+- SH003 PNG: 39d7402a10fa7517c66f9e2bd8435fed5ff85225dd586761af070297465f179e; ZIP: e7fb77b0a1501b98dd7e3a18f2299a81b0ede6aae621ce76f0151a494516ccbd
+- SH004 PNG: 05a21d32f9db3a094b9f122884a732d90f8eb86dc85a2fa6d5a336b8cf156117; ZIP: 3991e4fd591e42344030705fa24ba5af6a6e95ed177a9017511ba118a384b504
+- SH005 PNG: e5fd866f243d7d75887180fc6d55a5c3a08c814f104b3ed255fa28672fd2d57a; ZIP: 59587c6dd239676aee614015489a1450ead8e7403efb745b0e1ff1a7553246b7
+- SH006 PNG: 04216335cd8461f368314566cd9d01dabeb6c9e09828b0311733aaea7c959409; ZIP: ebb48e1aa4a6a8f420be72c38ffa1d1a7953a554fa9fa3afc48348b54b9d564e
+- SH007 PNG: d478a2ccaf0503ded791eee7bb8bb169fe4575929227db842b0a95e53c5f74cd; ZIP: ca4a33bb5c3dee5d17a0f848ba16e7579f9a649bb5a6a8ffaa27b389b1cdf5de
+- Contact PNG: b781dffbfc50a7ecc8d4967ee256faa158a0f2316d7267df954aa2d65a9c02c4; ZIP: 86adf1f7fca0496273acd27bb2badd968742b56b377977ac1b6c31ee36790fce
+
+## SQ06 SH001–SH006
+Six 1920x1080 controlled editorial/storyboard candidate plates:
+- SH001 PNG: b89a6d19a7dfacf7cebc1adb104f6e8d7ffe98a9add8b5ab7f713dbad7932f3e; ZIP: 0a9b39442df6039e8b18bd858df37ac4dceaa3631a1e356d8c780d02c8b32909
+- SH002 PNG: 857dce9d1644fce5ecf7d54808f7ec1a4b37f5a9fde0c48d96ecd73ddd185d7c; ZIP: 9c5ed62634e822a736bc8da40c1b0ae8ce09be1a6597956b455ac2771d7dbed1
+- SH003 PNG: 2fce536cf836bfb7ba78bdb8ae16bcee50f085b89f67e9892b8e448cf870360b; ZIP: 015508ebf732839f40432f7e25ade5371f806fbdb6cb4dae0f50d380c6d8cb5d
+- SH004 PNG: 29228fe848dba2d4459acca81d5d077eb653ec30f8463d9e83dff48fa0dfb725; ZIP: 46898fbd1acc2ac23294b02e166a83ccb9e371a4d294ff1cda981f82536b152a
+- SH005 PNG: fed2e0fcf4dae7ff679822124a4d19b8d337f332e74893ae330c2fd615b7f131; ZIP: ae91297bcea9b5ba727094d73e599717e80e02fa7951aab5066e4e65454f76aa
+- SH006 PNG: 27c615e2361db0f802e90bfedde46a48bc710fc49da65a619a24eeb61e773d59; ZIP: 3ab27c4f96115485a0af915109b558ecbe2f66e5fe3321984e132f93ae4243df
+- Contact PNG: ba5dff84ef7cbb1f069af7c192c89337d26f40d9c41e2bfd6b57244d211d43d9; ZIP: b6140448ab91f81a34c5be0eb437c3b7b48dd89b2ea9e00cb412659eb9f1e6f8
+
+All listed individual ZIP packages passed CRC integrity tests when created. SQ05 face match is unresolved; SQ06 is not integrated with the room/prop plates. All are candidates only, not approved or master-eligible. No binaries committed.
