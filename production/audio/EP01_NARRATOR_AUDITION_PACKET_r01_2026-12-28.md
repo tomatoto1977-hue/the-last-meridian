@@ -1,4 +1,4 @@
-# EP01 Narrator Audition Packet r01 — 2026-12-28
+# EP01 Narrator Audition Packet r02 — 2026-12-28
 
 Project: THE LAST MERIDIAN / EP01 — THE MISSING MINUTE  
 Decision: CREATOR APPROVED SCREENPLAY v0.4.1 FOR RECORDING-CANDIDATE USE  
@@ -42,7 +42,7 @@ UTF-8 SHA-256 of the exact text below (LF line endings, no trailing newline):
 
 ## 3. Shortlist for comparative audition — not a cast decision
 
-Use Kokoro English, not the Japanese voice presets. The shortlist deliberately compares two US-English female voices and one UK-English female voice:
+Use Kokoro English, not the Japanese voice presets. The shortlist compares two US-English female voices and one UK-English female voice:
 
 | Voice ID | Accent | Official VOICES.md grade | Reason for inclusion |
 |---|---|---:|---|
@@ -52,11 +52,35 @@ Use Kokoro English, not the Japanese voice presets. The shortlist deliberately c
 
 The upstream grade estimates reference-data quality/quantity, not subjective performance or suitability for this role. The creator must listen and decide. These IDs are an audition shortlist only.
 
-## 4. Runtime and rights evidence
+## 4. Verified Studio capability and efficient iPhone procedure
+
+Repository source inspection on 2026-12-28 confirms the documented v1.3.16 UI includes:
+- `台本だけで新規作成`
+- Kokoro language selector with `en-us` and `en-gb`
+- Kokoro voice selector with the shortlisted IDs
+- `Kokoroを初期化・試し読み`
+- `Kokoroで全台本を音声化`
+- Per-clip manual review and ZIP export
+
+Important: the test-read button speaks a generic test sentence, not the locked EP01 audition passage. It is useful to confirm initialization and the selected voice ID, but it is not the actual audition take. The bulk-generation button applies the currently selected voice to every script clip, so use exactly ONE script-only clip for this comparison.
+
+1. Open the Studio in Safari: https://jp-narrator-studio-safari.onrender.com/
+2. Tap `台本だけで新規作成` once. Paste the exact locked passage from section 2 into that single clip. Do not create extra clips.
+3. Set narration language to English (US), voice `af_heart`. Tap `Kokoroを初期化・試し読み`. Wait for success and confirm the status reports the exact voice ID. The generic test phrase is only a load check.
+4. Tap `Kokoroで全台本を音声化`. With one script-only clip, this generates only the locked passage. Wait for success.
+5. Play the resulting clip all the way through. Check pronunciation of “2189”, “Aria Voss”, “settlements”, “duplicated”, and “disappeared”; then judge pace, naturalness, restraint, intelligibility and listening comfort. Mark the clip reviewed only after listening.
+6. Export the reviewed one-clip project using `音声を結合してZIPを作成`. Save to iPhone Files as `EP01_AUDITION_af_heart.zip`. Verify the saved ZIP exists before proceeding.
+7. Keep the same single script clip and same exact text. Change language/voice to English (US) / `af_bella`; generate, listen, mark reviewed, and export as `EP01_AUDITION_af_bella.zip`.
+8. Change language/voice to English (UK) / `bf_emma`; generate, listen, mark reviewed, and export as `EP01_AUDITION_bf_emma.zip`.
+9. Keep all three ZIPs separate. Do not overwrite the previous audition ZIP. Return the three WAV files or ZIPs for comparison.
+
+Do not use the all-clips generation path on any multi-clip project during this audition. If the app reports a model/download error, stop and report the exact message; do not switch to a paid provider or an external engine.
+
+## 5. Runtime and rights evidence
 
 Studio source repository: https://github.com/tomatoto1977-hue/jp-narrator-studio-safari  
 Studio URL documented in the repository README: https://jp-narrator-studio-safari.onrender.com/  
-Repository README identifies the current production app as v1.3.16 and records a LIVE Render deployment on 2026-12-23. This session inspected source and documentation but did not independently open the live app or verify the current deployed build.
+Repository README identifies the production app as v1.3.16 and records a LIVE Render deployment on 2026-12-23. Source inspection confirms the English UI and generation controls. The live page could not be independently opened through the current inspection environment, so the current deployed build and this iPhone audition flow are not freshly verified.
 
 Primary sources checked 2026-12-28:
 
@@ -67,16 +91,6 @@ Primary sources checked 2026-12-28:
 
 The English candidate rows in the official voice inventory do not identify an individual CC BY source. The model card separately discloses CC BY training sources, but does not map those sources to these three English candidates. Do not invent a per-voice attribution or claim blanket legal clearance. Preserve the model/package notices and re-check upstream terms before distribution. The exact model revision fetched by the browser is not pinned by the current app, as noted in the Studio's own runtime audit.
 
-## 5. iPhone audition procedure
-
-1. Open the Studio in Safari: https://jp-narrator-studio-safari.onrender.com/
-2. Create one script-only clip and paste the exact locked passage above.
-3. Select Kokoro, narration language English (US) for `af_heart` and `af_bella`; English (UK) for `bf_emma`.
-4. Initialize Kokoro once, then generate one short take per candidate. Change only the voice ID between takes. Do not press the all-clips / full-script production generation path.
-5. Play each complete take on the iPhone at ordinary speaker volume. Record pronunciation, naturalness, pace, emotional restraint, intelligibility, and listening comfort.
-6. Save the audition WAVs and metadata in Files. Do not import them into the episode picture edit yet.
-7. Return the three results to the creator for explicit selection. Only a selected take with explicit PASS may be considered for production; no other cue may be batch-generated before that separate approval.
-
 ## 6. Free-first and safety constraints
 
 - Kokoro synthesis runs in the browser; script text is not sent to a TTS API. First use downloads runtime/model assets from their documented hosts.
@@ -85,15 +99,16 @@ The English candidate rows in the official voice inventory do not identify an in
 - Do not run GitHub Actions, merge, deploy, publish, or post.
 - Keep narration/dialogue dry stems separate from BGM/SFX.
 - The Studio's prior basic iPhone acceptance is historical evidence, not a fresh test of this audition or this device session.
+- Do not clear Safari website data during the audition; browser-local drafts and audio may be lost.
 
 ## 7. Remaining gates
 
 - [ ] Current live Studio version and iPhone Safari load verified by the creator.
-- [ ] Three short audition WAVs generated without cost.
+- [ ] Three short audition WAVs generated without cost and exported as separate ZIPs.
 - [ ] Each WAV fully listened to on iPhone.
 - [ ] Creator records PASS / REVISE / REJECT and selects one voice.
 - [ ] Exact selected voice/model/runtime/credit evidence retained.
 - [ ] Separate explicit approval before any production narration batch.
 - [ ] Recover EP01 picture assets; complete mix, timed subtitles, full-length iPhone playback and final episode acceptance.
 
-Status: screenplay text approval recorded; audition packet prepared; no audition audio generated and no voice cast.
+Status: screenplay text approval recorded; v1.3.16 source-level audition route confirmed; packet r02 prepared; no audition audio generated and no voice cast.
