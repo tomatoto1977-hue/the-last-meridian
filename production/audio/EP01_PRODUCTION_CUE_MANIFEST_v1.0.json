@@ -9,8 +9,8 @@
     "narrator": {
       "label": "Phonon 31m Bryony",
       "scope": "EP01 only",
-      "voice_id": null,
-      "voice_id_note": "Capture exact voice ID from runtime; do not infer."
+      "voice_id": "gfP44RlHwr2kEwk7",
+      "voice_id_note": "Official Gradium phonon-voices UK English female catalogue ID for Bryony; catalogue revision da6c9ec0d47be8df5c87c730a3aa97187f3229c3."
     },
     "aria": {
       "label": "Heart",
@@ -22,8 +22,24 @@
     }
   },
   "rights": {
-    "commercial_clearance": "PENDING_FINAL_MODEL_RUNTIME_ASSET_AND_TERMS_VERIFICATION",
-    "paid_services_allowed": false
+    "commercial_clearance": "PERMITTED_UNDER_APACHE_2_0_SUBJECT_TO_LICENSE_NOTICES_AND_EXACT_RUNTIME_VERIFICATION",
+    "model": "gradium/phonon-31m-en",
+    "model_revision": "92741c5b07d085ff840e26fea8ce43110b87852f",
+    "voice_catalogue": "gradium/phonon-voices",
+    "voice_catalogue_revision": "da6c9ec0d47be8df5c87c730a3aa97187f3229c3",
+    "voice_name": "Bryony",
+    "voice_id": "gfP44RlHwr2kEwk7",
+    "model_license": "Apache-2.0",
+    "voice_catalogue_license": "Apache-2.0",
+    "runtime_license": "MIT OR Apache-2.0",
+    "runtime_package_version": null,
+    "notices_required": true,
+    "sources_checked": [
+      "https://gradium.ai/phonon",
+      "https://huggingface.co/gradium/phonon-31m-en",
+      "https://huggingface.co/gradium/phonon-voices"
+    ],
+    "remaining_verification": "Capture exact browser runtime package version and verify loaded model/catalogue revisions against these pinned sources before release."
   },
   "cues": [
     {
@@ -33,7 +49,7 @@
       "direction": "Calm factual opening; let “stopped” land.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -43,7 +59,7 @@
       "direction": "Two distinct thoughts; measured pause.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -53,7 +69,7 @@
       "direction": "Intimate; do not oversell “lose”.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -63,7 +79,7 @@
       "direction": "Quiet scale expansion.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -73,7 +89,7 @@
       "direction": "Neutral observation; no heroism.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -83,7 +99,7 @@
       "direction": "Precise list rhythm.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -93,7 +109,7 @@
       "direction": "Matter-of-fact.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -103,7 +119,7 @@
       "direction": "Slightly lower energy; leave room.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -113,7 +129,7 @@
       "direction": "Plain statement.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -123,7 +139,7 @@
       "direction": "Match NAR-009 cadence.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -133,7 +149,7 @@
       "direction": "Build gently; clarity over speed.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -143,7 +159,7 @@
       "direction": "Understated discovery.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -153,7 +169,7 @@
       "direction": "Small shift toward unease.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -163,7 +179,7 @@
       "direction": "Short, controlled.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -173,7 +189,7 @@
       "direction": "Match NAR-014; pause between.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -183,7 +199,7 @@
       "direction": "Analytical, careful; do not imply identity is unknown.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -193,7 +209,7 @@
       "direction": "Evidentiary shift, not volume.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -203,7 +219,7 @@
       "direction": "Quietly unsettling.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -213,7 +229,7 @@
       "direction": "Neutral procedural tone.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -223,7 +239,7 @@
       "direction": "Subtle unresolved tension.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -233,7 +249,7 @@
       "direction": "Reflective, natural speech.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -243,7 +259,7 @@
       "direction": "Observational; gesture remains unresolved.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -253,7 +269,7 @@
       "direction": "Brief, quiet emphasis on “trace”.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -263,7 +279,7 @@
       "direction": "Restrained; no extra interpretation.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -273,7 +289,7 @@
       "direction": "Leave space after “arrive”.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -283,7 +299,7 @@
       "direction": "Reflective, not sentimental.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -293,7 +309,7 @@
       "direction": "Clear and restrained.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -303,7 +319,7 @@
       "direction": "Quiet personal threat.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -313,7 +329,7 @@
       "direction": "Slow, precise.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
@@ -323,7 +339,7 @@
       "direction": "Quiet finality; preserve silence after.",
       "role": "NARRATOR",
       "voice_label": "Phonon 31m Bryony",
-      "voice_id": null,
+      "voice_id": "gfP44RlHwr2kEwk7",
       "recording_status": "NOT_RECORDED"
     },
     {
