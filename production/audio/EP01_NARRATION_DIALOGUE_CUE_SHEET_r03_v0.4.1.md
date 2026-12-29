@@ -7,7 +7,7 @@ Status: PRE-PRODUCTION CUE MAP / NOT APPROVED FOR RECORDING
 ## Authority
 This cue sheet is extracted from screenplay v0.4.1, the current architecture-aligned development draft. It supersedes r02 for EP01 v0.4.1 only; r01/r02 and all older recordings remain preserved. It does not authorize recording, casting, final subtitles, or release.
 
-Voice is NOT CAST. No candidate voice is approved. Do not use Speechma Elliot HD or the stale v0.3.0 cue map. The UNKNOWN VOICE remains unidentified. EP01 has no Nova dialogue and no train scene.
+First-choice role assignments are creator-approved: Heart = ARIA VOSS and Emma = external narrator (2026-12-28); both short audition performances were accepted. This does not authorize production stems. Do not use Speechma Elliot HD or the stale v0.3.0 cue map. The UNKNOWN VOICE remains unidentified. EP01 has no Nova dialogue and no train scene.
 
 ## Narrator performance
 External composed witness, not Aria's inner monologue. Intelligent, intimate, restrained, quietly unsettling. No trailer-announcer projection, melodrama, horror whisper, synthetic cheer, or exaggerated emphasis. The emotional temperature rises from precise observation to recognition of impossibility and personal threat. Preserve silence and space around evidence.
@@ -62,7 +62,7 @@ External composed witness, not Aria's inner monologue. Intelligent, intimate, re
 | DLG-ARIA-008 | ARIA | I've never been there. | Quiet realization; no melodramatic fear. |
 
 ## Recording, rights and approval gates
-1. No production voice ID is locked. JP Narrator Studio remains a route to test, not a cast decision.
+1. Heart/ARIA and Emma/narrator role assignments and short audition acceptance are approved. No production stem is cleared; JP Narrator Studio remains subject to individual voice rights and runtime verification.
 2. Verify the exact voice/model asset and every bundled dependency license before commercial use.
 3. No paid API, credits, subscription, upgrade, or external service without explicit approval.
 4. Creator listens to each candidate on iPhone and explicitly approves the selected take.
@@ -73,8 +73,8 @@ External composed witness, not Aria's inner monologue. Intelligent, intimate, re
 
 ## Status
 - Narration cues: 30; dialogue cues: 11.
-- Cast lock: NONE; approved voice: NONE.
-- Audio generated for this revision: NO.
+- Role mapping: APPROVED (Heart = ARIA; Emma = narrator); short audition acceptance: PASS.
+- Production audio generated for this revision: NO. Separate short auditions exist and are not production stems.
 - Rights cleared: NO.
 - Japanese subtitles: text aligned in v0.4.1 file; not timed or approved.
 - Production narration / final mix / MP4: HOLD.
