@@ -73,10 +73,20 @@ No paid APIs, credits, subscriptions, upgrades, external credentials, or cost-in
 - Natural, understated British English direction for Emma: **APPROVED**.
 - Individual voice-asset provenance/rights/attribution: **OPEN / HOLD**.
 - Exact model revision pinning and live runtime verification: **OPEN / HOLD**.
-- Role-specific iPhone audition and take-level PASS: **PENDING**.
+- Short audition decision: **CREATOR PASS for Heart = ARIA and Emma = external narrator (2026-12-28)**. This is audition acceptance only; separate device verification of the exact archived WAV files is not independently evidenced. Rights/runtime checks remain HOLD.
 - Production batch recording: **NOT AUTHORIZED YET**.
 - EP01 RECORDED ARIA/Bella speech: **PROHIBITED BY CURRENT EP01 SCRIPT**.
 - Production narration, final synchronized subtitles, final mix and episode master: **NOT COMPLETE**.
+
+## 8.1 2026-12-29 audition and commercial-rights reconciliation
+
+- Creator confirmed both short audition performances acceptable on 2026-12-28: Heart (`af_heart`) for ARIA VOSS and Emma (`bf_emma`) for the external narrator. This confirms the first-choice role mapping and audition decision; it does not authorize bulk recording, production stems, picture edit, or publication.
+- ARIA audition evidence: `TLM_EP01_ARIA_HEART_AUDITION_EXTRACT_r01.wav`, 28.90 seconds, 24 kHz mono PCM16, SHA-256 `628bee434f701a2c9019ee47f6b0a75b17fe945adaa6e5d575d563722f712787`, source cues NAR-001–008.
+- Narrator audition evidence: `emma.wav`, 25.485 seconds, 24 kHz mono PCM16; ZIP/technical QA PASS. A separate SHA-256 was not present in the retrieved record and is not invented here.
+- The approval record does not independently prove that the exact archived WAVs were replayed on the iPhone; retain that as an evidence gap rather than overstating device acceptance.
+- Kokoro-82M weights are Apache-2.0, but the upstream model card lists CC BY 3.0 / CC BY 4.0 training-audio sources without mapping them to `af_heart` or `bf_emma`. Individual voice asset provenance, commercial-use permissions, attribution, and exact runtime/model revision remain unresolved. Commercial production rendering stays **HOLD**.
+- Investigated alternative: Phonon 31m English weights are Apache-2.0 and the browser WASM runtime can synthesize WAV locally without an API key. It uses its own voice catalog and cannot preserve the Heart/Emma identities. iPhone Safari performance, exact voice selection, quality, and Studio integration remain untested. Treat as a technical candidate, not a selected replacement.
+- No production batch, role reassignment, code integration, deployment, merge, GitHub Actions, paid service, or public release was performed.
 
 ## 9. Revision note
 Version 0.4.0 supersedes v0.3.0's “no voice selection / no cast lock” wording with the creator-approved series-wide first-choice role mapping dated 2026-12-28. It preserves the distinction between role assignment approval and separate rights, runtime, audition, take acceptance, production recording and publication gates.
