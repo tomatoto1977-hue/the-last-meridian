@@ -32,14 +32,16 @@
     "model_license": "Apache-2.0",
     "voice_catalogue_license": "Apache-2.0",
     "runtime_license": "MIT OR Apache-2.0",
-    "runtime_package_version": null,
+    "runtime_package_version": "0.10.2",
     "notices_required": true,
     "sources_checked": [
       "https://gradium.ai/phonon",
       "https://huggingface.co/gradium/phonon-31m-en",
       "https://huggingface.co/gradium/phonon-voices"
     ],
-    "remaining_verification": "Capture exact browser runtime package version and verify loaded model/catalogue revisions against these pinned sources before release."
+    "remaining_verification": "The isolated iPhone Safari prototype README pins phonon-tts@0.10.2 and model/catalogue revisions. Confirm the deployed Preview serves that exact prototype commit and runtime before production recording; preserve license notices in final export.",
+    "runtime_package": "phonon-tts",
+    "runtime_package_license": "MIT OR Apache-2.0"
   },
   "cues": [
     {
