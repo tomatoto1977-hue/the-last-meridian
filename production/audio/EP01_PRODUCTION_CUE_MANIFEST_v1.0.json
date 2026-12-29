@@ -39,7 +39,7 @@
       "https://huggingface.co/gradium/phonon-31m-en",
       "https://huggingface.co/gradium/phonon-voices"
     ],
-    "remaining_verification": "The isolated Preview prototype source and deployed commit were verified on 2026-12-29: Render Preview dep-dcpjlb2vcj2c73br44gg is LIVE at d87ef18ee5c3d0d5b83cc3e1879eb0146e3822f2, whose README pins phonon-tts@0.10.2 and the model/catalogue revisions above. This verifies the prototype stack only; it does not authorize or establish production recording, final rights review, or release. Preserve required license notices in the final export.",
+    "remaining_verification": "As checked 2026-12-29, isolated Render Preview service jp-narrator-studio-pr47-preview is LIVE at deploy dep-dcprh57lot8c739e9ln0, commit 632708afb5a1eaf0c7c31e0d23bd453040cc274d. That deployed source includes paragraph-preserving chunk packing (max 180 words per chunk). Exact deployed runtime/model/catalogue/voice pins are recorded in preview_verification. This verifies the isolated prototype only; it does not authorize or establish production recording, final rights review, or release. Preserve required license notices in the final export.",
     "runtime_package": "phonon-tts",
     "runtime_package_license": "MIT OR Apache-2.0"
   },
@@ -460,10 +460,17 @@
   "preview_verification": {
     "checked_at": "2026-12-29",
     "service": "jp-narrator-studio-pr47-preview",
-    "deploy_id": "dep-dcpjlb2vcj2c73br44gg",
+    "deploy_id": "dep-dcprh57lot8c739e9ln0",
     "status": "LIVE",
-    "deployed_commit": "d87ef18ee5c3d0d5b83cc3e1879eb0146e3822f2",
-    "source_readback": "experiments/phonon-tts-iphone/README.md at deployed commit confirms phonon-tts@0.10.2, model revision 92741c5b07d085ff840e26fea8ce43110b87852f, catalogue revision da6c9ec0d47be8df5c87c730a3aa97187f3229c3, and Bryony voice ID gfP44RlHwr2kEwk7",
+    "deployed_commit": "632708afb5a1eaf0c7c31e0d23bd453040cc274d",
+    "branch": "spike/phonon-iphone-safari-20261229",
+    "auto_deploy": "OFF",
+    "runtime": "phonon-tts@0.10.2",
+    "model_revision": "92741c5b07d085ff840e26fea8ce43110b87852f",
+    "voice_catalogue_revision": "da6c9ec0d47be8df5c87c730a3aa97187f3229c3",
+    "narrator_voice": "Bryony",
+    "narrator_voice_id": "gfP44RlHwr2kEwk7",
+    "source_readback": "Deployed commit includes the paragraph-preserving chunking fix; deterministic source-copy test: 30 paragraphs / 249 words preserved exactly in 2 chunks (178 words / 21 paragraphs; 71 words / 9 paragraphs), each <=180 words.",
     "scope": "isolated Preview prototype only; not integrated into production JP Narrator Studio",
     "production_audio_generated": false
   }
