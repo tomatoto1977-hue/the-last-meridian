@@ -14,7 +14,7 @@ A connected original mystery about The Silence: fragments of time disappear from
 - Workflow: iPhone-first, free-first, no additional paid APIs, subscriptions, or credits
 
 ## Current production truth
-A prior local EP01 animatic was recorded as approximately 18:02, and a later local version received provisional ambience level adjustment. A separate 22-second narration/subtitle technical sample also exists. These local files are not committed in this repository. The eSpeak narration in the short sample was rejected for its mechanical sound and must not be used in the final film. Elliot HD is the creator-selected voice candidate; no approved Elliot HD recording has been received or integrated.
+A prior local EP01 animatic was recorded as approximately 18:02, and a later local version received provisional ambience level adjustment. A separate 22-second narration/subtitle technical sample also exists. These local files are not committed in this repository. The eSpeak narration in the short sample was rejected for its mechanical sound and must not be used in the final film. Elliot HD was withdrawn by creator direction on 2026-12-15 and must not be reintroduced. Heart (ARIA) and Emma (external narrator) short audition performances were accepted on 2026-12-28; however, Kokoro individual voice-asset provenance/commercial rights and exact runtime revision remain unresolved, so production recording is on HOLD.
 
 The existing animatic has unresolved QA findings: malformed generated timecode text, illegible location labels, two long low/silent spans whose intent is unknown, character continuity gaps, and incomplete subtitle/audio review. See [EP01 QA Remediation Register](docs/EP01_QA_REMEDIATION.md).
 
@@ -32,7 +32,7 @@ The visual foundation is AI-generated stills with deliberate editorial camera mo
 - [EP01 iPhone remediation edit card](production/edit-cards/EP01_iPhone_remediation_card_v0.1.md)
 - [EP02-SQ04 washer insert asset record](production/assets/EP02-SQ04-SH001_r01_asset_record.md)
 - [EP02-SQ04 iPhone edit card](production/edit-cards/EP02-SQ04-SH001_iPhone_edit_card_v0.1.md)
-- [Elliot HD narration recording script](production/narration/EP01_Elliot_HD_recording_script_v0.2.md)
+- [Historical Elliot HD narration script — WITHDRAWN; audit only](production/narration/EP01_Elliot_HD_recording_script_v0.2.md)
 - [Japanese subtitle translation draft](production/subtitles/EP01_ja_translation_v0.2.md)
 - [Production pipeline](docs/PRODUCTION_PIPELINE.md)
 - [Audio asset intake](production/audio-manifests/README.md)
