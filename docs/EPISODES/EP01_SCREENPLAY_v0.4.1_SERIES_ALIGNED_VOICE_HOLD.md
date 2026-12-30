@@ -3,7 +3,7 @@
 Status: REVISED DEVELOPMENT MASTER / ARCHITECTURE-ALIGNED / NOT PRODUCTION-LOCKED
 Target: 17:00 (15–18 minute acceptance range)
 Language: English; Japanese subtitle translation maintained separately
-Voice: FIRST-CHOICE ROLE ASSIGNMENTS APPROVED (Heart = ARIA VOSS; Emma = external narrator) and short audition performances accepted by the creator on 2026-12-28. This is not production-recording clearance. Kokoro voice-asset provenance/rights, exact runtime/model revision, and production-take/device acceptance remain HOLD. Do not use Speechma Elliot HD.
+Voice: EP01 role decision superseded by Narration & Dialogue Cue Sheet r04 (Heart = ARIA VOSS; Phonon 31m Bryony = external narrator, EP01 only). This replaces the earlier Emma/Kokoro candidate wording; it does not grant production-recording clearance. Exact runtime/model/voice verification, applicable license notices, creator listening acceptance, and production-take/device QA remain HOLD. Do not use Speechma Elliot HD.
 
 ### Canon and invention notice
 This revision is aligned to the creator-directed 10-chapter / 300-episode development architecture v0.2. It preserves the existing EP01 story and does not introduce a physical Nova appearance, a train sequence, or an Elian/Regent cameo. EP02 remains the first direct Nova encounter under the current 2026-12-11 continuity lock. The chapter-end reveals and long-range mythology remain a development baseline until the creator locks the series bible.
