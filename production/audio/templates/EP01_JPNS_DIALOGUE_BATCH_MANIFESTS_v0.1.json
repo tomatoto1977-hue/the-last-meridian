@@ -1,0 +1,175 @@
+{
+  "schema_version": "tlm-jpns-role-batches-0.1",
+  "episode_id": "EP01",
+  "episode_title": "THE MISSING MINUTE",
+  "source_repository": "tomatoto1977-hue/the-last-meridian",
+  "source_branch": "feat/ep01-production-foundation",
+  "source_cue_sheet": "production/audio/EP01_NARRATION_DIALOGUE_CUE_SHEET_r04_BRYONY_NARRATOR.md",
+  "source_cue_sheet_blob_sha": "b46801332f42d2f0dc4f2f03e0607dfdb06e1303",
+  "status": "PREPARED_NOT_RECORDED",
+  "batches": [
+    {
+      "batch_id": "EP01-ARIA-HEART",
+      "role": "ARIA",
+      "voice": {
+        "label": "Kokoro Heart",
+        "voice_id": "af_heart",
+        "engine": "Kokoro",
+        "scope": "EP01 ARIA dialogue only"
+      },
+      "cues": [
+        {
+          "cue_id": "DLG-ARIA-001",
+          "text": "No. That isn't drift.",
+          "direction": "Quiet professional certainty.",
+          "recording_status": "NOT_RECORDED",
+          "take_file": null,
+          "audio_sha256": null,
+          "duration_ms": null,
+          "listened_and_approved": false
+        },
+        {
+          "cue_id": "DLG-ARIA-002",
+          "text": "Incident review. Three independent sources. Same missing interval. No matching power interruption. No maintenance window.",
+          "direction": "Field-note delivery; natural punctuation.",
+          "recording_status": "NOT_RECORDED",
+          "take_file": null,
+          "audio_sha256": null,
+          "duration_ms": null,
+          "listened_and_approved": false
+        },
+        {
+          "cue_id": "DLG-ARIA-003",
+          "text": "And no one filed a report.",
+          "direction": "Lower and more personal; not whispered.",
+          "recording_status": "NOT_RECORDED",
+          "take_file": null,
+          "audio_sha256": null,
+          "duration_ms": null,
+          "listened_and_approved": false
+        },
+        {
+          "cue_id": "DLG-ARIA-004",
+          "text": "You kept something.",
+          "direction": "Discovery spoken to the image; cautious.",
+          "recording_status": "NOT_RECORDED",
+          "take_file": null,
+          "audio_sha256": null,
+          "duration_ms": null,
+          "listened_and_approved": false
+        },
+        {
+          "cue_id": "DLG-ARIA-005",
+          "text": "That's impossible.",
+          "direction": "Immediate disbelief, underplayed.",
+          "recording_status": "NOT_RECORDED",
+          "take_file": null,
+          "audio_sha256": null,
+          "duration_ms": null,
+          "listened_and_approved": false
+        },
+        {
+          "cue_id": "DLG-ARIA-006",
+          "text": "If this is a fabrication, it knows the room better than the archive does.",
+          "direction": "Analytical pressure; natural pace.",
+          "recording_status": "NOT_RECORDED",
+          "take_file": null,
+          "audio_sha256": null,
+          "duration_ms": null,
+          "listened_and_approved": false
+        },
+        {
+          "cue_id": "DLG-ARIA-007",
+          "text": "Who is this?",
+          "direction": "Direct question, not shouted.",
+          "recording_status": "NOT_RECORDED",
+          "take_file": null,
+          "audio_sha256": null,
+          "duration_ms": null,
+          "listened_and_approved": false
+        },
+        {
+          "cue_id": "DLG-ARIA-008",
+          "text": "I've never been there.",
+          "direction": "Quiet realization; no melodramatic fear.",
+          "recording_status": "NOT_RECORDED",
+          "take_file": null,
+          "audio_sha256": null,
+          "duration_ms": null,
+          "listened_and_approved": false
+        }
+      ],
+      "export": {
+        "zip_file": null,
+        "zip_sha256": null,
+        "combined_wav": null,
+        "combined_wav_sha256": null,
+        "srt_status": "ESTIMATED_NOT_CONFORMED"
+      },
+      "rights": {
+        "commercial_clearance": "REVERIFY_ACTUAL_RUNTIME_AND_NOTICES",
+        "notices_preserved": false
+      },
+      "human_review": {
+        "reviewer_approval": false,
+        "review_date": null
+      }
+    },
+    {
+      "batch_id": "EP01-UNKNOWN-SOURCE-ONLY",
+      "role": "UNKNOWN_VOICE",
+      "voice": {
+        "label": null,
+        "voice_id": null,
+        "engine": null,
+        "policy": "SOURCE_AUDIO_ONLY"
+      },
+      "cues": [
+        {
+          "cue_id": "DLG-UNKNOWN-001",
+          "text": "If you can hear this, don't restore the minute.",
+          "direction": "Close, urgent, controlled; protect every word.",
+          "recording_status": "SOURCE_AUDIO_REQUIRED_NOT_SYNTHESIZED",
+          "take_file": null,
+          "audio_sha256": null,
+          "duration_ms": null,
+          "listened_and_approved": false
+        },
+        {
+          "cue_id": "DLG-UNKNOWN-002",
+          "text": "Don't send it to the central archive. Don't let them correct the record.",
+          "direction": "Controlled urgency; no villain affect.",
+          "recording_status": "SOURCE_AUDIO_REQUIRED_NOT_SYNTHESIZED",
+          "take_file": null,
+          "audio_sha256": null,
+          "duration_ms": null,
+          "listened_and_approved": false
+        },
+        {
+          "cue_id": "DLG-UNKNOWN-003",
+          "text": "And if you see yourself—",
+          "direction": "Interrupted unfinished thought; do not complete or improvise.",
+          "recording_status": "SOURCE_AUDIO_REQUIRED_NOT_SYNTHESIZED",
+          "take_file": null,
+          "audio_sha256": null,
+          "duration_ms": null,
+          "listened_and_approved": false
+        }
+      ],
+      "export": {
+        "zip_file": null,
+        "zip_sha256": null
+      },
+      "human_review": {
+        "reviewer_approval": false,
+        "review_date": null
+      }
+    }
+  ],
+  "notes": [
+    "This file prepares the two dialogue-role batches only; it does not authorize a new voice for UNKNOWN VOICE.",
+    "Generate ARIA dialogue separately from the narrator batch because the current Studio generation applies one selected voice to all clips in a batch.",
+    "Do not treat successful generation as approval. Listen to every cue and preserve the export ZIP, CREDIT.txt and manifest.json.",
+    "No production audio has been generated by creating this preparation manifest."
+  ]
+}
