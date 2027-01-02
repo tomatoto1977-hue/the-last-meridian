@@ -35,6 +35,7 @@ def validate_package(package:Path)->tuple[dict[str,Any],dict[str,bytes]]:
     with zf:
         infos=zf.infolist(); names=[i.filename for i in infos]
         if not 1<=len(infos)<=MAX_ENTRIES: raise HandoffError('Unexpected ZIP entry count')
+        if sum(i.file_size for i in infos)>MAX_ARCHIVE_BYTES: raise HandoffError('Total uncompressed ZIP size exceeds 250 MiB')
         if len(names)!=len(set(names)): raise HandoffError('Duplicate ZIP entry names')
         for i in infos:
             if not _safe_name(i.filename): raise HandoffError(f'Unsafe ZIP path: {i.filename}')
