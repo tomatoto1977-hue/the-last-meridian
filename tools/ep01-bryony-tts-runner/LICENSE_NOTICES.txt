@@ -1,0 +1,6 @@
+This package is an integration wrapper. It does not bundle Phonon model weights, voice embeddings, or phonon-tts runtime binaries.
+phonon-tts runtime: MIT OR Apache-2.0; see https://github.com/gradium-ai/xn-ptts
+Phonon 31M English model: Apache-2.0; see https://huggingface.co/gradium/phonon-31m-en
+Phonon voice catalogue: Apache-2.0; see https://huggingface.co/gradium/phonon-voices/tree/0ee17205f254b5abc43b266c8a0f215565c352f7
+JSZip: MIT; see https://github.com/Stuk/jszip
+When redistributing generated artifacts or this app, preserve applicable license notices and upstream terms.
