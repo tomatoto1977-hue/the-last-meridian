@@ -1,0 +1,51 @@
+{
+  "schema_version": "tlm-jpns-handoff-0.1",
+  "episode_id": "EP01",
+  "episode_title": "THE MISSING MINUTE",
+  "source_repository": "tomatoto1977-hue/the-last-meridian",
+  "source_branch": "feat/ep01-production-foundation",
+  "source_head_at_spec_creation": "1c978a77c07a81fde09e593c67e4fe64f2b71beb",
+  "source_screenplay_path": "docs/EPISODES/EP01_SCREENPLAY_v0.4.1_SERIES_ALIGNED_VOICE_HOLD.md",
+  "source_cue_sheet_path": "production/audio/EP01_NARRATION_DIALOGUE_CUE_SHEET_r04_BRYONY_NARRATOR.md",
+  "source_cue_manifest_path": "production/audio/EP01_PRODUCTION_CUE_MANIFEST_v1.0.json",
+  "batch_id": "EP01-NARRATOR-BRYONY",
+  "role": "NARRATOR",
+  "voice": {
+    "label": "Phonon 31m Bryony",
+    "voice_id_expected": "gfP44RlHwr2kEwk7",
+    "actual_voice_id_used": null,
+    "engine": "Phonon",
+    "model": "gradium/phonon-31m-en",
+    "model_revision": "92741c5b07d085ff840e26fea8ce43110b87852f",
+    "voice_catalogue": "gradium/phonon-voices",
+    "voice_catalogue_revision": "da6c9ec0d47be8df5c87c730a3aa97187f3229c3",
+    "runtime_package": "phonon-tts",
+    "runtime_package_version": "0.10.2"
+  },
+  "status": "PREPARED_NOT_RECORDED",
+  "cues": [
+    {"cue_id":"NAR-001","sequence":"SQ01","source_text_sha256":null,"take_file":null,"duration_ms":null,"audio_sha256":null,"listened_and_approved":false},
+    {"cue_id":"NAR-002","sequence":"SQ01","source_text_sha256":null,"take_file":null,"duration_ms":null,"audio_sha256":null,"listened_and_approved":false},
+    {"cue_id":"NAR-003","sequence":"SQ01","source_text_sha256":null,"take_file":null,"duration_ms":null,"audio_sha256":null,"listened_and_approved":false},
+    {"cue_id":"NAR-004","sequence":"SQ01","source_text_sha256":null,"take_file":null,"duration_ms":null,"audio_sha256":null,"listened_and_approved":false}
+  ],
+  "export": {
+    "zip_file": null,
+    "zip_sha256": null,
+    "combined_wav": null,
+    "combined_wav_sha256": null,
+    "srt_file": null,
+    "srt_status": "ESTIMATED_NOT_CONFORMED",
+    "manifest_file": "manifest.json",
+    "credit_file": "CREDIT.txt"
+  },
+  "rights": {
+    "commercial_clearance": "REVERIFY_ACTUAL_RUNTIME_AND_NOTICES",
+    "notices_preserved": false
+  },
+  "human_review": {
+    "reviewer_approval": false,
+    "review_date": null,
+    "notes": []
+  }
+}
