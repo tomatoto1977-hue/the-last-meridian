@@ -18,7 +18,7 @@
     "model": "gradium/phonon-31m-en",
     "model_revision": "92741c5b07d085ff840e26fea8ce43110b87852f",
     "voice_catalogue": "gradium/phonon-voices",
-    "voice_catalogue_revision": "da6c9ec0d47be8df5c87c730a3aa97187f3229c3",
+    "voice_catalogue_revision": "0ee17205f254b5abc43b266c8a0f215565c352f7",
     "runtime_package": "phonon-tts",
     "runtime_package_version": "0.10.2"
   },
@@ -306,8 +306,8 @@
     "credit_file": "CREDIT.txt"
   },
   "rights": {
-    "commercial_clearance": "REVERIFY_ACTUAL_RUNTIME_AND_NOTICES",
-    "notices_preserved": false
+    "commercial_clearance": "CLEARED_EXACT_VERSION",
+    "notices_preserved": "VERIFY_IN_DELIVERED_ZIP"
   },
   "human_review": {
     "reviewer_approval": false,
